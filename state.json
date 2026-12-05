@@ -5,8 +5,21 @@
   "kanal_id": "6b0c5f138541f09ecbe729b9",
   "organisation_id": "671a9ab8763e7d0548a644b6",
   "verlauf": [
-    {"lektion": 1, "datum": "2026-11-29", "status": "gepostet"},
-    {"lektion": 2, "datum": "2026-11-30", "status": "gepostet"},
-    {"lektion": 3, "datum": "2026-12-06", "status": "geplant"}
+    {
+      "lektion": 1,
+      "datum": "2026-11-29",
+      "status": "gepostet"
+    },
+    {
+      "lektion": 2,
+      "datum": "2026-11-30",
+      "status": "gepostet"
+    },
+    {
+      "lektion": 3,
+      "datum": "2026-12-06",
+      "status": "geplant",
+      "buffer_id": "6b1475af8f3fff7d72880a5d"
+    }
   ]
 }
