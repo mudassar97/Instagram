@@ -1,5 +1,5 @@
 {
-  "naechste_lektion": 4,
+  "naechste_lektion": 5,
   "uhrzeit": "19:00",
   "zeitzone": "Europe/Berlin",
   "kanal_id": "6b0c5f138541f09ecbe729b9",
@@ -20,6 +20,12 @@
       "datum": "2026-12-05",
       "status": "gepostet",
       "buffer_id": "6b1475af8f3fff7d72880a5d"
+    },
+    {
+      "lektion": 4,
+      "datum": "2026-12-06",
+      "status": "geplant",
+      "buffer_id": "6b15598b8f3fff7d72f23ec6"
     }
   ]
 }
