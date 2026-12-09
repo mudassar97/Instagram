@@ -36,8 +36,9 @@
     {
       "lektion": 6,
       "datum": "2026-12-08",
-      "status": "geplant",
-      "buffer_id": "6b17fc89a92cff667d658cd9"
+      "status": "gepostet",
+      "buffer_id": "6b17fc89a92cff667d658cd9",
+      "hinweis": "Buffer-Fehler am 08.12. (stuck processing), am 09.12. 09:41 nachgeholt"
     }
   ]
 }
