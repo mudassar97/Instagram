@@ -1,5 +1,5 @@
 {
-  "naechste_lektion": 10,
+  "naechste_lektion": 11,
   "uhrzeit": "19:00",
   "zeitzone": "Europe/Berlin",
   "kanal_id": "6b0c5f138541f09ecbe729b9",
@@ -59,6 +59,13 @@
       "datum": "2026-12-11",
       "status": "gepostet",
       "buffer_id": "6b1bf198a2410f7c17096a76",
+      "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
+    },
+    {
+      "lektion": 10,
+      "datum": "2026-12-12",
+      "status": "geplant",
+      "buffer_id": "6b1d431de4127730e15f67af",
       "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
     }
   ]
