@@ -47,6 +47,8 @@ def main():
         pg.evaluate(f'quickBuild(__C[{nr - 1}])'); pg.wait_for_timeout(1200)
         # Treppen-Diagramm passt nicht zu Listen ohne Reihenfolge: auf Punkte-Liste umstellen
         pg.evaluate("__S.slides.forEach(s=>{if(s.dia==='stufen')s.dia='punkte'})")
+        # Zins-Diagramm passt nicht zum Thema sicherer Hafen: eigenes Diagramm verwenden
+        pg.evaluate("(()=>{const c=__T.find(x=>x.id===__C[%d]);if(/sicherer Hafen/i.test(c.n))__S.slides.forEach(s=>{if(s.dia==='zinsen')s.dia='hafen'})})()" % (nr - 1))
         info = pg.evaluate("""(()=>{const id=__C[%d];const c=__T.find(x=>x.id===id);const nx=__C[%d]?__T.find(x=>x.id===__C[%d]).n:'';
             return {topic:c.n,def:c.d,points:c.p,fehler:c.f,next:nx,slides:__S.slides.map(s=>({h:s.h,t:s.t,dia:s.dia,l:s.l}))}})()""" % (nr - 1, nr, nr))
         n = len(info['slides'])
