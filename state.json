@@ -1,5 +1,5 @@
 {
-  "naechste_lektion": 24,
+  "naechste_lektion": 25,
   "uhrzeit": "19:00",
   "zeitzone": "Europe/Berlin",
   "kanal_id": "6b0c5f138541f09ecbe729b9",
@@ -158,6 +158,13 @@
       "status": "gepostet",
       "buffer_id": "6b2e66bd20526577bb57b464",
       "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt; Unterzeile Folie 3 an Diagramm angepasst"
+    },
+    {
+      "lektion": 24,
+      "datum": "2026-12-26",
+      "status": "geplant",
+      "buffer_id": "6b2fb86eb240e18b87f01ed3",
+      "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt; Zins-Diagramm auf Folie 1 und 3 durch passendes Diagramm sicherer Hafen ersetzt"
     }
   ]
 }
