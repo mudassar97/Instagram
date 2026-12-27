@@ -1,0 +1,62 @@
+# Drehbuecher. Zeile: (Szene, wer, Kuerzel, gesprochen, gezeigt oder None, Pause)
+# Anker: 'k' Start, 'k$' Ende, 'k:Wort' Wortbeginn, dahinter +/- Sekunden
+EP={}
+EP['26']=dict(turn='l1',quiet=[('q1-.1','h2$')],lines=[
+('hook','n','h1','Handelst du vielleicht zur falschen Uhrzeit?',None,.12),
+('hook','p','q1','Gibt es eine falsche?',None,.15),('hook','n','h2','Oh ja.',None,.35),
+('problem','n','p1','Unter der Woche ist der Markt fast immer offen. Aber er ist nicht immer wach.',None,.3),
+('nacht','n','w1','Pip sitzt um drei Uhr nachts vor dem Goldchart. Er wartet. Und wartet.','Pip sitzt um 3 Uhr nachts vor dem Goldchart. Er wartet. Und wartet.',.1),
+('nacht','p','q2','Gleich geht es los.',None,.2),
+('nacht','n','w2','Bis acht Uhr bewegt sich Gold nicht mal vier Dollar.','Bis 8 Uhr bewegt sich Gold nicht mal 4 Dollar.',.3),
+('tag','n','w3','Am Nachmittag sind es achtunddreißig Dollar. Und Pip schläft.','Am Nachmittag sind es 38 Dollar. Und Pip schläft.',.25),
+('tag','p','q3','Habe ich was verpasst?',None,.4),
+('plan','n','l1','Merk dir drei Zeiten. Nachts Asien, oft ruhig. Ab neun Uhr London. Ab vierzehn Uhr New York.','Merk dir drei Zeiten. Nachts Asien, oft ruhig. Ab 9 Uhr London. Ab 14 Uhr New York.',.3),
+('balken','n','l2','Am Nachmittag sind London und New York zusammen wach. Gold bewegt sich dann rund dreimal so viel wie früh um fünf.','Am Nachmittag sind London und New York zusammen wach. Gold bewegt sich dann rund dreimal so viel wie früh um 5.',.35),
+('vorteil','n','v1','Dein Vorteil: Du bist da, wenn etwas passiert. Und nachts schläfst du.',None,.1),('vorteil','p','q4','Endlich.',None,.25),
+('vorteil','n','v2','Aber Achtung: Mehr Bewegung heißt auch mehr Risiko.',None,.35),
+('cta','n','c1','Folg mir für Lektion siebenundzwanzig. Und jetzt schau mal auf die Uhr.','Folg mir für Lektion 27. Und jetzt schau mal auf die Uhr.',.1)],
+sfx=[('h1+.05','tick2'),('h1+.75','tick2'),('h1+1.45','tick2'),('h2+.1','boom',.8),('p1-.25','whoosh'),('p1:wach.','yawnpop'),('w1-.25','whoosh'),('w1:wartet.','tick2'),('w2:vier','pop'),
+('w3-.25','whoosh'),('w3:achtunddreißig','chime'),('q3-.1','pop'),('l1-.28','whoosh'),('l1:Asien,-.25','pop',.5),('l1:London.','ding'),('l1:New','ding2'),('l2-.25','whoosh'),('l2:dreimal','chime',.7),('v1-.25','whoosh'),('q4-.1','pop'),('v2','boom',.6),('c1-.25','whoosh'),('c1:schau-.1','whoosh')],
+cues=dict(oh='h2',asien='l1:Asien,',lon='l1:London.-.3',ny='l1:New-.4',drei='l2:rund',frueh='l2:früh',acht='v2',schau='c1:schau-.05',schlaf='w3:Und',mv='w3+.1',q3='q3',q4='q4',warten='w1:Er',w2='w2'))
+EP['27']=dict(turn='l1',quiet=[('q1-.1','h2$')],lines=[
+('hook','n','h1','Kennst du den Chef vom DAX?',None,.12),('hook','p','q1','Klar. Netter Typ!',None,.12),('hook','n','h2','Den gibt es gar nicht.',None,.4),
+('korb','n','p1','Der DAX ist keine Firma. Er ist ein Korb mit vierzig großen deutschen Firmen.','Der DAX ist keine Firma. Er ist ein Korb mit 40 großen deutschen Firmen.',.3),
+('alles','n','p2','Viele setzen trotzdem alles auf eine einzige Firma. Pip auch.',None,.1),('alles','p','q2','Die fällt doch nie!',None,.35),
+('crash','n','w1','Achtzehnter Juni zweitausendzwanzig. Die Aktie von Wirecard fällt an einem Tag um zweiundsechzig Prozent.','18. Juni 2020. Die Aktie von Wirecard fällt an einem Tag um 62 Prozent.',.2),
+('crash','p','q3','Da war mein ganzes Geld drin.',None,.45),
+('vergleich','n','l1','Und der Korb? Der DAX fällt am selben Tag nicht mal ein Prozent. Denn eine Firma ist nur ein kleiner Teil davon.','Und der Korb? Der DAX fällt am selben Tag nicht mal 1 Prozent. Denn eine Firma ist nur ein kleiner Teil davon.',.35),
+('drei','n','l2','Drei Körbe solltest du kennen. DAX: Deutschland. Dow Jones: dreißig große Firmen aus den USA. Nasdaq hundert: viel Technik.','Drei Körbe solltest du kennen. DAX: Deutschland. Dow Jones: 30 große Firmen aus den USA. Nasdaq 100: viel Technik.',.35),
+('vorteil','n','v1','Dein Vorteil: Eine einzelne Firma macht dir nicht alles kaputt.',None,.2),
+('vorteil','n','v2','Aber auch ein Korb kann fallen. Im März zweitausendzwanzig verlor der DAX zwölf Prozent an einem Tag.','Aber auch ein Korb kann fallen. Im März 2020 verlor der DAX 12 Prozent an einem Tag.',.35),
+('cta','n','c1','Folg mir für Lektion achtundzwanzig. Und grüß mir den Chef vom DAX.','Folg mir für Lektion 28. Und grüß mir den Chef vom DAX.',.1)],
+sfx=[('h2-.12','whoosh'),('h2+.3','boom'),('p1-.25','whoosh'),('p1:Korb','pop'),('p1:vierzig','chime',.7),('p2-.25','whoosh'),('p2:einzige','pop'),('w1-.25','whoosh'),('w1:fällt','fall',1.6),('w1:zweiundsechzig','boom'),
+('l1-.28','whoosh'),('l1:Prozent.-.2','pop'),('l1:kleiner','ding'),('l2-.25','whoosh'),('l2:DAX:','ding'),('l2:Dow','ding'),('l2:Nasdaq','ding2'),('v1-.25','whoosh'),('v2:zwölf','boom',.7),('c1-.25','whoosh'),('c1:grüß-.1','whoosh')],
+cues=dict(weg='h2:gibt',korb='p1:Korb',vier='p1:vierzig',eine='p2:einzige',fall='w1:Die',sechs='w1:zweiundsechzig',ein='l1:nicht',teil='l1:Denn',dax='l2:DAX:',dow='l2:Dow',nas='l2:Nasdaq',v2='v2',zwoelf='v2:zwölf',gruss='c1:grüß-.05'))
+EP['28']=dict(turn='l1',quiet=[('q1-.1','h2$')],lines=[
+('hook','n','h1','Du hast drei Trades offen. Wie viele Wetten sind das?','Du hast 3 Trades offen. Wie viele Wetten sind das?',.12),('hook','p','q1','Na, drei!',None,.12),('hook','n','h2','Vielleicht nur eine.',None,.4),
+('problem','n','p1','Euro, Pfund und Gold werden oft in Dollar gehandelt. Wird der Dollar stark, fallen oft alle drei.',None,.3),
+('kauf','n','w1','Pip kauft alle drei. Er glaubt, so ist er sicher.',None,.1),('kauf','p','q2','Einer gewinnt immer!',None,.3),
+('sturz','n','w2','Siebzehnter Juni zweitausendeinundzwanzig. Euro runter. Pfund runter. Gold runter.','17. Juni 2021. Euro runter. Pfund runter. Gold runter.',.15),
+('sturz','n','w3','Dreimal achtzig Dollar. Alles weg an einem Tag.','Dreimal 80 Dollar. Alles weg an einem Tag.',.15),('sturz','p','q3','Alle drei? Echt jetzt?',None,.45),
+('paar','n','l1','Das nennt man Korrelation. Zweitausendeinundzwanzig liefen Euro und Pfund an sieben von zehn Tagen in dieselbe Richtung.','Das nennt man Korrelation. 2021 liefen Euro und Pfund an 7 von 10 Tagen in dieselbe Richtung.',.35),
+('teilen','n','l2','Also zählt Pip alle drei als eine Wette. Und teilt sein Risiko durch drei.','Also zählt Pip alle drei als eine Wette. Und teilt sein Risiko durch 3.',.2),
+('teilen','n','l3','Gleicher Tag, gleicher Fehler. Jetzt kostet er rund achtzig Dollar statt zweihundertvierzig.','Gleicher Tag, gleicher Fehler. Jetzt kostet er rund 80 Dollar statt 240.',.35),
+('vorteil','n','v1','Dein Vorteil: Ein schlechter Tag bleibt ein kleiner Verlust. Aber Achtung: Solche Zusammenhänge können sich ändern.',None,.35),
+('cta','n','c1','Folg mir für Lektion neunundzwanzig. Und zähl mal deine offenen Trades.','Folg mir für Lektion 29. Und zähl mal deine offenen Trades.',.1)],
+sfx=[('h2-.1','whoosh'),('h2:eine.','boom'),('p1-.25','whoosh'),('p1:Wird','boom',.6),('p1:fallen','fall',1.1),('w1-.25','whoosh'),('w1:Pip+.1','click'),('w1:kauft+.1','click'),('w1:alle+.1','click'),('w2-.25','whoosh'),('w2:Euro','boom',.6),('w2:Pfund','boom',.7),('w2:Gold','boom',.8),('w3:weg','coin'),
+('l1-.28','whoosh'),('l1:sieben','chime',.7),('l2-.25','whoosh'),('l2:teilt','pop'),('l3:achtzig','chime',.7),('v1-.25','whoosh'),('v1:Aber','pop'),('c1-.25','whoosh'),('c1:zähl-.1','whoosh')],
+cues=dict(eine='h2',stark='p1:Wird',fallen='p1:fallen',k1='w1:Pip+.1',k2='w1:kauft+.1',k3='w1:alle+.1',e='w2:Euro',p='w2:Pfund',g='w2:Gold',drei='w3',sieben='l1:sieben',zwei='l1:Zweitausend',teilt='l2:Und',acht='l3:Jetzt',aber='v1:Aber',zaehl='c1:zähl-.05'))
+EP['29']=dict(turn='l1',quiet=[('q1-.1','h2$')],lines=[
+('hook','n','h1','Weißt du, was ein Pip ist?',None,.12),('hook','p','q1','Na, ich!',None,.12),('hook','n','h2','Fast. Und das kostet viele richtig Geld.',None,.35),
+('pip','n','p1','Ein Pip ist ein winziger Schritt im Preis. Bei Euro Dollar die vierte Stelle nach dem Komma.','Ein Pip ist ein winziger Schritt im Preis. Bei Euro/Dollar die vierte Stelle nach dem Komma.',.3),
+('lot','n','p2','Ein Lot ist, wie groß du handelst. Und genau da passiert der Fehler.',None,.25),
+('verlust','n','w1','Pip kauft Euro mit einem ganzen Lot. Ohne zu rechnen.',None,.1),('verlust','p','q2','Eins klingt doch klein!',None,.25),
+('verlust','n','w2','Der Preis fällt um dreißig Pips. Das sind dreihundert Dollar.','Der Preis fällt um 30 Pips. Das sind 300 Dollar.',.2),('verlust','p','q3','So viel? Für so wenig?',None,.45),
+('klein','n','l1','Mit einem Hundertstel davon wären es drei Dollar. Gleicher Chart, gleiche Bewegung.','Mit einem Hundertstel davon wären es 3 Dollar. Gleicher Chart, gleiche Bewegung.',.35),
+('formel','n','l2','Rechne also vorher. Du willst höchstens zwanzig Dollar riskieren? Und dein Stop ist zwanzig Pips weg? Dann nimm null Komma eins Lot.','Rechne also vorher. Du willst höchstens 20 Dollar riskieren? Und dein Stop ist 20 Pips weg? Dann nimm 0,1 Lot.',.2),
+('formel','n','l3','Ist er doppelt so weit weg, nimm nur die Hälfte.',None,.35),
+('vorteil','n','v1','Dein Vorteil: Du riskierst immer gleich viel. Egal, wie weit der Stop weg ist.',None,.2),('vorteil','n','v2','Bei Gold rechnet jeder Broker anders. Also vorher prüfen.',None,.35),
+('cta','n','c1','Folg mir für Lektion dreißig. Und jetzt mal ehrlich:','Folg mir für Lektion 30. Und jetzt mal ehrlich:',.1)],
+sfx=[('h2-.1','whoosh'),('h2:kostet','boom'),('p1-.25','whoosh'),('p1:winziger','tick2'),('p1:vierte','ding'),('p2-.25','whoosh'),('p2:groß','pop'),('p2:Fehler.','boom',.6),('w1-.25','whoosh'),('w1:Lot.','click'),('w2:fällt','fall',1.2),('w2:dreihundert','boom'),
+('l1-.28','whoosh'),('l1:drei','chime',.7),('l2-.25','whoosh'),('l2:zwanzig','pop'),('l2:Pips','pop'),('l2:null','chime'),('l3:Hälfte.','chime',.7),('v1-.25','whoosh'),('v2','pop'),('c1-.25','whoosh'),('c1:jetzt-.1','whoosh')],
+cues=dict(kostet='h2:Und',winzig='p1:winziger',vierte='p1:vierte',gross='p2:groß',fehler='p2:Und',lot='w1:Lot.',faellt='w2:fällt',drei='w2:Das',l1='l1',d3='l1:wären',l2='l2',zwanzig='l2:Du',stop='l2:Und',nimm='l2:Dann',l3='l3',haelfte='l3:nimm',v2='v2',ehrlich='c1:jetzt-.05'))
