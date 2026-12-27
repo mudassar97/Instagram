@@ -10,7 +10,7 @@ from playwright.sync_api import sync_playwright
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TOOLS = os.path.join(ROOT, 'tools')
 REPO_RAW = 'https://raw.githubusercontent.com/mudassar97/instagram/main/'
-TAGS = '#chartführerschein #tradinglernen #tradingfüranfänger #börse #börsenwissen #tradingview #tradingdeutsch #trading'
+TAGS = '#tradinglernen #tradingfüranfänger #börsenwissen #tradingview #chartführerschein'  # Instagram erlaubt seit Dez. 2025 max. 5 Hashtags
 
 
 def chrome_path():
