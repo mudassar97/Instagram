@@ -1,0 +1,50 @@
+[
+ {
+  "id": "hook",
+  "k": "Hook",
+  "sp": 1.22,
+  "say": "Kaufst du auch immer dann, wenn der Kurs schon gestiegen ist?"
+ },
+ {
+  "id": "problem",
+  "k": "Problem",
+  "sp": 1.22,
+  "say": "Dann kennst du Fomo. Die Angst, etwas zu verpassen. Du kaufst nicht, weil du einen Plan hast, sondern weil alle anderen schon drin sind."
+ },
+ {
+  "id": "wirk1",
+  "k": "Auswirkung",
+  "sp": 1.22,
+  "say": "Das ist Gold am vierundzwanzigsten Februar zweitausendzweiundzwanzig. Der Kurs schießt nach oben. Pip hält es nicht mehr aus und kauft."
+ },
+ {
+  "id": "wirk2",
+  "k": "Auswirkung",
+  "sp": 1.22,
+  "say": "Neun Stunden später ist Gold fast hundert Dollar tiefer. Mit null Komma eins Lot fehlen Pip rund neunhundertfünfzig Dollar."
+ },
+ {
+  "id": "loes1",
+  "k": "Lösung",
+  "sp": 1.22,
+  "say": "Die Lösung: Warte auf den Rücksetzer. Fünf Tage später bricht Gold wieder aus. Diesmal rennt Pip nicht hinterher."
+ },
+ {
+  "id": "loes2",
+  "k": "Lösung",
+  "sp": 1.22,
+  "say": "Er wartet, bis der Kurs zum Ausbruch zurückkommt. Erst dort steigt er ein, mit einem Stop-Loss direkt darunter."
+ },
+ {
+  "id": "vorteil",
+  "k": "Vorteil",
+  "sp": 1.22,
+  "say": "Der Vorteil: Pip weiß vorher, was er riskiert. Rund achtzig Dollar, statt neunhundertfünfzig. Das klappt nicht jedes Mal. Aber ein Fehler kostet ihn nicht mehr das Konto."
+ },
+ {
+  "id": "cta",
+  "k": "Schluss",
+  "sp": 1.22,
+  "say": "Schick das dem Freund, der immer zu spät kauft."
+ }
+]
