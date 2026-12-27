@@ -62,7 +62,8 @@ def main():
         print('Seitenfehler:', errs)
 
     t = info['topic']; pts = [x for x in info['points'] if x][:3]
-    lines = [f'Lektion {nr}/{nl}: {t} 📈', '', info['def'], '']
+    first = f'{t} 📈 Lektion {nr} im Chart-Führerschein' if t.endswith('?') else f'{t} einfach erklärt 📈 Lektion {nr} im Chart-Führerschein'
+    lines = [first, '', info['def'], '']  # Suchbegriff zuerst, Lektionsnummer danach
     lines += [f'› {x}' for x in pts] + ['']
     prev = f'Lektion {nr - 1} verpasst? Sie ist direkt davor in meinem Profil. ' if nr > 1 else ''
     nxt = f' für Lektion {nr + 1}: {info["next"]}' if info['next'] else ''
