@@ -205,28 +205,28 @@
    },
    {
     "lektion": 27,
-    "datum": "2026-12-29",
+    "datum": "2026-12-28",
     "video": "lektion-27-v3.mp4",
     "buffer_id": "6b3195ecda623337d254ee57",
-    "status": "geplant"
+    "status": "gepostet"
    },
    {
     "lektion": 28,
-    "datum": "2026-12-30",
+    "datum": "2026-12-29",
     "video": "lektion-28-v3.mp4",
     "buffer_id": "6b3195ecda623337d254ee58",
     "status": "geplant"
    },
    {
     "lektion": 29,
-    "datum": "2026-12-31",
+    "datum": "2026-12-30",
     "video": "lektion-29-v3.mp4",
     "buffer_id": "6b3195edff2c8162da9660f5",
     "status": "geplant"
    },
    {
     "lektion": 30,
-    "datum": "2027-01-01",
+    "datum": "2026-12-31",
     "video": "lektion-30.mp4",
     "buffer_id": "6b32c8d3bea326270003b00b",
     "status": "geplant"
