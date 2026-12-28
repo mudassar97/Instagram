@@ -29,7 +29,9 @@ MON='januar februar märz april mai juni juli august september oktober november 
 def norm(s):
     s=s.lower().replace('%',' prozent').replace('$',' dollar').replace('€',' euro').replace('stop loss','stop-loss')
     s=re.sub(r'(\d+)\.\s*(?='+'|'.join(MON)+')',lambda m:num2words(int(m[1]),lang='de',to='ordinal')+'r ',s); s=re.sub(r'(?<=\d)\.(?=\d{3})','',s)
-    s=re.sub(r'\d+,\d+|\d+',lambda m:num2words(float(m[0].replace(',','.')) if ',' in m[0] else int(m[0]),lang='de'),s); return re.sub('[^a-zäöüß]','',s)
+    s=re.sub(r'\d+,\d+|\d+',lambda m:num2words(float(m[0].replace(',','.')) if ',' in m[0] else int(m[0]),lang='de'),s); s=re.sub('[^a-zäöüß]','',s)
+    for w,e in zip('elf zwölf dreizehn vierzehn fünfzehn sechzehn siebzehn achtzehn neunzehn'.split(),'ein zwei drei vier fünf sechs sieben acht neun'.split()): s=s.replace(w+'hundert','eintausend'+e+'hundert')   # zwoelfhundert = 1200
+    return s
 def gleich(a,b): return difflib.SequenceMatcher(None,norm(a),norm(b)).ratio()
 def folge(n):
     g={}; exec(open(f'{R}folgen/{n}/skript.py').read(),g); return g['E']
