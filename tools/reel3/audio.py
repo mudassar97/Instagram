@@ -19,17 +19,20 @@ def nm(s):
     return re.sub('[^a-zäöüß0-9$%]','',s)
 def voice(who,k,t):
     f=f'{B}{who}_{k}.wav'; mk=f+'.txt'
-    if os.path.exists(f) and os.path.exists(mk) and open(mk).read()==t: return lev(sf.read(f,dtype='float32')[0])
+    if os.path.exists(f) and os.path.exists(mk) and open(mk).read()==t+('|c04' if who=='p' else ''): return lev(sf.read(f,dtype='float32')[0])
     V,tts,bg=eng(); V.trim=trim; best=None
-    for i in range(7 if who=='p' else 5):
-        a=V.shape(trim(V.say(t,8,[1.05,1.0,.96][i%3])[0]),SR,1.0,0) if who=='p' else trim(tts.say(t,5,[1.22,1.2,1.17][i%3],16)[0])
+    if who=='p': import pipvoice as PV
+    for i in range(9 if who=='p' else 5):
+        if who=='p': a,f0,sp=PV.take(t,[1.0,.96,.92][i%3])
+        else: a=trim(tts.say(t,5,[1.22,1.2,1.17][i%3],16)[0])
         q=[]
         for g in (0,.55):
             b=np.zeros(len(a)+13000,np.float32); b[6000:6000+len(a)]=lev(a); h=V.asr(b+np.resize(bg,len(b))*g,SR); q.append(difflib.SequenceMatcher(None,nm(t),nm(h)).ratio())
         s=sum(q)
+        if who=='p': s+=min(sp,10)*.004-.5*max(0,abs(np.log2(f0/230))-.33)
         if best is None or s>best[0]: best=(s,a,h)
-        if s>1.985: break
-    print('OUT',who,k,round(best[0]/2,2),best[2],flush=True); sf.write(f,best[1],SR); open(mk,'w').write(t); return lev(best[1])
+        if s>1.985 and (who=='n' or i>=4): break
+    print('OUT',who,k,round(best[0]/2,2),best[2],flush=True); sf.write(f,best[1],SR); open(mk,'w').write(t+('|c04' if who=='p' else '')); return lev(best[1])
 def words(a,say,show):
     ws=say.split(); sh=(show or say).split()
     e=np.array([np.sqrt((a[i:i+441]**2).mean()) for i in range(0,len(a)-441,441)]); q=e<.012; gaps=[];i=0
