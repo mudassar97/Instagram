@@ -1,38 +1,25 @@
-# Aufruf: python3 audio.py <folge>   -> build/<folge>/mix.wav, timing.json
-import os,sys,json,re,itertools,difflib,numpy as np,soundfile as sf
-R='/home/claude/reel3/'; sys.path[:0]=[R,'/home/claude/tts']
-from scripts import EP
-n=sys.argv[1]; E=EP[n]; B=f'{R}build/{n}/'; os.makedirs(B,exist_ok=True); SR=44100; rng=np.random.default_rng(int(n)); LS=E['lines']; _m={}
-def eng():
-    if not _m:
-        import voices as V,tts; _m.update(V=V,tts=tts); os.chdir('/home/claude/tts')
-        g=np.zeros(4*SR,np.float32); b=60/104
-        for i in range(13): x=np.arange(int(.8*SR))/SR; k=int(i*b/2*SR); a=(.05*np.exp(-x*3.6)*np.sin(2*np.pi*[440,523,659][i%3]*x)).astype(np.float32); g[k:k+len(a)]+=a[:len(g)-k]
-        _m['bg']=g
-    return _m['V'],_m['tts'],_m['bg']
-def trim(a): i=np.where(abs(a)>.006)[0]; return a[max(0,i[0]-300):min(len(a),i[-1]+3200)]
-def lev(a): return a/(np.sqrt((a[abs(a)>.02]**2).mean())+1e-9)*.11
-NUM=[('siebenundzwanzig','27'),('achtundzwanzig','28'),('neunundzwanzig','29'),('achtzehnter juni zweitausendzwanzig','18 juni 2020'),('siebzehnter juni zweitausendeinundzwanzig','17 juni 2021'),('zweitausendeinundzwanzig','2021'),('zweitausendzwanzig','2020'),('zweihundertvierzig','240'),('dreihundert','300'),('achtunddreißig','38'),('zweiundsechzig','62'),('vierzehn','14'),('vierzig','40'),('achtzig','80'),('zwanzig','20'),('dreißig','30'),('hundertstel','100stel'),('hundert','100'),('null komma eins','0,1'),('zwölf','12'),('zehn','10'),('acht ','8 '),('fünf','5'),('sieben ','7 '),('neun ','9 '),('vier ','4 '),('drei ','3 '),('prozent','%'),('dollar','$')]
-def nm(s):
-    s=s.lower()
-    for a,b in NUM: s=s.replace(a,b)
-    return re.sub('[^a-zäöüß0-9$%]','',s)
+# python3 audio.py <folge>  -> Sprache, Geraeusche, Musik und Zeitplan (build/<folge>/mix.wav, timing.json)
+import os,sys,json,re,itertools,difflib,numpy as np,soundfile as sf; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+import kern as V; from kern import SR,WERK,lev
+n=sys.argv[1]; E=V.folge(n); B=f'{WERK}build/{n}/'; os.makedirs(B,exist_ok=True); rng=np.random.default_rng(int(n)); LS=E['lines']
+def _bg():
+    g=np.zeros(4*SR,np.float32); b=60/104
+    for i in range(13): x=np.arange(int(.8*SR))/SR; k=int(i*b/2*SR); a=(.05*np.exp(-x*3.6)*np.sin(2*np.pi*[440,523,659][i%3]*x)).astype(np.float32); g[k:k+len(a)]+=a[:len(g)-k]
+    return g
+BGM=_bg()
 def voice(who,k,t):
     f=f'{B}{who}_{k}.wav'; mk=f+'.txt'
-    if os.path.exists(f) and os.path.exists(mk) and open(mk).read()==t+('|c04' if who=='p' else ''): return lev(sf.read(f,dtype='float32')[0])
-    V,tts,bg=eng(); V.trim=trim; best=None
-    if who=='p': import pipvoice as PV
-    for i in range(9 if who=='p' else 5):
-        if who=='p': a,f0,sp=PV.take(t,[1.0,.96,.92][i%3])
-        else: a=trim(tts.say(t,5,[1.22,1.2,1.17][i%3],16)[0])
-        q=[]
+    if os.path.exists(f) and os.path.exists(mk) and open(mk).read()==t: return lev(sf.read(f,dtype='float32')[0])
+    best=None
+    for i in range(10 if who=='p' else 6):
+        a=V.pip(t,[1.0,.96,.92][i%3]) if who=='p' else V.erzaehler(t,[1.22,1.2,1.17][i%3]); q=[]
         for g in (0,.55):
-            b=np.zeros(len(a)+13000,np.float32); b[6000:6000+len(a)]=lev(a); h=V.asr(b+np.resize(bg,len(b))*g,SR); q.append(difflib.SequenceMatcher(None,nm(t),nm(h)).ratio())
+            b=np.zeros(len(a)+13000,np.float32); b[6000:6000+len(a)]=lev(a); h=V.hoere(b+np.resize(BGM,len(b))*g); q.append(V.gleich(t,h))
         s=sum(q)
-        if who=='p': s+=min(sp,10)*.004-.5*max(0,abs(np.log2(f0/230))-.33)
-        if best is None or s>best[0]: best=(s,a,h)
-        if s>1.985 and (who=='n' or i>=4): break
-    print('OUT',who,k,round(best[0]/2,2),best[2],flush=True); sf.write(f,best[1],SR); open(mk,'w').write(t+('|c04' if who=='p' else '')); return lev(best[1])
+        if who=='p': f0,sp=V.ton(a); s+=min(sp,10)*.004-.5*max(0,abs(np.log2(max(f0,60)/230))-.33)
+        if best is None or s>best[0]: best=(s,a,h,sum(q)/2)
+        if sum(q)>1.96 and (who=='n' or i>=4): break
+    print('SATZ',who,k,round(best[3],2),'OK' if best[3]>.9 else 'PRUEFEN, gehoert: '+best[2],flush=True); sf.write(f,best[1],SR); open(mk,'w').write(t); return lev(best[1])
 def words(a,say,show):
     ws=say.split(); sh=(show or say).split()
     e=np.array([np.sqrt((a[i:i+441]**2).mean()) for i in range(0,len(a)-441,441)]); q=e<.012; gaps=[];i=0
@@ -78,7 +65,11 @@ LN={l['k']:l for l in T}
 def at(s):
     m=re.match(r'^(.*?)([+-]\.?\d[\d.]*)?$',s); b,o=m.group(1),float(m.group(2) or 0)
     if b.endswith('$'): return LN[b[:-1]]['t1']+o
-    if ':' in b: k,w=b.split(':',1); return next(x for v,x in SP[k] if v.startswith(w) or w in v)+o
+    if ':' in b:
+        k,w=b.split(':',1); z=[x for v,x in SP[k] if v.startswith(w)] or [x for v,x in SP[k] if w in v]
+        if not z: raise SystemExit(f'ANKER FEHLT: {s} (Woerter in {k}: '+' '.join(v for v,_ in SP[k])+')')
+        return z[0]+o
+    if b not in LN: raise SystemExit(f'ANKER FEHLT: {s}')
     return LN[b]['t0']+o
 N=int(t*SR); v=np.zeros(N,np.float32)
 for q,a in P: i=int(q*SR); v[i:i+len(a)]+=a[:N-i]
@@ -118,4 +109,5 @@ m=m[:N]
 for u,w in Q: m[int(u*SR):int(w*SR)]*=.12
 e=np.convolve(np.repeat(np.array(env),SR//30)[:N],np.ones(4410)/4410,'same'); e=np.pad(e,(0,N-len(e))); duck=1-.6*np.clip(e/.06,0,1)
 sf.write(B+'mix.wav',np.clip(v+sfx*.55+m*.5*duck,-1,1),SR)
-json.dump(dict(nr=n,total=t,lines=T,env=env,cue={k:round(at(s),3) for k,s in E['cues'].items()}),open(B+'timing.json','w'),ensure_ascii=False); print('OUT dauer',n,round(t,1))
+for q_,s_ in [(k,v) for k,v in E['cues'].items()]: at(s_)
+json.dump(dict(nr=n,total=t,lines=T,env=env,cue={k:round(at(s),3) for k,s in E['cues'].items()}),open(B+'timing.json','w'),ensure_ascii=False); print('DAUER',n,round(t,1),'s', '' if 30<=t<=50 else 'ZIEL 32 BIS 48 SEKUNDEN'); [print('ZEIT',l['scene'],l['k'],l['t0'],l['t1'],l['text']) for l in T]

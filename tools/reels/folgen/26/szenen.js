@@ -1,6 +1,6 @@
 const A=DATA.G26,HR=DATA.H,i3=idx(A,'2021-10-13T03:00:00'),i8=idx(A,'2021-10-13T07:45:00'),i14=idx(A,'2021-10-13T14:00:00'),i18=idx(A,'2021-10-13T17:45:00');
 const hhmm=h=>String(Math.floor(h)%24).padStart(2,'0')+':'+String(Math.floor(h%1*60)).padStart(2,'0');
-const EP={label:'CHART-FÜHRERSCHEIN · LEKTION 26',loop:C.schau,note:'Gold, 13.10.2021 und Schnitt 2019 bis März 2022 · Keine Anlageberatung · 18+ · KI-Stimmen',draw:{
+const EP={label:'CHART-FÜHRERSCHEIN · LEKTION 26',loop:C.schau,draw:{
 hook(t){const oh=t>C.oh;x.drawImage(oh?BG.red:BG.blue,0,0);if(!oh){stars(t);moon(900,520,62)}oh?floor(t):floor(t,'#141c28','#1b2636');x.save();const z=1+.1*io((t-C.oh)/.3);x.translate(W/2,770);x.scale(z,z);x.rotate(oh?Math.sin(t*40)*.05*hit(t,C.oh,1,3):0);clock(0,0,270,3+t*.012,oh);x.restore();
  pip(W/2,1424,1,t>K.q1.t0-.1&&!oh?'think':oh?'shock':'sad',t,{look:oh?[0,-1]:[Math.sin(t*2)*.5,-.8],sweat:oh});if(oh)vign(.4*hit(t,C.oh,1,1.2));head(oh?'Oh ja.':'Falsche Uhrzeit?',oh?C.oh:-1,t,['falsche','ja.'],oh?'#ff7a70':GL,96)},
 problem(t,u,e){x.drawImage(BG.gold,0,0);floor(t);dust(t);const wach=t>K.p1.words.find(w=>w.w==='wach.').t0-.9,h=(u*5.2)%24;['Mo','Di','Mi','Do','Fr'].forEach((d,i)=>at(150+i*195,560,(u-.15-i*.12)/.3,()=>{card(-82,-70,164,140,'#0d3b2f',22,UP);tx(d,0,4,58);tx('offen',0,46,28,'#5fe3bd','center',700)}));

@@ -1,0 +1,16 @@
+E=dict(turn='l1',quiet=[('q1-.1','h2$')],lines=[
+('hook','n','h1','Mit einem Klick kannst du hunderttausend Euro bewegen.','Mit einem Klick kannst du 100.000 Euro bewegen.',.12),
+('hook','p','q1','Bin ich jetzt reich?',None,.14),('hook','n','h2','Nein. Aber vielleicht bald arm.',None,.38),
+('lot','n','p1','Schuld ist die Größe. Ein Standardlot sind hunderttausend Einheiten. Viele klicken drauf und wissen das gar nicht.','Schuld ist die Größe. Ein Standardlot sind 100.000 Einheiten. Viele klicken drauf und wissen das gar nicht.',.3),
+('kauf','n','w1','Pip hat fünftausend Dollar. Er kauft Euro mit einem ganzen Standardlot.','Pip hat 5.000 Dollar. Er kauft Euro mit einem ganzen Standardlot.',.1),
+('kauf','p','q2','Groß denken, groß gewinnen!',None,.3),
+('sturz','n','w2','Dann fällt der Euro um ein Prozent. Drei Stunden später fehlen rund zwölfhundert Dollar.','Dann fällt der Euro um 1 Prozent. Drei Stunden später fehlen rund 1.200 Dollar.',.2),
+('sturz','p','q3','So groß wollte ich nicht denken.',None,.45),
+('groessen','n','l1','Zum Glück geht es auch kleiner. Das Minilot: zehntausend Einheiten. Das Mikrolot: nur tausend.','Zum Glück geht es auch kleiner. Das Minilot: 10.000 Einheiten. Das Mikrolot: nur 1.000.',.35),
+('vergleich','n','l2','Gleicher Abend, gleicher Fehler. Mit einem Mikrolot fehlen Pip nur zwölf Dollar.','Gleicher Abend, gleicher Fehler. Mit einem Mikrolot fehlen Pip nur 12 Dollar.',.35),
+('vorteil','n','v1','Dein Vorteil: Fehler bleiben billig. Du kannst in Ruhe lernen.',None,.12),('vorteil','p','q4','Klein ist auch schön.',None,.25),
+('vorteil','n','v2','Aber auch kleine Trades können verlieren.',None,.35),
+('cta','n','c1','Folg mir für Lektion einunddreißig. Und denk dran:','Folg mir für Lektion 31. Und denk dran:',.1)],
+sfx=[('h1:Klick','click'),('h1:hunderttausend','coin'),('h2-.1','whoosh'),('h2:arm.','boom'),('p1-.25','whoosh'),('p1:hunderttausend','boom',.7),('w1-.25','whoosh'),('w1:Standardlot.','click'),('w2-.2','whoosh'),('w2:fällt','fall',1.8),('w2:zwölfhundert','boom'),
+('l1-.28','whoosh'),('l1:Minilot:','pop'),('l1:Mikrolot:','ding'),('l2-.25','whoosh'),('l2:zwölf','chime',.7),('v1-.25','whoosh'),('q4-.1','pop'),('v2','boom',.6),('c1-.25','whoosh'),('c1:denk-.1','whoosh')],
+cues=dict(klick='h1:Klick',geld='h1:hunderttausend',arm='h2',gross='p1:Ein',viele='p1:Viele',lot='w1:Standardlot.',faellt='w2:Dann',weg='w2:fehlen',mini='l1:Das',mikro='l1:Mikrolot:-.2',zwoelf='l2:fehlen',v2='v2',dran='c1:denk-.05'))

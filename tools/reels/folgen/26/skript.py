@@ -1,0 +1,17 @@
+E=dict(turn='l1',quiet=[('q1-.1','h2$')],lines=[
+('hook','n','h1','Handelst du vielleicht zur falschen Uhrzeit?',None,.12),
+('hook','p','q1','Gibt es eine falsche?',None,.15),('hook','n','h2','Oh ja.',None,.35),
+('problem','n','p1','Unter der Woche ist der Markt fast immer offen. Aber er ist nicht immer wach.',None,.3),
+('nacht','n','w1','Pip sitzt um drei Uhr nachts vor dem Goldchart. Er wartet. Und wartet.','Pip sitzt um 3 Uhr nachts vor dem Goldchart. Er wartet. Und wartet.',.1),
+('nacht','p','q2','Gleich geht es los.',None,.2),
+('nacht','n','w2','Bis acht Uhr bewegt sich Gold nicht mal vier Dollar.','Bis 8 Uhr bewegt sich Gold nicht mal 4 Dollar.',.3),
+('tag','n','w3','Am Nachmittag sind es achtunddreißig Dollar. Und Pip schläft.','Am Nachmittag sind es 38 Dollar. Und Pip schläft.',.25),
+('tag','p','q3','Habe ich was verpasst?',None,.4),
+('plan','n','l1','Merk dir drei Zeiten. Nachts Asien, oft ruhig. Ab neun Uhr London. Ab vierzehn Uhr New York.','Merk dir drei Zeiten. Nachts Asien, oft ruhig. Ab 9 Uhr London. Ab 14 Uhr New York.',.3),
+('balken','n','l2','Am Nachmittag sind London und New York zusammen wach. Gold bewegt sich dann rund dreimal so viel wie früh um fünf.','Am Nachmittag sind London und New York zusammen wach. Gold bewegt sich dann rund dreimal so viel wie früh um 5.',.35),
+('vorteil','n','v1','Dein Vorteil: Du bist da, wenn etwas passiert. Und nachts schläfst du.',None,.1),('vorteil','p','q4','Endlich.',None,.25),
+('vorteil','n','v2','Aber Achtung: Mehr Bewegung heißt auch mehr Risiko.',None,.35),
+('cta','n','c1','Folg mir für Lektion siebenundzwanzig. Und jetzt schau mal auf die Uhr.','Folg mir für Lektion 27. Und jetzt schau mal auf die Uhr.',.1)],
+sfx=[('h1+.05','tick2'),('h1+.75','tick2'),('h1+1.45','tick2'),('h2+.1','boom',.8),('p1-.25','whoosh'),('p1:wach.','yawnpop'),('w1-.25','whoosh'),('w1:wartet.','tick2'),('w2:vier','pop'),
+('w3-.25','whoosh'),('w3:achtunddreißig','chime'),('q3-.1','pop'),('l1-.28','whoosh'),('l1:Asien,-.25','pop',.5),('l1:London.','ding'),('l1:New','ding2'),('l2-.25','whoosh'),('l2:dreimal','chime',.7),('v1-.25','whoosh'),('q4-.1','pop'),('v2','boom',.6),('c1-.25','whoosh'),('c1:schau-.1','whoosh')],
+cues=dict(oh='h2',asien='l1:Asien,',lon='l1:London.-.3',ny='l1:New-.4',drei='l2:rund',frueh='l2:früh',acht='v2',schau='c1:schau-.05',schlaf='w3:Und',mv='w3+.1',q3='q3',q4='q4',warten='w1:Er',w2='w2'))

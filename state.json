@@ -1,184 +1,236 @@
 {
-  "naechste_lektion": 27,
+ "naechste_lektion": 27,
+ "uhrzeit": "19:00",
+ "zeitzone": "Europe/Berlin",
+ "kanal_id": "6b0c5f138541f09ecbe729b9",
+ "organisation_id": "671a9ab8763e7d0548a644b6",
+ "verlauf": [
+  {
+   "lektion": 1,
+   "datum": "2026-11-29",
+   "status": "gepostet"
+  },
+  {
+   "lektion": 2,
+   "datum": "2026-11-30",
+   "status": "gepostet"
+  },
+  {
+   "lektion": 3,
+   "datum": "2026-12-05",
+   "status": "gepostet",
+   "buffer_id": "6b1475af8f3fff7d72880a5d"
+  },
+  {
+   "lektion": 4,
+   "datum": "2026-12-06",
+   "status": "gepostet",
+   "buffer_id": "6b15598b8f3fff7d72f23ec6"
+  },
+  {
+   "lektion": 5,
+   "datum": "2026-12-07",
+   "status": "gepostet",
+   "buffer_id": "6b16ab354f61affd20001437"
+  },
+  {
+   "lektion": 6,
+   "datum": "2026-12-08",
+   "status": "gepostet",
+   "buffer_id": "6b17fc89a92cff667d658cd9",
+   "hinweis": "Buffer-Fehler am 08.12. (stuck processing), am 09.12. 09:41 nachgeholt"
+  },
+  {
+   "lektion": 7,
+   "datum": "2026-12-09",
+   "status": "gepostet",
+   "buffer_id": "6b194e11ceb57c9fba4b9bff",
+   "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
+  },
+  {
+   "lektion": 8,
+   "datum": "2026-12-10",
+   "status": "gepostet",
+   "buffer_id": "6b1a9fa14b3ea34360cb9692",
+   "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
+  },
+  {
+   "lektion": 9,
+   "datum": "2026-12-11",
+   "status": "gepostet",
+   "buffer_id": "6b1bf198a2410f7c17096a76",
+   "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
+  },
+  {
+   "lektion": 10,
+   "datum": "2026-12-12",
+   "status": "gepostet",
+   "buffer_id": "6b1d431de4127730e15f67af",
+   "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
+  },
+  {
+   "lektion": 11,
+   "datum": "2026-12-13",
+   "status": "gepostet",
+   "buffer_id": "6b1e94912efac0defc18ca3f",
+   "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
+  },
+  {
+   "lektion": 12,
+   "datum": "2026-12-14",
+   "status": "gepostet",
+   "buffer_id": "6b1fe6138e9324247c40a7ee",
+   "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
+  },
+  {
+   "lektion": 13,
+   "datum": "2026-12-15",
+   "status": "gepostet",
+   "buffer_id": "6b21379e4cf9744b83bd2c7c",
+   "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
+  },
+  {
+   "lektion": 14,
+   "datum": "2026-12-16",
+   "status": "gepostet",
+   "buffer_id": "6b22892946ff0d12fad667f1",
+   "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
+  },
+  {
+   "lektion": 15,
+   "datum": "2026-12-17",
+   "status": "gepostet",
+   "buffer_id": "6b23da9f1e8362c51a41ed21",
+   "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
+  },
+  {
+   "lektion": 16,
+   "datum": "2026-12-18",
+   "status": "gepostet",
+   "buffer_id": "6b252c0660466eaf3e7236f1",
+   "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
+  },
+  {
+   "lektion": 17,
+   "datum": "2026-12-19",
+   "status": "gepostet",
+   "buffer_id": "6b267d8a26775268ff4fe805",
+   "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
+  },
+  {
+   "lektion": 18,
+   "datum": "2026-12-20",
+   "status": "gepostet",
+   "buffer_id": "6b27cf0fc7a6e541bd371533",
+   "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
+  },
+  {
+   "lektion": 19,
+   "datum": "2026-12-21",
+   "status": "gepostet",
+   "buffer_id": "6b2920a6fecddc73fe9e5bea",
+   "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
+  },
+  {
+   "lektion": 20,
+   "datum": "2026-12-22",
+   "status": "gepostet",
+   "buffer_id": "6b2a722028707afd79da1470",
+   "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
+  },
+  {
+   "lektion": 21,
+   "datum": "2026-12-23",
+   "status": "gepostet",
+   "buffer_id": "6b2bc39beabbcce40bd329ee",
+   "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
+  },
+  {
+   "lektion": 22,
+   "datum": "2026-12-24",
+   "status": "gepostet",
+   "buffer_id": "6b2d1528a67e7d5caa926184",
+   "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
+  },
+  {
+   "lektion": 23,
+   "datum": "2026-12-25",
+   "status": "gepostet",
+   "buffer_id": "6b2e66bd20526577bb57b464",
+   "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt; Unterzeile Folie 3 an Diagramm angepasst"
+  },
+  {
+   "lektion": 24,
+   "datum": "2026-12-26",
+   "status": "gepostet",
+   "buffer_id": "6b2fb86eb240e18b87f01ed3",
+   "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt; Zins-Diagramm auf Folie 1 und 3 durch passendes Diagramm sicherer Hafen ersetzt"
+  },
+  {
+   "lektion": 25,
+   "datum": "2026-12-27",
+   "status": "gepostet",
+   "buffer_id": "6b3109e47ef1858d8517bed7",
+   "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt; Diagramm Markt A/B durch beschriftetes Diagramm Silber und Gold ersetzt"
+  },
+  {
+   "lektion": 26,
+   "datum": "2026-12-28",
+   "status": "geplant",
+   "buffer_id": "6b325b6f08f19e7bb3fa2381",
+   "hinweis": "Bilder per Buffer upload_asset hochgeladen; Uhrzeit-Beschriftung im Session-Diagramm auf 02–06 Uhr vereinheitlicht"
+  }
+ ],
+ "karussell_aktiv": false,
+ "reels": {
+  "aktiv": true,
+  "naechste_lektion": 31,
+  "letzte_lektion": 240,
   "uhrzeit": "19:00",
   "zeitzone": "Europe/Berlin",
-  "kanal_id": "6b0c5f138541f09ecbe729b9",
-  "organisation_id": "671a9ab8763e7d0548a644b6",
+  "vorrat": "heute und die naechsten 4 Tage",
+  "leitfaden": "tools/reels/LEITFADEN.md",
+  "reserve": {
+   "video": "pips-fehler-01-fomo-v3.mp4",
+   "buffer_entwurf": "6b3195ee463a1e367898abe6",
+   "benutzt": false
+  },
   "verlauf": [
-    {
-      "lektion": 1,
-      "datum": "2026-11-29",
-      "status": "gepostet"
-    },
-    {
-      "lektion": 2,
-      "datum": "2026-11-30",
-      "status": "gepostet"
-    },
-    {
-      "lektion": 3,
-      "datum": "2026-12-05",
-      "status": "gepostet",
-      "buffer_id": "6b1475af8f3fff7d72880a5d"
-    },
-    {
-      "lektion": 4,
-      "datum": "2026-12-06",
-      "status": "gepostet",
-      "buffer_id": "6b15598b8f3fff7d72f23ec6"
-    },
-    {
-      "lektion": 5,
-      "datum": "2026-12-07",
-      "status": "gepostet",
-      "buffer_id": "6b16ab354f61affd20001437"
-    },
-    {
-      "lektion": 6,
-      "datum": "2026-12-08",
-      "status": "gepostet",
-      "buffer_id": "6b17fc89a92cff667d658cd9",
-      "hinweis": "Buffer-Fehler am 08.12. (stuck processing), am 09.12. 09:41 nachgeholt"
-    },
-    {
-      "lektion": 7,
-      "datum": "2026-12-09",
-      "status": "gepostet",
-      "buffer_id": "6b194e11ceb57c9fba4b9bff",
-      "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
-    },
-    {
-      "lektion": 8,
-      "datum": "2026-12-10",
-      "status": "gepostet",
-      "buffer_id": "6b1a9fa14b3ea34360cb9692",
-      "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
-    },
-    {
-      "lektion": 9,
-      "datum": "2026-12-11",
-      "status": "gepostet",
-      "buffer_id": "6b1bf198a2410f7c17096a76",
-      "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
-    },
-    {
-      "lektion": 10,
-      "datum": "2026-12-12",
-      "status": "gepostet",
-      "buffer_id": "6b1d431de4127730e15f67af",
-      "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
-    },
-    {
-      "lektion": 11,
-      "datum": "2026-12-13",
-      "status": "gepostet",
-      "buffer_id": "6b1e94912efac0defc18ca3f",
-      "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
-    },
-    {
-      "lektion": 12,
-      "datum": "2026-12-14",
-      "status": "gepostet",
-      "buffer_id": "6b1fe6138e9324247c40a7ee",
-      "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
-    },
-    {
-      "lektion": 13,
-      "datum": "2026-12-15",
-      "status": "gepostet",
-      "buffer_id": "6b21379e4cf9744b83bd2c7c",
-      "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
-    },
-    {
-      "lektion": 14,
-      "datum": "2026-12-16",
-      "status": "gepostet",
-      "buffer_id": "6b22892946ff0d12fad667f1",
-      "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
-    },
-    {
-      "lektion": 15,
-      "datum": "2026-12-17",
-      "status": "gepostet",
-      "buffer_id": "6b23da9f1e8362c51a41ed21",
-      "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
-    },
-    {
-      "lektion": 16,
-      "datum": "2026-12-18",
-      "status": "gepostet",
-      "buffer_id": "6b252c0660466eaf3e7236f1",
-      "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
-    },
-    {
-      "lektion": 17,
-      "datum": "2026-12-19",
-      "status": "gepostet",
-      "buffer_id": "6b267d8a26775268ff4fe805",
-      "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
-    },
-    {
-      "lektion": 18,
-      "datum": "2026-12-20",
-      "status": "gepostet",
-      "buffer_id": "6b27cf0fc7a6e541bd371533",
-      "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
-    },
-    {
-      "lektion": 19,
-      "datum": "2026-12-21",
-      "status": "gepostet",
-      "buffer_id": "6b2920a6fecddc73fe9e5bea",
-      "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
-    },
-    {
-      "lektion": 20,
-      "datum": "2026-12-22",
-      "status": "gepostet",
-      "buffer_id": "6b2a722028707afd79da1470",
-      "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
-    },
-    {
-      "lektion": 21,
-      "datum": "2026-12-23",
-      "status": "gepostet",
-      "buffer_id": "6b2bc39beabbcce40bd329ee",
-      "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
-    },
-    {
-      "lektion": 22,
-      "datum": "2026-12-24",
-      "status": "gepostet",
-      "buffer_id": "6b2d1528a67e7d5caa926184",
-      "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt"
-    },
-    {
-      "lektion": 23,
-      "datum": "2026-12-25",
-      "status": "gepostet",
-      "buffer_id": "6b2e66bd20526577bb57b464",
-      "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt; Unterzeile Folie 3 an Diagramm angepasst"
-    },
-    {
-      "lektion": 24,
-      "datum": "2026-12-26",
-      "status": "gepostet",
-      "buffer_id": "6b2fb86eb240e18b87f01ed3",
-      "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt; Zins-Diagramm auf Folie 1 und 3 durch passendes Diagramm sicherer Hafen ersetzt"
-    },
-    {
-      "lektion": 25,
-      "datum": "2026-12-27",
-      "status": "gepostet",
-      "buffer_id": "6b3109e47ef1858d8517bed7",
-      "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt; Diagramm Markt A/B durch beschriftetes Diagramm Silber und Gold ersetzt"
-    },
-    {
-      "lektion": 26,
-      "datum": "2026-12-28",
-      "status": "geplant",
-      "buffer_id": "6b325b6f08f19e7bb3fa2381",
-      "hinweis": "Bilder per Buffer upload_asset hochgeladen; Uhrzeit-Beschriftung im Session-Diagramm auf 02–06 Uhr vereinheitlicht"
-    }
+   {
+    "lektion": 26,
+    "datum": "2026-12-28",
+    "video": "lektion-26-v2.mp4",
+    "buffer_id": "6b3195d1d04507edc8a6a440",
+    "status": "gepostet"
+   },
+   {
+    "lektion": 27,
+    "datum": "2026-12-29",
+    "video": "lektion-27-v3.mp4",
+    "buffer_id": "6b3195ecda623337d254ee57",
+    "status": "geplant"
+   },
+   {
+    "lektion": 28,
+    "datum": "2026-12-30",
+    "video": "lektion-28-v3.mp4",
+    "buffer_id": "6b3195ecda623337d254ee58",
+    "status": "geplant"
+   },
+   {
+    "lektion": 29,
+    "datum": "2026-12-31",
+    "video": "lektion-29-v3.mp4",
+    "buffer_id": "6b3195edff2c8162da9660f5",
+    "status": "geplant"
+   },
+   {
+    "lektion": 30,
+    "datum": "2027-01-01",
+    "video": "lektion-30.mp4",
+    "buffer_id": "",
+    "status": "geplant"
+   }
   ]
+ }
 }

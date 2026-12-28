@@ -1,4 +1,4 @@
-const EP={label:'CHART-FÜHRERSCHEIN · LEKTION 27',loop:C.gruss,note:'Tagesverluste nach Schlusskurs · Keine Anlageberatung · 18+ · KI-Stimmen',draw:{
+const EP={label:'CHART-FÜHRERSCHEIN · LEKTION 27',loop:C.gruss,draw:{
 hook(t){const g=t>C.weg-.25;x.drawImage(g?BG.red:BG.gold,0,0);floor(t);dust(t);x.save();x.translate(0,g?0:0);card(210,470,660,430,'#2a2014',26,'#5a4a1c');for(let i=0;i<5;i++){x.fillStyle='#3a2d1a';x.fillRect(240+i*126,490,8,390)}
  const f=g?Math.min(1,(t-C.weg+.25)/.55):0;x.save();x.translate(W/2,0);x.globalAlpha=1-f*.9;x.fillStyle='#5a3a1c';rr(-120,520+f*260,240,330,60);x.fill();x.globalAlpha=1;x.restore();
  if(!g){x.save();x.translate(W/2,690);x.fillStyle='#15120c';x.beginPath();x.arc(0,-60,74,0,7);x.fill();rr(-105,20,210,190,50);x.fill();x.fillStyle=G;x.beginPath();x.moveTo(-14,30);x.lineTo(14,30);x.lineTo(20,130);x.lineTo(0,156);x.lineTo(-20,130);x.fill();tx('?',0,-24,104,GL);x.restore()}else big('?',W/2,690,320,'#ff7a70',(t-C.weg)/.3);
