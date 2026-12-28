@@ -1,5 +1,5 @@
 {
-  "naechste_lektion": 26,
+  "naechste_lektion": 27,
   "uhrzeit": "19:00",
   "zeitzone": "Europe/Berlin",
   "kanal_id": "6b0c5f138541f09ecbe729b9",
@@ -172,6 +172,13 @@
       "status": "gepostet",
       "buffer_id": "6b3109e47ef1858d8517bed7",
       "hinweis": "Buffer upload_asset ohne Berechtigung, Bilder per direkter URL angehängt; Diagramm Markt A/B durch beschriftetes Diagramm Silber und Gold ersetzt"
+    },
+    {
+      "lektion": 26,
+      "datum": "2026-12-28",
+      "status": "geplant",
+      "buffer_id": "6b325b6f08f19e7bb3fa2381",
+      "hinweis": "Bilder per Buffer upload_asset hochgeladen; Uhrzeit-Beschriftung im Session-Diagramm auf 02–06 Uhr vereinheitlicht"
     }
   ]
 }
