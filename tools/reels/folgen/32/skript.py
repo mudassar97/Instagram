@@ -1,0 +1,18 @@
+E=dict(turn='l1',quiet=[('q1-.1','h2$')],lines=[
+('hook','n','h1','Du bestellst ein einziges Goldstück. Und vor deiner Tür stehen hundert.','Du bestellst ein einziges Goldstück. Und vor deiner Tür stehen 100.',.12),
+('hook','p','q1','Ich habe nur kleine Taschen.',None,.14),('hook','n','h2','Genau so geht es vielen mit Futures.',None,.38),
+('vertrag','n','p1','Ein Future ist ein Vertrag an der Börse. Du legst heute den Preis fest, für einen Tag in der Zukunft.',None,.3),
+('menge','n','p2','Das Problem: Die Menge steht schon fest. Und viele schauen nicht nach.',None,.3),
+('kauf','n','w1','Ein Beispiel: Pip kauft einen großen Gold-Future. Darin stecken hundert Unzen.','Ein Beispiel: Pip kauft einen großen Gold-Future. Darin stecken 100 Unzen.',.1),
+('kauf','p','q2','Kleingedrucktes lese ich nie.',None,.3),
+('sturz','n','w2','Gold fällt um fünfzehn Dollar. Und Pip verliert fünfzehnhundert.','Gold fällt um 15 Dollar. Und Pip verliert 1.500.',.2),
+('sturz','p','q3','Wo ist meine Lupe?',None,.45),
+('lupe','n','l1','Such vor dem Kauf ein Wort: Kontraktgröße. Das ist die Menge in einem Vertrag.',None,.35),
+('groessen','n','l2','Es gibt auch kleinere Verträge. Einen mit zehn Unzen. Und sogar einen mit nur einer.','Es gibt auch kleinere Verträge. Einen mit 10 Unzen. Und sogar einen mit nur 1.',.3),
+('gleich','n','l3','Gleicher Tag, gleicher Fehler. Mit dem kleinsten verliert Pip nur fünfzehn Dollar.','Gleicher Tag, gleicher Fehler. Mit dem kleinsten verliert Pip nur 15 Dollar.',.35),
+('vorteil','n','v1','Dein Vorteil: Du weißt vorher, wie viel du wirklich bewegst.',None,.2),
+('vorteil','n','v2','Aber auch kleine Futures haben einen Hebel. Dein Geld kann schnell weg sein.',None,.35),
+('cta','n','c1','Folg mir für Lektion dreiunddreißig. Und jetzt stell dir vor:','Folg mir für Lektion 33. Und jetzt stell dir vor:',.1)],
+sfx=[('h1:einziges','ding'),('h1:Tür-.1','whoosh'),('h1:hundert','boom'),('h1:hundert+.1','coin'),('h2-.1','whoosh'),('p1-.25','whoosh'),('p1:Preis','click'),('p1:Tag','ding'),('p2-.25','whoosh'),('p2:Menge','pop'),('p2:viele','boom',.6),('w1-.25','whoosh'),('w1:kauft','click'),('w1:hundert','coin'),('w2-.2','whoosh'),('w2:fällt','fall',1.5),('w2:fünfzehnhundert','boom'),
+('l1-.28','whoosh'),('l1:Kontraktgröße.','chime',.7),('l2-.25','whoosh'),('l2:zehn','pop'),('l2:einer.','ding'),('l3-.25','whoosh'),('l3:fünfzehn','chime'),('v1-.25','whoosh'),('v2','boom',.6),('c1-.25','whoosh'),('c1:jetzt-.1','whoosh')],
+cues=dict(viel='h1:Tür',fut='h2',preis='p1:Preis',tag='p1:Tag',fest='p2:Menge',viele='p2:Und',kauft='w1:kauft',hund='w1:Darin',faellt='w2:fällt',weg='w2:verliert',wort='l1:Kontraktgröße.',das='l1:Das',g10='l2:Einen',g1='l2:Und',kl='l3:Mit',nur='l3:nur',v2='v2',vor='c1:jetzt-.05'))

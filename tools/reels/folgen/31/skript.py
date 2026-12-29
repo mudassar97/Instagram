@@ -1,0 +1,18 @@
+E=dict(turn='l1',quiet=[('q1-.1','h2$')],lines=[
+('hook','n','h1','Gold fällt um einen Dollar. Und du verlierst hundert.','Gold fällt um 1 Dollar. Und du verlierst 100.',.12),
+('hook','p','q1','Da hat sich wer verrechnet!',None,.14),('hook','n','h2','Stimmt. Und zwar du, mit dem falschen Lineal.',None,.38),
+('mass','n','p1','Viele messen Gold wie den Euro. Da kostet ein Pip, ein winziger Schritt, oft nur einen Dollar.','Viele messen Gold wie den Euro. Da kostet ein Pip, ein winziger Schritt, oft nur 1 Dollar.',.3),
+('kauf','n','w1','Pip kauft Gold mit null Komma eins Lot. Er denkt: Ein Dollar runter kostet mich einen Dollar.','Pip kauft Gold mit 0,1 Lot. Er denkt: 1 Dollar runter kostet mich 1 Dollar.',.1),
+('kauf','p','q2','Das kann ich mir leisten.',None,.3),
+('sturz','n','w2','Vier Stunden später ist Gold zwanzig Dollar billiger. Auf seinem Konto fehlen aber zweihundert.','Vier Stunden später ist Gold 20 Dollar billiger. Auf seinem Konto fehlen aber 200.',.2),
+('sturz','p','q3','Woher kommt die Null?',None,.45),
+('menge','n','l1','Von der Menge. Ein Lot Gold sind meistens hundert Unzen. Null Komma eins Lot sind also zehn.','Von der Menge. Ein Lot Gold sind meistens 100 Unzen. 0,1 Lot sind also 10.',.35),
+('rechnen','n','l2','Rechne darum so: Unzen mal Bewegung. Zehn Unzen mal zwanzig Dollar sind zweihundert Dollar.','Rechne darum so: Unzen mal Bewegung. 10 Unzen mal 20 Dollar sind 200 Dollar.',.35),
+('pruefen','n','l3','Und Vorsicht beim Wort Pip. Bei Gold ist das mal ein Cent, mal zehn Cent.','Und Vorsicht beim Wort Pip. Bei Gold ist das mal 1 Cent, mal 10 Cent.',.1),
+('pruefen','p','q4','Ich bin immer gleich groß!',None,.35),
+('vorteil','n','v1','Dein Vorteil: Du kennst die Kosten, bevor du klickst.',None,.2),
+('vorteil','n','v2','Verlieren kannst du trotzdem. Aber ohne böse Überraschung.',None,.35),
+('cta','n','c1','Folg mir für Lektion zweiunddreißig. Und lass dir das nicht passieren:','Folg mir für Lektion 32. Und lass dir das nicht passieren:',.1)],
+sfx=[('h1:fällt','fall',.7),('h1:hundert','boom'),('h2-.1','whoosh'),('h2:falschen','pop'),('p1-.25','whoosh'),('p1:winziger','tick2'),('p1:einen','coin',.7),('w1-.25','whoosh'),('w1:Lot.','click'),('w1:kostet','pop'),('w2-.2','whoosh'),('w2:zwanzig','fall',1.5),('w2:zweihundert','boom'),
+('l1-.28','whoosh'),('l1:hundert','chime',.7),('l1:zehn','ding'),('l2-.25','whoosh'),('l2:Zehn','pop'),('l2:zwanzig','pop'),('l2:zweihundert','chime'),('l3-.25','whoosh'),('l3:ein','ding'),('l3:zehn','ding2'),('q4-.1','pop'),('v1-.25','whoosh'),('v2','boom',.6),('c1-.25','whoosh'),('c1:lass-.1','whoosh')],
+cues=dict(hund='h1:verlierst',lin='h2',schritt='p1:Da',einen='p1:einen',lot='w1:Lot.',denkt='w1:Er',faellt='w2:später',weg='w2:fehlen',l100='l1:Ein',l10='l1:Null',z10='l2:Zehn',z20='l2:zwanzig',z200='l2:zweihundert',cent='l3:ein',zehn='l3:zehn-.2',v2='v2',lass_='c1:lass-.05'))
