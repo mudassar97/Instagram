@@ -184,7 +184,7 @@
  "karussell_aktiv": false,
  "reels": {
   "aktiv": true,
-  "naechste_lektion": 31,
+  "naechste_lektion": 33,
   "letzte_lektion": 240,
   "uhrzeit": "19:00",
   "zeitzone": "Europe/Berlin",
@@ -229,6 +229,20 @@
     "datum": "2026-12-31",
     "video": "lektion-30.mp4",
     "buffer_id": "6b32c8d3bea326270003b00b",
+    "status": "geplant"
+   },
+   {
+    "lektion": 31,
+    "datum": "2027-01-01",
+    "video": "lektion-31.mp4",
+    "buffer_id": "6b3384347cf40506c8923451",
+    "status": "geplant"
+   },
+   {
+    "lektion": 32,
+    "datum": "2027-01-02",
+    "video": "lektion-32.mp4",
+    "buffer_id": "6b3384357cf40506c8923452",
     "status": "geplant"
    }
   ]
