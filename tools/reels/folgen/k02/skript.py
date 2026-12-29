@@ -1,0 +1,17 @@
+E=dict(musik='krimi',turn='l1',quiet=[('q1-.1','h2$')],lines=[
+('hook','n','h1','Du kaufst Öl. Und bekommst Geld dazu.',None,.1),
+('hook','p','q1','Einpacken, bitte!',None,.12),('hook','n','h2','Vorsicht. Genau das war die Falle.',None,.35),
+('stadt','n','p1','New York, April zweitausendzwanzig. Die Welt steht still. Kaum jemand braucht Öl.','New York, April 2020. Die Welt steht still. Kaum jemand braucht Öl.',.2),
+('tanks','n','p2','Also landet alles im Lager. Und die Tanks laufen voll.',None,.3),
+('vertrag','n','f1','Am Freitag kauft Pip einen Öl-Vertrag. Wert: rund achtzehntausend Dollar.','Am Freitag kauft Pip einen Öl-Vertrag. Wert: rund 18.000 Dollar.',.18),
+('klein','n','f2','Das Kleingedruckte liest er nicht: Wer ihn behält, muss das Öl abnehmen. Tausend Fässer.','Das Kleingedruckte liest er nicht: Wer ihn behält, muss das Öl abnehmen. 1.000 Fässer.',.1),
+('klein','p','q2','Ich habe nur eine Badewanne.',None,.3),
+('sturz','n','w1','Am Montag wollen alle raus. Und keiner will rein. Der Preis fällt auf null. Und dann weiter.',None,.3),
+('minus','n','w2','Am Ende steht er bei minus siebenunddreißig Dollar. Pip verliert fast sechsundfünfzigtausend.','Am Ende steht er bei minus 37 Dollar. Pip verliert fast 56.000.',.12),
+('minus','p','q3','Mehr, als ich gekauft habe!',None,.4),
+('regel','n','l1','Darum kläre vor jedem Future drei Dinge.','Darum kläre vor jedem Future 3 Dinge.',.12),
+('regel','n','l2','Wann läuft er ab? Was steckt drin? Was kann ich höchstens verlieren?',None,.35),
+('cta','n','c1','Morgen, Fall drei: Ein Mann zerstört eine Bank. Folg mir. Und pass auf, wenn es heißt:','Morgen, Fall 3: Ein Mann zerstört eine Bank. Folg mir. Und pass auf, wenn es heißt:',.1)],
+sfx=[('h1:Öl.','pop'),('h1:Geld','coin'),('h1:Geld+.35','coin',.7),('h2-.1','whoosh'),('h2:Falle.','stempel'),('p1-.25','whoosh'),('p1','tipp',.6),('p2-.25','whoosh'),('p2:Tanks','yawnpop'),('p2:voll.','stempel',.8),('f1-.25','whoosh'),('f1:Vertrag.','pop'),('f1:achtzehntausend','kasse'),('f2-.2','whoosh'),('f2:muss','boom',.7),('f2:Tausend','boom'),('q2-.1','pop'),
+('w1-.25','whoosh'),('w1:fällt','fall',2.2),('w1:null.','ding'),('w1:weiter.','boom'),('w2-.25','whoosh'),('w2:minus','boom'),('w2:sechsundfünfzigtausend.','stempel'),('l1-.28','whoosh'),('l2:Wann','pop'),('l2:Was','pop'),('l2:kann-.12','pop'),('c1-.25','whoosh'),('c1:Morgen,+.3','stempel',.7),('c1:Und-.1','whoosh')],
+cues=dict(geld='h1:Geld',falle='h2:Falle.',steht='p1:Die',kaum='p1:Kaum',voll='p2:voll.',vertrag='f1:Öl-Vertrag.',wert='f1:Wert:',muss='f2:Wer',tausend='f2:Tausend',faellt='w1:Der',null='w1:null.',weiter='w1:Und+0',dann='w1:weiter.',minus='w2:minus',pip='w2:Pip',r1='l2:Wann',r2='l2:Was',r3='l2:kann-.12',und='c1:Und-.05'))

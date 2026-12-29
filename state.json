@@ -271,6 +271,17 @@
     "zeit": "19:00",
     "titel": "Futures einfach erklärt",
     "hook_typ": "szene"
+   },
+   {
+    "serie": "krimi",
+    "nr": 1,
+    "datum": "2026-12-30",
+    "zeit": "12:00",
+    "video": "krimi-01.mp4",
+    "buffer_id": "6b33b503ee76f8b08ef47cdd",
+    "status": "geplant",
+    "titel": "Der teuerste Tippfehler",
+    "hook_typ": "zahl"
    }
   ],
   "plaetze": [
@@ -296,7 +307,7 @@
   "lernen": {
    "stand": "2026-12-29",
    "regeln": [
-    "Reels erreichen etwa 15 mal so viele Menschen wie Karussells: nur noch Reels",
+    "Reels erreichen etwa 8 mal so viele Menschen wie Karussells: nur noch Reels",
     "Bisher schauen die Leute im Schnitt 9 bis 12 Sekunden: Hook muss in den ersten 3 Sekunden sitzen, erste Wendung vor Sekunde 10",
     "Noch nichts gespeichert oder geteilt: jedes Reel bekommt ein Merkbild und einen Grund zum Weiterschicken"
    ],
