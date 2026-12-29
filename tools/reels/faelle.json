@@ -15,14 +15,14 @@
   "kern": "WTI-Mai-Future schließt bei minus 37,63 Dollar",
   "hook_idee": "Stell dir vor, du kaufst Öl und bekommst Geld dazu.",
   "lehre": "Wissen, was ein Future am letzten Tag bedeutet",
-  "geprueft": false
+  "geprueft": true
  },
  {
   "nr": 3,
   "titel": "Ein Mann, eine Bank",
   "ort_datum": "Singapur, 26.2.1995",
   "kern": "827 Mio. Pfund Verlust, 233 Jahre alte Bank für 1 Pfund verkauft",
-  "hook_idee": "Er war 27. Und hat allein eine Bank zerstört.",
+  "hook_idee": "Ein einziger Händler zerstört eine Bank. Sie war 233 Jahre alt.",
   "lehre": "Verluste nie verstecken, nie verdoppeln",
   "geprueft": false
  },

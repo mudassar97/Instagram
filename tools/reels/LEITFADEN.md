@@ -1,13 +1,33 @@
-# Leitfaden: das tägliche Reel für @pipnpips
+# Leitfaden: zwei Reels am Tag für @pipnpips
 
-Jeden Tag um 19:00 Uhr (Europe/Berlin) geht genau ein Reel mit der nächsten Lektion online. Keine Karussells mehr, keine Bilderposts. Dieser Leitfaden beschreibt, wie ein Reel entsteht. Die Folgen 26 bis 30 in `folgen/` sind fertige Muster: **vor dem Schreiben immer zwei davon ganz lesen** (30 und 28 oder 27).
+Jeden Tag gehen zwei Reels online (Europe/Berlin). Keine Karussells, keine Bilderposts.
+
+| Zeit | Reihe | Aufgabe | Ordner | Datei |
+|---|---|---|---|---|
+| 12:00 | **Pips Börsenkrimi** (`krimi`): eine wahre Geschichte von der Börse | Reichweite, Teilen, neue Leute | `folgen/k03` | `reels/krimi-03.mp4` |
+| 19:00 | **Chart-Führerschein** (`lektion`): eine Lektion | Folgen, Speichern | `folgen/33` | `reels/lektion-33.mp4` |
+
+Dieser Leitfaden beschreibt, wie ein Reel entsteht. **Vor dem Schreiben immer die zwei letzten Folgen derselben Reihe ganz lesen** (Krimi: k01, k02; Lektion: 30 bis 32). Zeiten und Reihen stehen in `state.json` unter `reels.plaetze` und können sich durch Tests ändern. Was zuletzt gelernt wurde, steht unter `reels.lernen` und **geht diesem Leitfaden vor**, solange es keine feste Regel aus Abschnitt 3 bricht.
+
+## Was ein Reel leisten muss (Recherche 29.12.2026)
+
+- **Die ersten 3 Sekunden:** erster Satz höchstens 3 Sekunden, konkrete Zahl, Widerspruch oder Szene. Bild bei 0.0 s vollständig und in Bewegung. Im Schnitt springen bei Konten dieser Größe rund zwei Drittel in dieser Zeit ab. Kein „Heute geht es um", keine Begrüßung, keine Lektionsnummer als Einstieg.
+- **Vor Sekunde 10 eine Wendung,** denn bis dahin schauen die Leute heute im Schnitt. Eine offene Frage bleibt stehen, bis sie später beantwortet wird. Jede offene Frage wird im selben Reel aufgelöst.
+- **Alle 2 bis 4 Sekunden ein neues Bild** oder ein sichtbarer Einschlag (Zahl, Stempel, Kameraruck).
+- **Ein Merkbild** zwischen Sekunde 25 und 40: höchstens 3 kurze Zeilen, die man speichern will (`merkbild(...)`). Muss ohne Ton verständlich sein.
+- **Ein Grund zum Weiterschicken:** eine Geschichte oder Zahl, die man einem Freund erzählen will.
+- **Ausblick mit konkreter Frage** statt nur „Folg mir": „Morgen, Fall 3: Ein Mann zerstört eine Bank." Immer das echte nächste Thema.
+- **Schleife:** letzter Halbsatz + erster Satz ergeben einen Sinn. Die Schleife ist die Zugabe, nicht der Zweck: Leute folgen für das nächste Mal.
+- **Kein Kommentar-Köder** wie „Kommentiere JA" (Instagram empfiehlt das nicht). Offene Fragen sind erlaubt.
+- **Fesseln durch Neugier, Witz und Überraschung.** Nie durch Angst, Zeitdruck, Gewinnfantasien oder falsche Versprechen.
+- **Hook-Typ abwechseln** und in `state.json` eintragen: `zahl`, `frage`, `behauptung`, `szene`. Nicht zweimal hintereinander derselbe Typ in einer Reihe.
 
 ## 1. Ablauf
 
 ```
 cd tools/reels
 bash setup.sh                                # einmal pro Umgebung, ca. 2 Minuten, endet mit BEREIT
-python3 lektion.py <n>                       # Inhalt der Lektion n-1, n, n+1
+python3 lektion.py <n>                       # Inhalt der Lektion n-1, n, n+1 (für Krimis stattdessen faelle.json)
 python3 kurse.py XAUUSD "2021-10-13 00:00" "2021-10-13 21:45" text    # echtes Beispiel suchen
 # folgen/<n>/ anlegen: skript.py, gruppen.js, szenen.js, daten.json, post.json
 python3 audio.py <n> 2>&1 | grep -E "^SATZ|^DAUER|^ZEIT|^ANKER|Error"    # ca. 2 bis 4 Minuten
@@ -16,18 +36,36 @@ bash render.sh <n> ../../reels/lektion-<n>.mp4                          # ca. 3 
 python3 tonpruefung.py <n> ../../reels/lektion-<n>.mp4 2>&1 | grep -E "^OK|UNDEUT|TONPR"
 ```
 
+Bei Krimis ist `<n>` der Ordnername, zum Beispiel `k03`, und das Ziel `../../reels/krimi-03.mp4`.
+
 `audio.py` behält fertige Sätze. Nur geänderte Sätze werden neu gesprochen.
 
-## 2. Aufbau, immer gleich
+## 2. Aufbau
 
-1. **hook** (0 bis 5 s): spricht den Zuschauer mit „du" an, macht neugierig, dazu ein kurzer Wortwechsel mit Pip.
+### Chart-Führerschein, immer gleich
+
+1. **hook** (erster Satz höchstens 3 s, mit Wortwechsel höchstens 5 s): spricht den Zuschauer mit „du" an, macht neugierig, dazu ein kurzer Wortwechsel mit Pip.
 2. **Problem**: was viele falsch machen (steht im Feld `haeufigster_fehler` der Lektion).
 3. **Folge mit Beispiel**: Pip macht den Fehler, möglichst an einem echten Chart, mit Betrag.
 4. **Lösung mit Beispiel**: so geht es richtig, am selben Beispiel.
 5. **Vorteil**: beginnt mit „Dein Vorteil:". Danach ein ehrlicher Satz zu Grenzen oder Risiko.
 6. **cta**: „Folg mir für Lektion X. Und …" Der letzte Halbsatz führt nahtlos in den ersten Satz des Hooks zurück (Schleife). Die Schleife laut lesen: letzter Satz + erster Satz muss Sinn ergeben.
 
-Länge 38 bis 50 Sekunden, 13 bis 16 Sätze, davon 3 bis 5 von Pip.
+### Pips Börsenkrimi
+
+1. **hook**: die unglaublichste Zahl oder Szene des Falls, Pip fragt naiv dazwischen, trockene Antwort.
+2. **Ort und Datum** (`ort(...)`): wo, wann, wer. Ein Satz.
+3. **Der Fehler**: Schritt für Schritt, jedes Bild ein Satz. Pip spielt den Händler (`hut:'headset'`).
+4. **Die Eskalation**: es wird schlimmer, als man denkt. Eine überraschende Nebensache einbauen.
+5. **Der Schaden**: große Zahl, Stempel, Pips trockener Satz.
+6. **Merkbild**: 3 Prüffragen, die der Zuschauer selbst nutzen kann. Pip als Detektiv (`hut:'detektiv'`).
+7. **cta**: `endKrimi(t,e,<nr>,[Titelzeilen],'<Neugier-Satz>')`, letzter Halbsatz führt in den Hook zurück.
+
+Themen stehen in `faelle.json`, der Reihe nach. **Die Angaben dort sind Entwürfe: jede Zahl, jedes Datum und jeder Ablauf wird vor dem Bau mit mindestens zwei verlässlichen Quellen geprüft** (Behörde, Notenbank, Gericht, große Zeitung, Britannica). Stimmt etwas nicht, korrigieren und in `faelle.json` nachtragen, `geprueft` auf true. Ist ein Fall nicht sauber belegbar, den nächsten nehmen. Echte Personen nicht namentlich nennen und nicht zeichnen („ein Händler", „ein Fonds"), niemanden verspotten, bei lebenden Personen nur gerichtlich oder behördlich Festgestelltes. Börsennotierte Firmen dürfen genannt werden, wenn der Fall ohne sie nicht verständlich ist (VW, GameStop, T-Aktie), dann rein sachlich. Rechnet Pip mit, ist das ein „Rechenbeispiel" und steht so im Text.
+
+### Für beide
+
+Länge 38 bis 48 Sekunden, 13 bis 16 Sätze, davon 3 bis 5 von Pip.
 
 **Sprache:** ganz einfach, kurze Sätze, wie für einen Freund ohne Vorwissen. Höchstens ein Fachwort pro Satz, sofort erklärt. Keine Gedankenstriche. Keine Werbesprache.
 **Pip:** eine sprechende goldene Kerze, naiv, übermütig, liebenswert. Er macht die Fehler, sagt kurze trockene Sätze (3 bis 7 Wörter) und wird nie ausgelacht.
@@ -56,6 +94,8 @@ Länge 38 bis 50 Sekunden, 13 bis 16 Sätze, davon 3 bis 5 von Pip.
 - `cues`: Zeitpunkte für das Bild, in `szenen.js` als `C.name`.
 - Schlecht verständliche Pointen umformulieren (kurze Einsilber wie „Ups" meiden, Fremdwörter meiden).
 
+Krimis bekommen `musik='krimi'` (dunkler, Uhrticken) und haben zusätzlich die Geräusche tipp (Schreibmaschine), stempel, alarm, kasse. „Morgen" im Ausblick ist richtig, weil jede Reihe täglich läuft.
+
 ## 5. gruppen.js, daten.json, szenen.js
 
 `const EPG=[['hook','lot'],['kauf','sturz'],['groessen','vergleich'],['vorteil','cta']];` vier Gruppen für den Fortschrittsbalken, jede Szene genau einmal.
@@ -73,6 +113,7 @@ Bausteine aus `lib.js`:
 - Dinge: `button(x,y,s,druck,t,text)`, `coinD(x,y,r,drehung)`, `candles(n,versatz,y,steigung,deckkraft,t)`, `clock(x,y,r,stunde,rot)`, `stars(t)`, `moon`, `sun`, `zzz`, `basket`, `palm`, `bus`, `mini`. Neues gern selbst zeichnen (wie `kiste` in Folge 30).
 - Wirkung: `cam(zoom,cx,cy,wackeln,t)` immer in `x.save()/x.restore()` und **nie um Pip**, `hit(t,zeitpunkt,stärke)`, `vign(stärke)`; Verläufe `ease io back clamp`.
 - Schluss: `cta(t,u,e){endScene(t,e,<nächste Lektion>,'<Neugier-Satz zur nächsten Lektion>',C.<loop>)}`.
+- **Krimi-Bausteine aus `krimi.js`** (gehen auch in Lektionen, dort sparsam): Hintergründe `BK.nacht|rot|lampe|gruen`, dazu `lampe(W/2,1330,t)`, `boden(t,c1,c2)`, zuletzt vor Pip `korn(t)`. `stadt(t,1200,{turm:true})`, `regen(t)`, `ort(stadt,datum,u)`, `schreib(text,x,y,größe,farbe,u)`, `stempel(text,x,y,(t-C.x)/.18,{s,rot})`, `akte(...)`, `zeitung(titel,x,y,k)`, `monitor(x,y,k,t,()=>{…um 0,0, 760×440…},{bg})`, `feld(y,name,wert)`, `taste(x,y,b,h,text,druck)`, `gedraenge(t,1046,14,k)`, `bank(x,y,s,riss)`, `fass(x,y,s,farbe,text)`, `tank(x,y,b,h,füllstand,t)`, `merkbild(titel,[[text,zeit],…],t,e)` (Zeilen höchstens 24 Zeichen), `endKrimi(...)`. Pips Hüte: `hut:'detektiv'|'headset'|'krone'|'helm'`. Pro Fall mindestens ein neues, eigenes Bild zeichnen.
 - Farben: `UP DN G GL IV MU`.
 
 Jede Szene braucht Bewegung im Takt der Wörter (Cues), alle 2 bis 4 Sekunden etwas Neues, große Zahlen, ein klares Motiv statt vieler kleiner.
@@ -84,6 +125,7 @@ Ein Reel darf nur raus, wenn alles erfüllt ist:
 - [ ] Beide Bögen **wirklich angesehen**: nichts ragt heraus, nichts verdeckt Pip, Überschrift passt zum Satz, Bild bei 0.0 s vollständig, letztes Bild gleich erstem.
 - [ ] `tonpruefung.py`: 0 undeutlich. Bei PRUEFEN den gehörten Text lesen: nur andere Schreibweise ist in Ordnung (1200 statt zwölfhundert), sonst Satz umformulieren.
 - [ ] Zahlen in Ton, Bild und Beschreibung sind gleich und nachgerechnet.
+- [ ] Erster Satz endet vor 3.2 s (Zeile ZEIT hook h1), Merkbild vorhanden, Ausblick nennt das echte nächste Thema.
 - [ ] Video 1080 × 1920, h264 und aac, 35 bis 60 s, unter 30 MB.
 
 ## 7. Beschreibung (post.json, Feld `text`)
@@ -92,7 +134,18 @@ Erste Zeile: Thema in Suchworten. Dann 2 bis 3 kurze Absätze oder eine Liste mi
 
 ## 8. Hochladen und planen
 
-1. Commit (Name PipNPips, E-Mail noreply@pipnpips.local) und Push auf main. Danach muss `https://raw.githubusercontent.com/mudassar97/instagram/main/reels/lektion-<n>.mp4` mit 200 antworten. Geänderte Videos bekommen einen neuen Dateinamen (`-v2`), alte Adressen sind zwischengespeichert.
-2. Buffer (Organisation und Kanal stehen in `state.json`): `upload_asset` mit der Adresse, bei „processing" mit `list_assets` warten bis „ready". Dann `create_post`: `schedulingType automatic`, `mode customScheduled`, `dueAt` 19:00 Uhr Berlin (Winter +01:00, Sommer +02:00), `assets [{"video":{"id":…,"metadata":{"thumbnailOffset":300}}}]`, `metadata {"instagram":{"type":"reel","shouldShareToFeed":true,"isAiGenerated":true}}`.
-3. Ist in Buffer auch ein TikTok-Kanal verbunden, dasselbe Video zur selben Zeit dort planen, mit `metadata {"tiktok":{"isAiGenerated":true}}`.
-4. `state.json` unter `reels` nachführen (nächste Lektion, Verlauf mit Lektion, Datum, Video, buffer_id), Commit und Push.
+1. Commit (Name PipNPips, E-Mail noreply@pipnpips.local) und Push auf main. Danach muss `https://raw.githubusercontent.com/mudassar97/instagram/main/reels/<datei>.mp4` mit 200 antworten. Geänderte Videos bekommen einen neuen Dateinamen (`-v2`), alte Adressen sind zwischengespeichert.
+2. Buffer (Organisation und Kanal stehen in `state.json`): `upload_asset` mit der Adresse, bei „processing" mit `list_assets` warten bis „ready". Dann `create_post`: `schedulingType automatic`, `mode customScheduled`, `dueAt` Tag und Zeit des Platzes in Berlin (Winter +01:00, Sommer +02:00), `assets [{"video":{"id":…,"metadata":{"thumbnailOffset":300}}}]` (Offset in Millisekunden, ein Bild ohne halbe Untertitel und mit lesbarer Überschrift wählen), `metadata {"instagram":{"type":"reel","shouldShareToFeed":true,"isAiGenerated":true}}`.
+3. **TikTok:** Liefert `list_channels` einen TikTok-Kanal, dessen Id als `tiktok_kanal_id` in `state.json` eintragen und jedes Reel mit derselben `video`-Asset-Id auch dort planen, zu den Zeiten aus `reels.plaetze[].tiktok`, mit `metadata {"tiktok":{"isAiGenerated":true}}`. Beschreibung kürzen auf Thema, eine Frage, Hinweis „18+ | Keine Anlageberatung" und höchstens 5 Hashtags. Schon geplante Reels nachträglich auch für TikTok planen, vergangene nicht.
+4. `state.json` unter `reels` nachführen: `naechste_lektion` oder `naechster_fall` erhöhen, in `verlauf` anhängen: `{"serie":"krimi","nr":3,"datum":"2027-01-01","zeit":"12:00","video":"krimi-03.mp4","buffer_id":"…","status":"geplant","titel":"Ein Mann, eine Bank","hook_typ":"behauptung"}`. Commit und Push.
+5. Im kostenlosen Buffer-Tarif sind höchstens 10 Posts pro Kanal gleichzeitig geplant. Nie mehr als 9 einplanen.
+
+## 9. Cockpit im Artefakt füllen (nach jedem Lauf)
+
+Der Nutzer sieht alles im Artefakt „Trading Social Manager" (Slug in `state.json` unter `reels.cockpit.slug`).
+
+1. `list_posts` (Kanal, first 60, includeMetrics true, sort dueAt desc) mit `_save_result_to_file: true` aufrufen.
+2. `python3 tools/reels/cockpit.py <gespeicherte Datei> /home/claude/cockpit "<ein Satz für den Nutzer: was heute läuft und was neu geplant ist>"`.
+3. Mit den claude-artifacts-Werkzeugen (per ToolSearch: db_get, db_list, db_write, db_write_files) alle erzeugten Dateien mit `op set` hochladen. Dateiname `autopilot_status.json` gehört nach `autopilot/status`, `reels_krimi-3.json` nach `reels/krimi-3`. Vorher mit `db_list` (Sammlungen `autopilot` und `reels`) die Versionen holen und als `ifVersion` mitgeben, bei neuen Dokumenten weglassen.
+4. Wunsch des Nutzers: `autopilot/wunsch` lesen. Ist `status` „offen", den Text beim Bau berücksichtigen, soweit er zu Abschnitt 3 passt, danach mit `db_write` `status` auf „erledigt" und `antwort` auf einen kurzen Satz setzen. Passt er nicht zu den Regeln, in `antwort` freundlich sagen, warum.
+5. Die Seite des Artefakts selbst nie verändern.

@@ -282,21 +282,34 @@
     "status": "geplant",
     "titel": "Der teuerste Tippfehler",
     "hook_typ": "zahl"
+   },
+   {
+    "serie": "krimi",
+    "nr": 2,
+    "datum": "2026-12-31",
+    "zeit": "12:00",
+    "video": "krimi-02.mp4",
+    "buffer_id": "6b33b7e0f825697b223fb8a5",
+    "status": "geplant",
+    "titel": "Öl für minus 37 Dollar",
+    "hook_typ": "szene"
    }
   ],
   "plaetze": [
    {
     "zeit": "12:00",
     "serie": "krimi",
-    "name": "Pips Börsenkrimi"
+    "name": "Pips Börsenkrimi",
+    "tiktok": "13:00"
    },
    {
     "zeit": "19:00",
     "serie": "lektion",
-    "name": "Chart-Führerschein"
+    "name": "Chart-Führerschein",
+    "tiktok": "22:00"
    }
   ],
-  "naechster_fall": 2,
+  "naechster_fall": 3,
   "cockpit": {
    "slug": "06082407-1d76-4d1d-955f-41e0df2d33f3",
    "sammlungen": [
@@ -311,7 +324,25 @@
     "Bisher schauen die Leute im Schnitt 9 bis 12 Sekunden: Hook muss in den ersten 3 Sekunden sitzen, erste Wendung vor Sekunde 10",
     "Noch nichts gespeichert oder geteilt: jedes Reel bekommt ein Merkbild und einen Grund zum Weiterschicken"
    ],
-   "test": "Hook-Typen vergleichen: zahl, frage, behauptung, szene"
-  }
+   "test": "Hook-Typen vergleichen: Zahl, Frage, Behauptung oder Szene (bis 04.01.2027)"
+  },
+  "testplan": [
+   {
+    "woche": "29.12.2026 bis 04.01.2027",
+    "test": "Hook-Typen vergleichen: zahl, frage, behauptung, szene"
+   },
+   {
+    "woche": "05.01. bis 11.01.2027",
+    "test": "Uhrzeiten tauschen: Krimi 19:00, Lektion 12:00"
+   },
+   {
+    "woche": "12.01. bis 18.01.2027",
+    "test": "Zwei Kontrast-Reels \"Pip gegen Profi\" (10 bis 15 s, gleicher Chart, zwei Entscheidungen, Ende gleich Anfang) anstelle eines Krimis"
+   },
+   {
+    "woche": "19.01. bis 25.01.2027",
+    "test": "TikTok: zwei Krimis als Fassung mit 60 bis 75 s"
+   }
+  ]
  }
 }

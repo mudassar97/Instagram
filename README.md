@@ -4,7 +4,7 @@ Videos für den Instagram-Kanal @pipnpips.
 
 ## Automatisches Tagesreel
 
-- Jeden Tag um 19:00 Uhr (Europe/Berlin) erscheint ein Reel mit der nächsten Lektion vom Chart-Führerschein.
+- Jeden Tag erscheinen zwei Reels: 12:00 Uhr Pips Börsenkrimi, 19:00 Uhr Chart-Führerschein (Europe/Berlin).
 - `tools/reels/LEITFADEN.md` beschreibt, wie ein Reel gebaut, geprüft und geplant wird. Der Baukasten liegt im selben Ordner, die Folgen unter `tools/reels/folgen/`.
 - `state.json` (Abschnitt `reels`) merkt sich die nächste Lektion und den Verlauf.
 - Fertige Videos liegen in `reels/`.
