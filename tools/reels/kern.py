@@ -22,6 +22,11 @@ def pip(t,sp=1.0):                                             # Pip: Stimme 3 a
     a=trim(_say(t,1,1.05*sp/1.12)); a=_ff(a,f'asetrate={int(SR*1.12)},aresample={SR}:resampler=soxr:precision=28'); m,_=ton(a)
     if m>0: a=call(parselmouth.Sound(a.astype(np.float64),SR),'Change gender',90,650,1.0,m*1.02,1.1,1.0).values[0].astype(np.float32)
     return trim(_ff(a/(abs(a).max()+1e-9)*.8,'highpass=f=110,equalizer=f=3000:t=q:w=1.1:g=1.8,equalizer=f=7500:t=q:w=1.5:g=-1.5,acompressor=threshold=-20dB:ratio=2:attack=8:release=90'))
+# Boersen-WG: b = Bitcoin, o = Oel, d = DAX -> (Sprecher, Tonhoehe, Tempo). Gold ist Pip.
+ROLLEN={'b':(8,.97,1.08),'o':(6,.92,1.10),'d':(9,1.20,1.06)}
+def rolle(who,t,sp=1.0):
+    sid,f,v=ROLLEN[who]; a=trim(_say(t,sid,v*sp/f)); a=_ff(a,f'asetrate={int(SR*f)},aresample={SR}:resampler=soxr:precision=28')
+    return trim(_ff(a/(abs(a).max()+1e-9)*.8,'highpass=f=80,equalizer=f=3000:t=q:w=1.1:g=2.5,acompressor=threshold=-20dB:ratio=2:attack=8:release=90'))
 def hoere(a,sr=SR):
     if 'asr' not in _c: _c['asr']=so.OfflineRecognizer.from_whisper(encoder=A_+'small-encoder.int8.onnx',decoder=A_+'small-decoder.int8.onnx',tokens=A_+'small-tokens.txt',language='de',num_threads=2)
     s=_c['asr'].create_stream(); s.accept_waveform(sr,a.astype(np.float32)); _c['asr'].decode_stream(s); return s.result.text.strip()

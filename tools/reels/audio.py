@@ -12,13 +12,13 @@ def voice(who,k,t):
     if os.path.exists(f) and os.path.exists(mk) and open(mk).read()==t: return lev(sf.read(f,dtype='float32')[0])
     best=None
     for i in range(10 if who=='p' else 6):
-        a=V.pip(t,[1.0,.96,.92][i%3]) if who=='p' else V.erzaehler(t,[1.22,1.2,1.17][i%3]); q=[]
+        a=V.pip(t,[1.0,.96,.92][i%3]) if who=='p' else V.rolle(who,t,[1.0,.96,.92][i%3]) if who in V.ROLLEN else V.erzaehler(t,[1.22,1.2,1.17][i%3]); q=[]
         for g in (0,.55):
             b=np.zeros(len(a)+13000,np.float32); b[6000:6000+len(a)]=lev(a); h=V.hoere(b+np.resize(BGM,len(b))*g); q.append(V.gleich(t,h))
         s=sum(q)
         if who=='p': f0,sp=V.ton(a); s+=min(sp,10)*.004-.5*max(0,abs(np.log2(max(f0,60)/230))-.33)
         if best is None or s>best[0]: best=(s,a,h,sum(q)/2)
-        if sum(q)>1.96 and (who=='n' or i>=4): break
+        if sum(q)>1.96 and (who!='p' or i>=4): break
     print('SATZ',who,k,round(best[3],2),'OK' if best[3]>.9 else 'PRUEFEN, gehoert: '+best[2],flush=True); sf.write(f,best[1],SR); open(mk,'w').write(t); return lev(best[1])
 def words(a,say,show):
     ws=say.split(); sh=(show or say).split()
@@ -59,7 +59,7 @@ def words(a,say,show):
     return out,res
 t=.05;T=[];P=[];SP={}
 for sc,who,k,say,show,pause in LS:
-    a=voice(who,k,say)*(1.12 if who=='p' else 1); sw,vw=words(a,say,show); SP[k]=[(w,x+t) for w,x,_ in sw]
+    a=voice(who,k,say)*(1 if who=='n' else 1.12); sw,vw=words(a,say,show); SP[k]=[(w,x+t) for w,x,_ in sw]
     T.append(dict(scene=sc,who=who,k=k,text=show or say,t0=round(t,3),t1=round(t+len(a)/SR-.05,3),words=[dict(w=w,t0=round(x+t,3),t1=round(y+t,3)) for w,x,y in vw])); P.append((t,a)); t+=len(a)/SR+pause
 LN={l['k']:l for l in T}
 def at(s):
@@ -102,6 +102,8 @@ def pl(f,d,a): x=X(d); return a*np.exp(-x*3.6)*(np.sin(2*np.pi*f*x)+.35*np.sin(4
 def add(q,a): i=int(q*SR); m[i:i+len(a)]+=a.astype(np.float32)[:len(m)-i]
 KR=E.get('musik')=='krimi'
 if KR: beat=60/92; MI=[[146.83,174.61,220],[138.59,174.61,207.65],[130.81,155.56,196],[138.59,164.81,220]]; DU=[[146.83,185,220],[196,246.94,293.66],[220,277.18,329.63],[146.83,185,220]]
+WG=E.get('musik')=='wg'   # hell und huepfend
+if WG: beat=60/112; MI=DU=[[261.63,329.63,392],[220,261.63,329.63],[174.61,220,261.63],[196,246.94,293.66]]
 b=0; Q=[(at(x),at(y)) for x,y in E['quiet']]
 while b*beat/2<t:
     q=b*beat/2; br=q>=turn; c=(DU if br else MI)[(b//8)%4]
@@ -109,6 +111,9 @@ while b*beat/2<t:
         add(q,pl(c[[0,2,1,2][b%4]]*2,.8,.05 if br else .04))
         if b%2==0: x=X(.28); add(q,.13*np.sin(2*np.pi*(52*x+5*(1-np.exp(-x*30))/3))*np.exp(-x*13))
         if b%4==0: add(q,pl(c[0]/2,1.2,.10))
+        if WG:
+            if b%2==1: add(q,pl(c[(b//2)%3],.35,.06)); add(q,pl(c[(b//2+1)%3],.35,.05))
+            if b%16 in (6,14): add(q+beat/4,pl(c[2]*2,.3,.035))
         if KR and not br:
             if b%8 in (0,3): x=X(1.6); add(q,.075*np.sin(2*np.pi*c[0]/2*x+.6*np.sin(2*np.pi*c[0]/4*x))*np.minimum(1,x/.02)*np.exp(-x*2.0))
             x=X(.03); add(q,(.05 if b%2 else .032)*np.sin(2*np.pi*(2400 if b%2 else 1900)*x)*np.exp(-x*190))

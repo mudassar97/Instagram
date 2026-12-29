@@ -204,7 +204,17 @@
     "nr": 26,
     "zeit": "19:00",
     "titel": "Trading-Sessions",
-    "hook_typ": "behauptung"
+    "hook_typ": "behauptung",
+    "zg": {
+     "punkte": [
+      1,
+      0,
+      1,
+      1,
+      2
+     ],
+     "grund": "Guter Einstieg, aber nur für Leute, die schon handeln."
+    }
    },
    {
     "datum": "2026-12-28",
@@ -215,7 +225,17 @@
     "nr": 27,
     "zeit": "19:00",
     "titel": "Was ist der DAX?",
-    "hook_typ": "frage"
+    "hook_typ": "frage",
+    "zg": {
+     "punkte": [
+      2,
+      2,
+      2,
+      1,
+      2
+     ],
+     "grund": "Den DAX kennt jeder aus den Nachrichten, die Frage überrascht."
+    }
    },
    {
     "datum": "2026-12-29",
@@ -226,7 +246,17 @@
     "nr": 28,
     "zeit": "19:00",
     "titel": "Korrelation",
-    "hook_typ": "frage"
+    "hook_typ": "frage",
+    "zg": {
+     "punkte": [
+      1,
+      0,
+      0,
+      0,
+      2
+     ],
+     "grund": "Setzt drei offene Trades voraus. Die hat fast niemand aus der Zielgruppe."
+    }
    },
    {
     "datum": "2026-12-30",
@@ -237,7 +267,17 @@
     "nr": 29,
     "zeit": "19:00",
     "titel": "Pips und Lots",
-    "hook_typ": "frage"
+    "hook_typ": "frage",
+    "zg": {
+     "punkte": [
+      1,
+      0,
+      1,
+      0,
+      2
+     ],
+     "grund": "Fachbegriff ohne Alltagsbezug. Gut zum Lernen, schwach für neue Leute."
+    }
    },
    {
     "datum": "2026-12-31",
@@ -248,7 +288,17 @@
     "nr": 30,
     "zeit": "19:00",
     "titel": "Standard-, Mini- und Mikrolot",
-    "hook_typ": "zahl"
+    "hook_typ": "zahl",
+    "zg": {
+     "punkte": [
+      1,
+      1,
+      2,
+      1,
+      2
+     ],
+     "grund": "Starker Einstieg mit 100.000 Euro, danach recht technisch."
+    }
    },
    {
     "datum": "2027-01-01",
@@ -259,7 +309,17 @@
     "nr": 31,
     "zeit": "19:00",
     "titel": "Bewegungswert bei Gold",
-    "hook_typ": "zahl"
+    "hook_typ": "zahl",
+    "zg": {
+     "punkte": [
+      0,
+      1,
+      2,
+      0,
+      2
+     ],
+     "grund": "Gold interessiert viele, die Rechnung nur wenige."
+    }
    },
    {
     "datum": "2027-01-02",
@@ -270,7 +330,17 @@
     "nr": 32,
     "zeit": "19:00",
     "titel": "Futures einfach erklärt",
-    "hook_typ": "szene"
+    "hook_typ": "szene",
+    "zg": {
+     "punkte": [
+      1,
+      1,
+      2,
+      1,
+      2
+     ],
+     "grund": "Schönes Bild mit den 100 Goldstücken, das Thema selbst ist für Fortgeschrittene."
+    }
    },
    {
     "serie": "krimi",
@@ -281,7 +351,17 @@
     "buffer_id": "6b33b503ee76f8b08ef47cdd",
     "status": "geplant",
     "titel": "Der teuerste Tippfehler",
-    "hook_typ": "zahl"
+    "hook_typ": "zahl",
+    "zg": {
+     "punkte": [
+      2,
+      1,
+      2,
+      2,
+      2
+     ],
+     "grund": "Versteht jeder, will man weitererzählen."
+    }
    },
    {
     "serie": "krimi",
@@ -292,7 +372,38 @@
     "buffer_id": "6b33b7e0f825697b223fb8a5",
     "status": "geplant",
     "titel": "Öl für minus 37 Dollar",
-    "hook_typ": "szene"
+    "hook_typ": "szene",
+    "zg": {
+     "punkte": [
+      2,
+      1,
+      2,
+      2,
+      2
+     ],
+     "grund": "Verrückte wahre Geschichte ohne nötiges Vorwissen."
+    }
+   },
+   {
+    "serie": "wg",
+    "nr": 1,
+    "datum": "2027-01-02",
+    "zeit": "12:00",
+    "video": "wg-01.mp4",
+    "buffer_id": "",
+    "status": "geplant",
+    "titel": "Das Zeugnis für 2026",
+    "hook_typ": "frage",
+    "zg": {
+     "punkte": [
+      2,
+      2,
+      2,
+      1,
+      2
+     ],
+     "grund": "Aktuell, einfach, und jeder kennt die vier Namen."
+    }
    }
   ],
   "plaetze": [
@@ -300,7 +411,25 @@
     "zeit": "12:00",
     "serie": "krimi",
     "name": "Pips Börsenkrimi",
-    "tiktok": "13:00"
+    "tiktok": "13:00",
+    "tage": [
+     "Mo",
+     "Mi",
+     "Fr",
+     "So"
+    ]
+   },
+   {
+    "zeit": "12:00",
+    "serie": "wg",
+    "name": "Pips Börsen-WG",
+    "tiktok": "13:00",
+    "tage": [
+     "Di",
+     "Do",
+     "Sa"
+    ],
+    "thema": "aktueller Finanztrend aus trends.json"
    },
    {
     "zeit": "19:00",
@@ -322,7 +451,8 @@
    "regeln": [
     "Reels erreichen etwa 8 mal so viele Menschen wie Karussells: nur noch Reels",
     "Bisher schauen die Leute im Schnitt 9 bis 12 Sekunden: Hook muss in den ersten 3 Sekunden sitzen, erste Wendung vor Sekunde 10",
-    "Noch nichts gespeichert oder geteilt: jedes Reel bekommt ein Merkbild und einen Grund zum Weiterschicken"
+    "Noch nichts gespeichert oder geteilt: jedes Reel bekommt ein Merkbild und einen Grund zum Weiterschicken",
+    "Zielgruppe sind Einsteiger zwischen 18 und 39, nicht fertige Trader: Jedes Reel muss für jemanden funktionieren, der noch nie getradet hat (Zielgruppen-Check, Abschnitt 10)"
    ],
    "test": "Hook-Typen vergleichen: Zahl, Frage, Behauptung oder Szene (bis 04.01.2027)"
   },
@@ -333,16 +463,18 @@
    },
    {
     "woche": "05.01. bis 11.01.2027",
-    "test": "Uhrzeiten tauschen: Krimi 19:00, Lektion 12:00"
+    "test": "Uhrzeiten tauschen: 12-Uhr-Reihe (Krimi oder WG) um 19:00, Lektion um 12:00"
    },
    {
     "woche": "12.01. bis 18.01.2027",
-    "test": "Zwei Kontrast-Reels \"Pip gegen Profi\" (10 bis 15 s, gleicher Chart, zwei Entscheidungen, Ende gleich Anfang) anstelle eines Krimis"
+    "test": "Neuer Stil \"Pip gegen Profi\": zwei stumme Kontrast-Reels (10 bis 15 s, gleicher Chart, zwei Entscheidungen, Ende gleich Anfang) anstelle eines Krimis und einer WG-Folge"
    },
    {
     "woche": "19.01. bis 25.01.2027",
     "test": "TikTok: zwei Krimis als Fassung mit 60 bis 75 s"
    }
-  ]
+  ],
+  "naechste_wg": 2,
+  "trends": "tools/reels/trends.json"
  }
 }
