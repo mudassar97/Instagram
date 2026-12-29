@@ -1,7 +1,7 @@
 # python3 audio.py <folge>  -> Sprache, Geraeusche, Musik und Zeitplan (build/<folge>/mix.wav, timing.json)
-import os,sys,json,re,itertools,difflib,numpy as np,soundfile as sf; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+import os,sys,json,re,zlib,itertools,difflib,numpy as np,soundfile as sf; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import kern as V; from kern import SR,WERK,lev
-n=sys.argv[1]; E=V.folge(n); B=f'{WERK}build/{n}/'; os.makedirs(B,exist_ok=True); rng=np.random.default_rng(int(n)); LS=E['lines']
+n=sys.argv[1]; E=V.folge(n); B=f'{WERK}build/{n}/'; os.makedirs(B,exist_ok=True); rng=np.random.default_rng(zlib.crc32(str(n).encode()) if not str(n).isdigit() else int(n)); LS=E['lines']
 def _bg():
     g=np.zeros(4*SR,np.float32); b=60/104
     for i in range(13): x=np.arange(int(.8*SR))/SR; k=int(i*b/2*SR); a=(.05*np.exp(-x*3.6)*np.sin(2*np.pi*[440,523,659][i%3]*x)).astype(np.float32); g[k:k+len(a)]+=a[:len(g)-k]
@@ -88,6 +88,10 @@ S['boom']=lambda *_:(lambda x:.75*np.sin(2*np.pi*(46*x+30*(1-np.exp(-x*18))/18*6
 S['whoosh']=lambda *_:(lambda x,z:.55*(lp(z,900)*np.sin(np.pi*x/.42)**2+.35*(lp(z,3500)-lp(z,900))*np.sin(np.pi*x/.42)**2*x/.42))(X(.42),noise(.42))
 S['chime']=lambda *_:sum(np.pad(.10*np.sin(2*np.pi*f*X(.7))*np.exp(-X(.7)*6),(int(i*.07*SR),int((3-i)*.07*SR)))[:int(.88*SR)] for i,f in enumerate((523,659,784,1046)))
 S['coin']=lambda *_:sum(np.pad(.09*(np.sin(2*np.pi*2093*X(.3))+.7*np.sin(2*np.pi*3136*X(.3)))*np.exp(-X(.3)*16),(int(i*.07*SR),int((5-i)*.07*SR)))[:int(.6*SR)] for i in range(5))
+S['tipp']=lambda *_:sum(np.pad((.30*np.sin(2*np.pi*(1500+rng.integers(0,700))*X(.03))*np.exp(-X(.03)*230)+.22*noise(.03)*np.exp(-X(.03)*170)),(int(i*(.075+.02*(i%3))*SR),int((9-i)*.1*SR)+9000))[:int(.95*SR)] for i in range(9))
+S['stempel']=lambda *_:(lambda x:.9*np.sin(2*np.pi*(70*x+16*(1-np.exp(-x*40))/4))*np.exp(-x*15))(X(.4))+np.pad(.5*lp(noise(.06),2600)*np.exp(-X(.06)*60),(0,int(.34*SR)))[:int(.4*SR)]
+S['alarm']=lambda *_:(lambda x:.10*np.sign(np.sin(2*np.pi*(740+190*(np.sin(2*np.pi*4*x)>0))*x))*np.minimum(1,x/.01)*np.minimum(1,(.75-x)/.05))(X(.75))
+S['kasse']=lambda *_:(lambda x:.12*(np.sin(2*np.pi*2637*x)+.6*np.sin(2*np.pi*3520*x))*np.exp(-x*7))(X(.6))+np.pad(.25*lp(noise(.05),5000)*np.exp(-X(.05)*70),(0,int(.55*SR)))[:int(.6*SR)]
 def fall(d): x=X(d); f=620*np.exp(-x/d*1.7); ph=2*np.pi*np.cumsum(f)/SR; return .10*(np.sin(ph)+.3*np.sin(2*ph))*np.minimum(1,x/.05)*np.minimum(1,(d-x)/.08)
 sfx=np.zeros(N+SR*3,np.float32)
 for it in E['sfx']:
@@ -96,6 +100,8 @@ sfx=sfx[:N]; m=np.zeros(N+3*SR,np.float32); beat=60/104; turn=at(E['turn'])-.1
 MI=[[220,261.63,329.63],[174.61,220,261.63],[146.83,174.61,220],[164.81,207.65,246.94]]; DU=[[261.63,329.63,392],[196,246.94,293.66],[220,261.63,329.63],[174.61,220,261.63]]
 def pl(f,d,a): x=X(d); return a*np.exp(-x*3.6)*(np.sin(2*np.pi*f*x)+.35*np.sin(4*np.pi*f*x)*np.exp(-x*4)+.12*np.sin(6*np.pi*f*x)*np.exp(-x*7))*np.minimum(1,x/.005)
 def add(q,a): i=int(q*SR); m[i:i+len(a)]+=a.astype(np.float32)[:len(m)-i]
+KR=E.get('musik')=='krimi'
+if KR: beat=60/92; MI=[[146.83,174.61,220],[138.59,174.61,207.65],[130.81,155.56,196],[138.59,164.81,220]]; DU=[[146.83,185,220],[196,246.94,293.66],[220,277.18,329.63],[146.83,185,220]]
 b=0; Q=[(at(x),at(y)) for x,y in E['quiet']]
 while b*beat/2<t:
     q=b*beat/2; br=q>=turn; c=(DU if br else MI)[(b//8)%4]
@@ -103,6 +109,9 @@ while b*beat/2<t:
         add(q,pl(c[[0,2,1,2][b%4]]*2,.8,.05 if br else .04))
         if b%2==0: x=X(.28); add(q,.13*np.sin(2*np.pi*(52*x+5*(1-np.exp(-x*30))/3))*np.exp(-x*13))
         if b%4==0: add(q,pl(c[0]/2,1.2,.10))
+        if KR and not br:
+            if b%8 in (0,3): x=X(1.6); add(q,.075*np.sin(2*np.pi*c[0]/2*x+.6*np.sin(2*np.pi*c[0]/4*x))*np.minimum(1,x/.02)*np.exp(-x*2.0))
+            x=X(.03); add(q,(.05 if b%2 else .032)*np.sin(2*np.pi*(2400 if b%2 else 1900)*x)*np.exp(-x*190))
         if b%2==1: h=noise(.05); add(q,(h-lp(h,6000))*np.exp(-X(.05)*90)*.035)
     b+=1
 m=m[:N]

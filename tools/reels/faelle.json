@@ -1,0 +1,272 @@
+[
+ {
+  "nr": 1,
+  "titel": "Der teuerste Tippfehler",
+  "ort_datum": "Tokio, 8.12.2005",
+  "kern": "610.000 Aktien statt 1 angeboten, rund 40 Mrd. Yen Schaden",
+  "hook_idee": "Ein Tippfehler. Über 300 Millionen Dollar weg.",
+  "lehre": "Order vor dem Klick prüfen",
+  "geprueft": true
+ },
+ {
+  "nr": 2,
+  "titel": "Öl für minus 37 Dollar",
+  "ort_datum": "New York, 20.4.2020",
+  "kern": "WTI-Mai-Future schließt bei minus 37,63 Dollar",
+  "hook_idee": "Stell dir vor, du kaufst Öl und bekommst Geld dazu.",
+  "lehre": "Wissen, was ein Future am letzten Tag bedeutet",
+  "geprueft": false
+ },
+ {
+  "nr": 3,
+  "titel": "Ein Mann, eine Bank",
+  "ort_datum": "Singapur, 26.2.1995",
+  "kern": "827 Mio. Pfund Verlust, 233 Jahre alte Bank für 1 Pfund verkauft",
+  "hook_idee": "Er war 27. Und hat allein eine Bank zerstört.",
+  "lehre": "Verluste nie verstecken, nie verdoppeln",
+  "geprueft": false
+ },
+ {
+  "nr": 4,
+  "titel": "45 Minuten bis zur Pleite",
+  "ort_datum": "New York, 1.8.2012",
+  "kern": "Falsche Software verliert in rund 45 Minuten über 440 Mio. Dollar",
+  "hook_idee": "Ein vergessenes Stück Code kostet 10 Millionen Dollar. Pro Minute.",
+  "lehre": "Automatik nie ungetestet laufen lassen",
+  "geprueft": false
+ },
+ {
+  "nr": 5,
+  "titel": "Der Tag, an dem VW alle schlug",
+  "ort_datum": "Frankfurt, 28.10.2008",
+  "kern": "VW-Aktie kurz über 1.000 Euro, kurz wertvollste Firma der Welt",
+  "hook_idee": "Für ein paar Minuten war VW mehr wert als jede andere Firma der Welt.",
+  "lehre": "Wer auf fallende Kurse wettet, kann unbegrenzt verlieren",
+  "geprueft": false
+ },
+ {
+  "nr": 6,
+  "titel": "Der Blitz-Crash",
+  "ort_datum": "New York, 6.5.2010",
+  "kern": "Dow Jones fällt in Minuten um fast 1.000 Punkte und kommt zurück",
+  "hook_idee": "36 Minuten. Und fast eine Billion Dollar war kurz weg.",
+  "lehre": "Marktorder in Panik ist gefährlich",
+  "geprueft": false
+ },
+ {
+  "nr": 7,
+  "titel": "Der Franken-Schock",
+  "ort_datum": "Zürich, 15.1.2015",
+  "kern": "Notenbank hebt den Mindestkurs von 1,20 auf, Euro bricht in Minuten ein",
+  "hook_idee": "Eine Notenbank ändert einen Satz. Und Tausende Konten sind im Minus.",
+  "lehre": "Stop-Loss schützt nicht vor Kurssprüngen",
+  "geprueft": false
+ },
+ {
+  "nr": 8,
+  "titel": "Kleine Leute gegen große Fonds",
+  "ort_datum": "USA, 28.1.2021",
+  "kern": "GameStop steigt im Januar 2021 von unter 20 auf bis zu 483 Dollar",
+  "hook_idee": "Eine fast tote Firma steigt in Tagen um mehr als das Zwanzigfache.",
+  "lehre": "Wer zuletzt kauft, zahlt die Party",
+  "geprueft": false
+ },
+ {
+  "nr": 9,
+  "titel": "Zwei Brüder kaufen das Silber der Welt",
+  "ort_datum": "USA, 27.3.1980",
+  "kern": "Silber von rund 50 auf unter 11 Dollar",
+  "hook_idee": "Zwei Brüder wollten alles Silber der Welt kaufen. Fast hätte es geklappt.",
+  "lehre": "Kredit macht aus einem Fehler eine Pleite",
+  "geprueft": false
+ },
+ {
+  "nr": 10,
+  "titel": "Die klügsten Köpfe der Welt",
+  "ort_datum": "USA, September 1998",
+  "kern": "Fonds mit zwei Nobelpreisträgern braucht 3,6 Mrd. Dollar Rettung",
+  "hook_idee": "Zwei Nobelpreisträger. Und trotzdem fast alles verloren.",
+  "lehre": "Hebel schlägt Intelligenz",
+  "geprueft": false
+ },
+ {
+  "nr": 11,
+  "titel": "Der schwarze Montag",
+  "ort_datum": "New York, 19.10.1987",
+  "kern": "Dow Jones verliert 22,6 Prozent an einem Tag",
+  "hook_idee": "An einem einzigen Tag war fast ein Viertel weg.",
+  "lehre": "Nie alles auf einmal riskieren",
+  "geprueft": false
+ },
+ {
+  "nr": 12,
+  "titel": "Die teuerste Blume der Welt",
+  "ort_datum": "Holland, Februar 1637",
+  "kern": "Tulpenzwiebeln kosten kurz so viel wie ein Haus",
+  "hook_idee": "Ein Haus oder eine Blumenzwiebel? Manche nahmen die Zwiebel.",
+  "lehre": "Preis und Wert sind nicht dasselbe",
+  "geprueft": false
+ },
+ {
+  "nr": 13,
+  "titel": "Das Verbot der Zwiebel",
+  "ort_datum": "USA, 1958",
+  "kern": "Seit dem Onion Futures Act sind Zwiebel-Futures verboten",
+  "hook_idee": "In den USA ist an der Börse fast alles erlaubt. Nur Zwiebeln nicht.",
+  "lehre": "Was Marktmanipulation ist",
+  "geprueft": false
+ },
+ {
+  "nr": 14,
+  "titel": "4,9 Milliarden Euro, ein Schreibtisch",
+  "ort_datum": "Paris, 24.1.2008",
+  "kern": "Bank meldet 4,9 Mrd. Euro Verlust durch einen Händler",
+  "hook_idee": "Ein Händler wettet heimlich mehr, als seine ganze Bank wert ist.",
+  "lehre": "Risiko-Regeln gelten für jeden Trade",
+  "geprueft": false
+ },
+ {
+  "nr": 15,
+  "titel": "Die geheime Riesenwette",
+  "ort_datum": "New York, März 2021",
+  "kern": "Family Office kollabiert, Banken verlieren über 10 Mrd. Dollar",
+  "hook_idee": "Milliarden weg in einer Woche. Und kaum jemand kannte seinen Namen.",
+  "lehre": "Zu viel Hebel auf wenige Aktien",
+  "geprueft": false
+ },
+ {
+  "nr": 16,
+  "titel": "1,9 Milliarden, die es nie gab",
+  "ort_datum": "München, 25.6.2020",
+  "kern": "1,9 Mrd. Euro fehlen, erster DAX-Konzern in Insolvenz",
+  "hook_idee": "1,9 Milliarden Euro. Und niemand kann sie finden.",
+  "lehre": "Nie alles in eine Aktie",
+  "geprueft": false
+ },
+ {
+  "nr": 17,
+  "titel": "Die Volksaktie",
+  "ort_datum": "Frankfurt, 6.3.2000",
+  "kern": "T-Aktie bei 103,50 Euro, zwei Jahre später unter 9 Euro",
+  "hook_idee": "Halb Deutschland kaufte diese Aktie. Dann kam das hier.",
+  "lehre": "Werbung ist keine Analyse",
+  "geprueft": false
+ },
+ {
+  "nr": 18,
+  "titel": "Der Neue Markt",
+  "ort_datum": "Frankfurt, 2000 bis 2003",
+  "kern": "Nemax verliert über 90 Prozent, das Segment wird geschlossen",
+  "hook_idee": "Eine ganze Börse verschwindet. Mitten in Deutschland.",
+  "lehre": "Hype ist kein Geschäftsmodell",
+  "geprueft": false
+ },
+ {
+  "nr": 19,
+  "titel": "Ein Brot für Milliarden",
+  "ort_datum": "Deutschland, November 1923",
+  "kern": "1 Dollar kostet 4,2 Billionen Mark",
+  "hook_idee": "Morgens reicht dein Lohn für Brot. Abends nicht mehr.",
+  "lehre": "Was Inflation mit Geld macht",
+  "geprueft": false
+ },
+ {
+  "nr": 20,
+  "titel": "Der Mann gegen die Bank von England",
+  "ort_datum": "London, 16.9.1992",
+  "kern": "Großbritannien fliegt aus dem Währungssystem",
+  "hook_idee": "Ein Land gegen die Märkte. Das Land verliert an einem Tag.",
+  "lehre": "Auch Notenbanken verlieren gegen den Markt",
+  "geprueft": false
+ },
+ {
+  "nr": 21,
+  "titel": "Der Fettfinger von London",
+  "ort_datum": "London, 2.5.2022",
+  "kern": "Händler gibt Korb über 444 Mrd. statt 58 Mio. Dollar ein",
+  "hook_idee": "Er wollte für 58 Millionen verkaufen. Und tippte 444 Milliarden.",
+  "lehre": "Warnfenster sind nicht zum Wegklicken da",
+  "geprueft": false
+ },
+ {
+  "nr": 22,
+  "titel": "Die teuerste Pizza der Welt",
+  "ort_datum": "Florida, 22.5.2010",
+  "kern": "10.000 Bitcoin für zwei Pizzen",
+  "hook_idee": "Zwei Pizzen. Bezahlt mit 10.000 Bitcoin.",
+  "lehre": "Hinterher ist jeder schlau",
+  "geprueft": false
+ },
+ {
+  "nr": 23,
+  "titel": "34 Jahre warten",
+  "ort_datum": "Tokio, 29.12.1989",
+  "kern": "Nikkei-Rekord 38.915 Punkte, erst im Februar 2024 übertroffen",
+  "hook_idee": "Du kaufst am besten Tag. Und wartest 34 Jahre.",
+  "lehre": "Auch ganze Märkte brauchen manchmal Jahrzehnte",
+  "geprueft": false
+ },
+ {
+  "nr": 24,
+  "titel": "Als Gold verboten war",
+  "ort_datum": "USA, 5.4.1933",
+  "kern": "Bürger müssen Gold für 20,67 Dollar abgeben, danach steigt der Preis auf 35",
+  "hook_idee": "Dein Gold ist ab morgen verboten.",
+  "lehre": "Politik ist ein Risiko",
+  "geprueft": false
+ },
+ {
+  "nr": 25,
+  "titel": "Ein Sonntagabend verändert Gold",
+  "ort_datum": "USA, 15.8.1971",
+  "kern": "Dollar wird nicht mehr in Gold getauscht",
+  "hook_idee": "Ein Fernsehauftritt. Und dein Geld ist nicht mehr durch Gold gedeckt.",
+  "lehre": "Warum Gold heute einen freien Preis hat",
+  "geprueft": false
+ },
+ {
+  "nr": 26,
+  "titel": "Die Bank, die niemand rettete",
+  "ort_datum": "New York, 15.9.2008",
+  "kern": "Lehman meldet Insolvenz mit über 600 Mrd. Dollar Schulden",
+  "hook_idee": "Am Freitag war sie noch eine der größten Banken der Welt.",
+  "lehre": "Wenn alle gleichzeitig verkaufen",
+  "geprueft": false
+ },
+ {
+  "nr": 27,
+  "titel": "Die Firma mit den Tricks",
+  "ort_datum": "Houston, 2.12.2001",
+  "kern": "Enron: von 90 Dollar auf unter 1 Dollar",
+  "hook_idee": "Sechsmal hintereinander innovativste Firma. Dann pleite.",
+  "lehre": "Zahlen lesen, die man versteht",
+  "geprueft": false
+ },
+ {
+  "nr": 28,
+  "titel": "Der Südsee-Schwindel",
+  "ort_datum": "London, 1720",
+  "kern": "Aktie steigt auf rund 1.000 Pfund und fällt tief",
+  "hook_idee": "Vor 300 Jahren gab es schon FOMO.",
+  "lehre": "FOMO ist uralt",
+  "geprueft": false
+ },
+ {
+  "nr": 29,
+  "titel": "Die Dotcom-Blase",
+  "ort_datum": "New York, 2000 bis 2002",
+  "kern": "Nasdaq verliert 78 Prozent",
+  "hook_idee": "Eine Internetadresse reichte. Und Leute zahlten Millionen.",
+  "lehre": "Wachstum ohne Gewinn",
+  "geprueft": false
+ },
+ {
+  "nr": 30,
+  "titel": "Der Crash, den ein Schiff auslöst",
+  "ort_datum": "Suezkanal, 23.3.2021",
+  "kern": "Frachter blockiert sechs Tage den Kanal",
+  "hook_idee": "Ein Schiff steht quer. Und der Welthandel steht still.",
+  "lehre": "Wie Nachrichten Preise bewegen",
+  "geprueft": false
+ }
+]

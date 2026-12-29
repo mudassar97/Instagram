@@ -1,0 +1,18 @@
+E=dict(musik='krimi',turn='l1',quiet=[('q1-.1','h2$')],lines=[
+('hook','n','h1','Ein Tippfehler. Über dreihundert Millionen Dollar weg.','Ein Tippfehler. Über 300 Millionen Dollar weg.',.12),
+('hook','p','q1','Drück doch auf Löschen!',None,.12),('hook','n','h2','Haben sie. Ging aber nicht.',None,.35),
+('tokio','n','p1','Tokio, Dezember zweitausendfünf. Eine Firma startet an der Börse.','Tokio, Dezember 2005. Eine Firma startet an der Börse.',.18),
+('auftrag','n','p2','Ein Händler soll genau eine Aktie verkaufen. Für sechshundertzehntausend Yen.','Ein Händler soll genau eine Aktie verkaufen. Für 610.000 Yen.',.3),
+('fehler','n','f1','Doch er vertauscht zwei Felder. Jetzt bietet er sechshundertzehntausend Aktien an. Für je einen Yen.','Doch er vertauscht zwei Felder. Jetzt bietet er 610.000 Aktien an. Für je 1 Yen.',.1),
+('fehler','p','q2','Ich nehme zwei!',None,.22),
+('zuviel','n','f2','So viele Aktien gab es gar nicht. Nur vierzehntausendfünfhundert.','So viele Aktien gab es gar nicht. Nur 14.500.',.3),
+('sturm','n','w1','Alle greifen zu. Die Bank will stoppen. Aber der Computer der Börse sagt nein.',None,.3),
+('schaden','n','w2','Also muss sie alles teuer zurückkaufen. Schaden: rund vierzig Milliarden Yen.','Also muss sie alles teuer zurückkaufen. Schaden: rund 40 Milliarden Yen.',.12),
+('schaden','p','q3','Ich tippe nur noch mit einem Finger.',None,.4),
+('regel','n','l1','Das kann auch dir passieren. Prüf vor jedem Klick drei Dinge.','Das kann auch dir passieren. Prüf vor jedem Klick 3 Dinge.',.12),
+('regel','n','l2','Kaufen oder verkaufen? Wie viele? Zu welchem Preis?',None,.2),
+('regel','n','v1','Drei Sekunden, die dein Konto schützen.','3 Sekunden, die dein Konto schützen.',.35),
+('cta','n','c1','Morgen, Fall zwei: Öl kostet weniger als nichts. Folg mir. Denn manchmal reicht:','Morgen, Fall 2: Öl kostet weniger als nichts. Folg mir. Denn manchmal reicht:',.1)],
+sfx=[('h1:Tippfehler.','tipp',.5),('h1:dreihundert','boom'),('q1:Löschen!','click'),('h2:Ging','stempel'),('p1-.25','whoosh'),('p1','tipp',.6),('p2-.25','whoosh'),('p2:eine','pop'),('p2:sechshundertzehntausend','pop'),('f1-.2','whoosh'),('f1:vertauscht','whoosh',1.3),('f1:sechshundertzehntausend','boom',.8),('f1:Yen.','ding'),('q2-.1','kasse'),('f2-.25','whoosh'),('f2:vierzehntausendfünfhundert.','pop'),
+('w1-.25','whoosh'),('w1:stoppen.','click'),('w1:nein.','stempel'),('w1:Börse','alarm',.6),('w2-.25','whoosh'),('w2:zurückkaufen.','fall',1.4),('w2:vierzig','boom'),('l1-.28','whoosh'),('l2:Kaufen','pop'),('l2:Wie','pop'),('l2:Zu','pop'),('v1','ding'),('c1-.25','whoosh'),('c1:Morgen,+.3','stempel',.7),('c1:Denn-.1','whoosh')],
+cues=dict(mio='h1:dreihundert',loesch='q1:Löschen!',nein='h2:Ging',firma='p1:Eine',eine='p2:eine',preis='p2:sechshundertzehntausend',tausch='f1:vertauscht',jetzt='f1:Jetzt',yen='f1:einen',nur='f2:Nur',bank='w1:Die',nein2='w1:nein.',schaden='w2:Schaden',vierzig='w2:vierzig',drei='l1:Prüf',r1='l2:Kaufen',r2='l2:Wie',r3='l2:Zu',v1='v1',denn='c1:Denn-.05'))
