@@ -404,6 +404,27 @@
      ],
      "grund": "Aktuell, einfach, und jeder kennt die vier Namen."
     }
+   },
+   {
+    "serie": "krimi",
+    "nr": 3,
+    "datum": "2027-01-01",
+    "zeit": "12:00",
+    "video": "krimi-03.mp4",
+    "buffer_id": "6b34d671f4fbbd13cc3e8a9c",
+    "status": "geplant",
+    "titel": "Ein Mann, eine Bank",
+    "hook_typ": "behauptung",
+    "zg": {
+     "punkte": [
+      2,
+      1,
+      2,
+      2,
+      2
+     ],
+     "grund": "Einen Fehler versteckt hat jeder schon mal, dafür braucht es kein Depot."
+    }
    }
   ],
   "plaetze": [
@@ -438,7 +459,7 @@
     "tiktok": "22:00"
    }
   ],
-  "naechster_fall": 3,
+  "naechster_fall": 4,
   "cockpit": {
    "slug": "06082407-1d76-4d1d-955f-41e0df2d33f3",
    "sammlungen": [
