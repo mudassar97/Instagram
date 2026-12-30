@@ -21,10 +21,20 @@
   "nr": 3,
   "titel": "Ein Mann, eine Bank",
   "ort_datum": "Singapur, 26.2.1995",
-  "kern": "827 Mio. Pfund Verlust, 233 Jahre alte Bank für 1 Pfund verkauft",
+  "kern": "827 Mio. Pfund Verlust auf dem Fehlerkonto 88888, 1762 gegründete Bank für 1 Pfund an ING verkauft",
   "hook_idee": "Ein einziger Händler zerstört eine Bank. Sie war 233 Jahre alt.",
   "lehre": "Verluste nie verstecken, nie verdoppeln",
-  "geprueft": false
+  "geprueft": true,
+  "fakten": "Konto 88888 eröffnet 3.7.1992; Auslöser rund 20.000 Pfund Fehler im Team; Ende 1993 über 20 Mio., Ende 1994 über 200 Mio. Pfund; Händler leitete auch die Abwicklung; London schickte über 300 Mio. Pfund; Kobe 17.1.1995; Flucht 23.2.1995 mit Zettel \"I'm sorry\"; Insolvenz 26.2.1995; Urteil 6,5 Jahre",
+  "quellen": [
+   "https://api.parliament.uk/historic-hansard/commons/1995/jul/18/barings",
+   "https://www.rba.gov.au/publications/bulletin/1995/nov/1.html",
+   "https://eresources.nlb.gov.sg/infopedia/articles/SIP_1531_2009-06-11.html",
+   "https://www.cityam.com/on-this-day-the-collapse-of-barings-bank/",
+   "https://moneyweek.com/381786/26-february-1995-rogue-trader-nick-leeson-breaks-barings-bank",
+   "https://ethicsunwrapped.utexas.edu/case-study/collapse-barings-bank",
+   "https://www.crimeandinvestigation.co.uk/crime-files/nick-leeson-rogue-trader/arrest"
+  ]
  },
  {
   "nr": 4,

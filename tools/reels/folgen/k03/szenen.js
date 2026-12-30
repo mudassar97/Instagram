@@ -1,0 +1,66 @@
+// Teppich mit Beule: der versteckte Verlust waechst unter dem Teppich. h = Hoehe der Beule, X0 = Mitte, b = Breite
+function teppich(Y,h,X0,t,b=150,o={}){const f=X=>Y-h*Math.exp(-(((X-X0)/b)**2))-(h>4?Math.sin(t*5+X/60)*1.5:0),D=o.d||78;
+ x.fillStyle='rgba(0,0,0,.45)';x.beginPath();x.ellipse(W/2,Y+D+8,520,22,0,0,7);x.fill();
+ x.fillStyle='#8e2434';x.beginPath();x.moveTo(50,Y+D);for(let X=70;X<=1010;X+=10)x.lineTo(X,f(X));x.lineTo(1030,Y+D);x.closePath();x.fill();
+ [[.22,'#f3d77d',9],[.5,'#5e1522',20],[.78,'#f3d77d',9]].forEach(([q,c,w])=>{x.strokeStyle=c;x.lineWidth=w;x.lineJoin='round';x.beginPath();for(let X=70;X<=1010;X+=10){const y=f(X)+(Y+D-f(X))*q;X===70?x.moveTo(X-16*q,y):x.lineTo(X+(X>1000?16*q:0),y)}x.stroke()});
+ x.strokeStyle='#f3d77d';x.lineWidth=5;for(let i=0;i<9;i++){const q=i/8;[-1,1].forEach(s=>{const X=s<0?70-20*q:1010+20*q,y=Y+D*q;x.beginPath();x.moveTo(X,y);x.lineTo(X+s*22,y+7+Math.sin(t*4+i)*3);x.stroke()})}}
+function zettelchen(X,Y,k,r=0,s=1,l='FEHLER'){at(X,Y,k,()=>{x.scale(s,s);card(-150,-62,300,124,'rgba(0,0,0,.4)',10);card(-156,-70,300,124,'#f2ecdf',10);tx('AUFTRAG',-6,-24,30,'#8a7a55');tx(l,-6,30,50,'#c2182a')},r)}
+// Aktenschrank mit Geheimfach, auf = 0..1
+function schrank(X,Y,auf,t){card(X-300,Y-330,600,660,'#3b4657',18,'#5d6c84');[[-300,150],[110,190]].forEach(([y,h])=>{card(X-270,Y+y,540,h,'#4a576c',12,'#2a3342');card(X-60,Y+y+h/2-12,120,24,'#1c232e',12)});
+ const g=auf*70;card(X-270,Y-120,540,200,'#10151d',10);if(auf>.02){x.fillStyle='#1a212c';x.fillRect(X-250,Y-112,500,90)}
+ card(X-270-g*.35,Y-120+g,540+g*.7,200,'#5a6a83',12,'#8fa3c4');card(X-190,Y-84+g,380,112,'#f2ecdf',10);tx('KONTO',X,Y-46+g,34,'#8a7a55');tx('88888',X,Y+14+g,64,'#c2182a')}
+function tuer(X,Y,l,c,k){at(X,Y,k,()=>{card(-190,-58,380,116,'#14110a',18,c);tx(l,0,22,60,c)})}
+function schein3(X,Y,r,a=1){x.save();x.globalAlpha=a;x.translate(X,Y);x.rotate(r);card(-50,-28,100,56,'#3f6fb0',8,'#a9c8f3');tx('£',0,17,44,'#eaf3ff');x.restore()}
+const NK=[[0,.12],[.08,.2],[.15,.1],[.24,.22],[.33,.17],[.42,.24],[.5,.2],[.58,.44],[.64,.38],[.72,.6],[.79,.55],[.88,.84],[1,.95]];
+const EP={label:'PIPS BÖRSENKRIMI · FALL 3',loop:C.und,draw:{
+hook(t){const g=t>C.bank-.05,z=t>K.h2.t0-.06,u=clamp((t-C.unter+.1)/.5),p=io((t-C.versteckt)/.8),rs=g?clamp((t-C.bank)/.6):0;x.drawImage(g?BK.rot:BK.lampe,0,0);lampe(W/2,1330,t,460,.4);boden(t,g?'#1b0c0f':'#1a140b',g?'#271216':'#241b0e');
+ x.save();cam(1,W/2,960,hit(t,C.unter,20)+(g&&!z?4:0),t);x.save();x.translate(W/2+130,1000);x.rotate(.13*ease(u)+(g?0:.006*Math.sin(t*3)));bank(0,40*ease(u),1.12,rs);x.restore();
+ teppich(990,22+68*p,250,t,95);if(p<1)zettelchen(250+20*Math.sin(t*3)*(1-p),850+130*p,1,-.12+.1*p,1-.45*p);
+ if(z)at(W/2,740,(t-K.h2.t0+.06)/.25,()=>{card(-400,-120,800,236,'rgba(12,6,7,.94)',34,'#ff4757');tx('20.000 £',0,24,150,'#ff5a66');tx('nur der Anfang',0,86,46,IV,'center',700)});x.restore();korn(t);
+ pip(W/2,1424,1,z?'think':g?'shock':'think',t,{look:[-.5,-1],sweat:g,hut:'detektiv'});vign(.35*hit(t,C.unter,1,1));head(z?'So klein fing es an':'1 versteckter Fehler',z?K.h2.t0-.06:-1,t,['klein','versteckter'],z?GL:'#ff7a70',z?88:88)},
+singapur(t,u,e){const h=t>C.haendler-.05,a=t>C.alt-.05;x.drawImage(BK.nacht,0,0);x.save();cam(1.02+.03*io(u/5),W/2,960);stadt(t,1210,{licht:'#ffd98a'});x.restore();boden(t);
+ [[70,1.5],[1010,1.35]].forEach(([X,s],i)=>{x.save();x.translate(X,1340);x.scale(s,s);x.strokeStyle='#2c5a4c';x.lineCap='round';x.lineWidth=16;x.beginPath();x.moveTo(0,40);x.quadraticCurveTo(i?-14:14,-60,0,-150);x.stroke();x.lineWidth=15;for(let k=0;k<7;k++){const w=Math.PI*(1.04+k*.153),sw=Math.sin(t*1.6+k+i)*5;x.beginPath();x.moveTo(0,-150);x.quadraticCurveTo(Math.cos(w)*56,-150+Math.sin(w)*60-22,Math.cos(w)*100+sw,-150+Math.sin(w)*62+30);x.stroke()}x.restore()});
+ ort('Singapur','Sommer 1992',u-.05);
+ if(h)at(W/2,880,(t-C.haendler+.05)/.3,()=>{x.scale(.98,.98);bank(0,215,1,0,{t:a?'SEIT 1762':'BANK'})});
+ if(a)at(W/2+345,790,(t-C.alt+.05)/.25,()=>{x.fillStyle='#8a6a1c';x.beginPath();x.arc(6,8,128,0,7);x.fill();x.fillStyle=G;x.beginPath();x.arc(0,0,128,0,7);x.fill();x.strokeStyle='#fff3c4';x.lineWidth=7;x.beginPath();x.arc(0,0,110,0,7);x.stroke();tx('230',0,18,92,'#2a1c08');tx('Jahre',0,66,44,'#2a1c08')},.1);
+ korn(t);pip(W/2,1424,1,'happy',t,{pop:e,look:[.1,-1],hut:'headset'});head(a?'Eine 230 Jahre alte Bank':'Ein Händler, eine Bank',a?C.alt-.05:e,t,['230','händler'],GL,a?74:80)},
+konto(t,u,e){const s=t>C.schief-.05,v=t>C.ver-.05,z=t>C.konto+.1,q=t>K.q2.t0-.1;x.drawImage(s&&!v?BK.rot:BK.nacht,0,0);lampe(W/2,1330,t);boden(t);x.save();cam(1,W/2,960,hit(t,C.schief,12)+hit(t,C.konto+.12,14),t);
+ if(!v){monitor(W/2,760,1,t,()=>{tx('AUFTRAG',0,-120,72,'#8fe3c8');if(s){tx('−20.000 £',0,60,140,'#ff7a70');tx('schiefgegangen',0,150,56,IV,'center',700)}else{x.fillStyle='rgba(143,227,200,.2)';rr(-300,-20,600,44,12);x.fill();x.fillStyle='#8fe3c8';rr(-300,-20,600*clamp(u/.65),44,12);x.fill();tx('läuft …',0,110,60,'#8fe3c8')}},{bg:s?'#1c0b0e':'#0a1510'})}
+ else{const o=z?1-io((t-C.konto-.1)/.16):ease((t-C.ver)/.3),f=io((t-C.ver-.15)/.8);schrank(W/2,770,o,t);if(!z){x.save();if(f>.75){x.beginPath();x.rect(0,0,W,745);x.clip()}zettelchen(200+340*f,560-120*Math.sin(f*Math.PI)+190*f,1,-.2+.2*f,.9);x.restore()}}
+ x.restore();if(z&&!q)stempel('GEHEIM',W/2,980,(t-C.konto-.12)/.18,{s:96});if(q)stempel('GEHEIM',W/2,980,2,{s:96});korn(t);
+ pip(W/2,1424,1,q?'confident':s&&!v?'shock':v?'think':'happy',t,{pop:e,look:[q?.9:.1,q?.1:-1],sweat:s&&!q,hut:'headset'});head(v?'Ab ins Geheimkonto':'Ein Auftrag geht schief',v?C.ver-.05:e,t,['geheimkonto','schief'],v?GL:'#ff7a70',82)},
+pruefer(t,u,e){const s=t>C.selbst-.05;x.drawImage(BK.lampe,0,0);x.save();lampe(300,1330,t,250,.5);lampe(780,1330,t,250,.5);x.restore();boden(t,'#1a140b','#241b0e');
+ at(W/2,730,(u+.1)/.3,()=>{card(-350,-250,700,470,'rgba(0,0,0,.4)',14);card(-360,-260,700,470,'#f4ecd8',14);card(-120,-290,220,64,'#8b93a3',14);tx('PRÜFBERICHT',-10,-140,70,'#2a1c08');x.fillStyle='#b9ae95';x.fillRect(-300,-108,580,6);tx('Händler:',-300,-20,52,'#7a5a1c','left',700);tx('Prüfer:',-300,80,52,'#7a5a1c','left',700);});
+ // Namen einzeln, damit sie im Takt kommen
+ at(W/2+110,730,(u-.15)/.2,()=>tx('Pip',0,0,72,'#1f4f9c'));if(s)at(W/2+110,830,(t-C.selbst+.05)/.2,()=>tx('auch Pip',0,0,72,'#c2182a'));
+ stempel('ALLES OK',W/2+20,905,(t-C.selbst-.2)/.18,{s:76,c:'#19b38a'});korn(t);
+ pip(300,1424,.96,'happy',t,{pop:e,look:[s?.9:.2,-.4],hut:'headset'});pip(780,1424,.96,'confident',t+1.3,{pop:e+.12,look:[s?-.9:-.2,-.4],hut:'detektiv',arms:s?[-150,60]:undefined});
+ head('Er prüft sich selbst',e,t,['selbst'],'#ff7a70',88)},
+doppelt(t,u,e){const n=(t>C.d1-.03)+(t>C.d2-.03)+(t>C.d3-.03),lt=[e,C.d1,C.d2,C.d3][n],H0=[70,150,270,430],h=n?H0[n-1]+(H0[n]-H0[n-1])*back((t-lt+.03)/.22):70*ease(u/.4+.2);x.drawImage(n>1?BK.rot:BK.lampe,0,0);lampe(W/2,1330,t);boden(t,n>1?'#1b0c0f':'#1a140b',n>1?'#271216':'#241b0e');x.save();cam(1,W/2,960,hit(t,C.d1,9)+hit(t,C.d2,14)+hit(t,C.d3,22),t);
+ teppich(1000,h,W/2,t,190+n*34);const L=[['zuerst','20.000 £'],['und mehr und mehr','Alles auf Risiko'],['Ende 1993','über 20 Mio. £'],['Ende 1994','über 200 Mio. £']][n];
+ at(W/2,(n?(n<2?650:n<3?610:500):760),(t-lt+.03)/.22,()=>{card(-380,-84,760,164,'rgba(12,6,7,.92)',30,n?'#ff4757':'#7d5a20');tx(L[1],0,4,n===1?76:84,n?'#ff5a66':GL);tx(L[0],0,58,44,IV,'center',700)});
+ if(n)[[C.d1,170,860],[C.d2,905,800],[C.d3,170,700]].forEach(([c,X,Y],i)=>stempel('×2',X,Y,(t-c)/.18,{s:86,rot:i===1?.14:-.14}));x.restore();korn(t);
+ pip(W/2,1424,1,n>1?'shock':n?'excited':'sad',t,{pop:e,sweat:n>0,look:[0,-1],hut:'headset'});head(n?'Doppelt oder nichts':'Er verliert mehr',n?C.d1-.03:e,t,['doppelt','mehr'],'#ff7a70',88)},
+london(t,u,e){const s=t>C.star-.05,g=t>C.geld-.05;x.drawImage(BK.lampe,0,0);lampe(W/2,1330,t,480,.6);boden(t,'#1a140b','#241b0e');
+ if(!g){at(W/2,760,(u+.05)/.3,()=>{x.save();x.rotate(t*.25);x.fillStyle='rgba(243,215,125,.10)';for(let i=0;i<12;i++){x.rotate(Math.PI/6);x.beginPath();x.moveTo(0,0);x.lineTo(-70,-430);x.lineTo(70,-430);x.fill()}x.restore();const z=s?1+.12*hit(t,C.star,1,4):.9;x.scale(z,z);x.fillStyle=s?G:'#5d5236';x.strokeStyle=s?'#fff3c4':'#857750';x.lineWidth=12;x.lineJoin='round';x.beginPath();for(let i=0;i<10;i++){const r=i%2?122:280,a=i*Math.PI/5;x.lineTo(Math.sin(a)*r,-Math.cos(a)*r)}x.closePath();x.fill();x.stroke();tx(s?'STAR':'?',0,s?32:46,s?96:130,s?'#2a1c08':'#cbbf9a')});if(s)tx('sagt die Zentrale',W/2,1062,46,IV,'center',700)}
+ else{const k=t-C.geld;
+  for(let i=0;i<15;i++){const p=((k*.85+i/15)%1);schein3(270+510*p,640+290*p-190*Math.sin(p*Math.PI)*(1-.2*(i%3)),p*4+i,Math.min(1,p*8,(1-p)*8))}
+  at(250,560,(k+.05)/.25,()=>{card(-170,-62,340,124,'#14110a',22,G);tx('LONDON',0,22,66,GL)});at(800,985,(k-.02)/.25,()=>{card(-190,-62,380,124,'#14110a',22,G);tx('SINGAPUR',0,22,62,GL)});
+  at(W/2,800,(k-.3)/.22,()=>{card(-385,-86,770,170,'rgba(12,10,7,.94)',32,GL);tx('über 300 Mio. £',0,12,84,GL);tx('geschickt',0,64,42,IV,'center',700)})}
+ korn(t);pip(W/2,1424,1,g?'excited':s?'confident':'happy',t,{pop:e,look:[.1,-1],hut:s?'krone':'headset'});head(g?'Und schickt noch mehr Geld':'London liebt ihn',g?C.geld-.05:e,t,['mehr','geld','london'],GL,g?70:88)},
+absturz(t,u,e){const f=t>C.flieht-.05,z=t>C.zettel-.05;if(!f){const q=io((t-e)/(C.flieht-e-.2));x.drawImage(BK.rot,0,0);lampe(W/2,1330,t);boden(t,'#1b0c0f','#271216');x.save();cam(1,W/2,900,3+hit(t,C.sturz+.3,14),t);card(PX,PY,PW,PH,'#131722',26,'#a02832');tx('JAPANS BÖRSE',PX+34,PY+66,54,'#fff','left');tx('Nikkei 225, Januar 1995, vereinfacht gezeichnet',PX+34,PY+104,24,'#8b91a0','left',500,'Inter');
+  let p=[0,0],v=0;x.beginPath();for(let i=0;i<=80;i++){const w=i/80*Math.max(q,.02);let j=0;while(j<NK.length-2&&NK[j+1][0]<w)j++;const a=NK[j],b=NK[j+1];v=a[1]+(b[1]-a[1])*(w-a[0])/(b[0]-a[0]);p=[PX+70+w*(PW-140),PY+160+v*400];i?x.lineTo(...p):x.moveTo(...p)}x.strokeStyle=v>.3?DN:'#9fc0e6';x.lineWidth=13;x.lineJoin='round';x.stroke();x.fillStyle=x.strokeStyle;x.beginPath();x.arc(...p,19,0,7);x.fill();
+  if(q>.55)at(340,900,(q-.55)/.12,()=>{card(-230,-70,460,140,'rgba(12,6,7,.92)',26,'#ff4757');tx('Wette kaputt',0,22,62,'#ff5a66')},-.05);x.restore();korn(t);pip(W/2,1424,1,'shock',t,{pop:e,sweat:true,look:[.3,-1],hut:'headset'})}
+ else{const k=t-C.flieht;x.drawImage(BK.nacht,0,0);lampe(W/2,1330,t,460,.6);boden(t);card(110,985,860,46,'#6b4a26',10);card(170,1031,60,190,'#53381b',6);card(850,1031,60,190,'#53381b',6);
+  if(z)at(W/2,760,(t-C.zettel+.05)/.28,()=>{card(-330,-190,680,400,'rgba(0,0,0,.45)',8);card(-340,-200,680,400,'#fdf6df',8);x.strokeStyle='#cfe0ee';x.lineWidth=4;for(let i=0;i<5;i++){x.beginPath();x.moveTo(-300,-110+i*68);x.lineTo(300,-110+i*68);x.stroke()}x.save();x.rotate(-.05);schreib('Es tut mir leid.',0,30,76,'#1f3f86',t-C.leid+.1,'center',20);x.restore()},-.05);
+  else{x.fillStyle='#2a3444';rr(400,790,280,200,40);x.fill();card(360,900,360,90,'#354258',24)}
+  korn(t);const X=W/2+(k*1500);if(X<1300){x.save();x.translate(X,0);pip(0,1424,1,'shock',t,{run:true,look:[1,0],sweat:true,hut:'headset'});x.restore()}else pip(W/2,1424,1,'sad',t,{pop:C.flieht+.52,look:[0,-1],hut:'detektiv'})}
+ head(z?'Nur ein Zettel bleibt':f?'Er flieht':'Dann stürzt die Börse ab',z?C.zettel-.05:f?C.flieht-.05:e,t,['zettel','flieht','stürzt'],z?GL:'#ff7a70',z?82:f?96:76)},
+schaden(t,u,e){const m=t>C.mio-.08,v=t>C.verkauft-.05,o=t>C.ein-.02,k=t>K.q3.t0-.1,q=io((t-C.mio+.08)/1.1);x.drawImage(BK.nacht,0,0);stadt(t,1210,{c:'#0a1019'});regen(t);boden(t);x.save();cam(1,W/2,900,hit(t,C.mio+1,18)+hit(t,C.verkauft,16),t);bank(W/2,1085,1.25,clamp(u/1.2));
+ if(m&&!v)at(W/2,760,(t-C.mio+.08)/.25,()=>{card(-460,-115,920,226,'rgba(12,6,7,.94)',34,'#ff4757');tx('−'+Math.round(827*q)+' Mio. £',0,12,140,'#ff5a66');tx(q>=1?'mehr, als die Bank hatte':'und es wird mehr',0,80,48,IV,'center',700)});
+ if(v){stempel('VERKAUFT',W/2,o?640:760,(t-C.verkauft)/.18,{s:120,rot:-.07});if(o)at(W/2,880,(t-C.ein+.02)/.25,()=>{x.rotate(.05*Math.sin(t*4));card(-230,-110,460,220,DN,36);x.fillStyle='rgba(0,0,0,.45)';x.beginPath();x.arc(-190,0,14,0,7);x.fill();tx('1 £',14,58,170,'#fff')})}x.restore();korn(t);
+ if(k)at(W/2+300,1400,(t-K.q3.t0+.1)/.25,()=>{x.fillStyle='#f2ecdf';rr(-70,-60,140,130,24);x.fill();x.strokeStyle='#f2ecdf';x.lineWidth=18;x.beginPath();x.arc(78,0,34,-1.4,1.4);x.stroke();x.fillStyle='#4a2a12';x.beginPath();x.ellipse(0,-58,62,14,0,0,7);x.fill();tx('3 £',0,30,50,'#8a5a2b');x.strokeStyle='rgba(255,255,255,.5)';x.lineWidth=7;[-24,8].forEach((d,i)=>{x.beginPath();for(let j=0;j<8;j++)x.lineTo(d+Math.sin(j*.9+t*4+i)*8,-84-j*9);x.stroke()})});
+ pip(k?W/2-60:W/2,1424,1,k?'think':'shock',t,{pop:e,sweat:!k,look:[k?.8:.1,k?0:-1],hut:'headset',arms:k?[-30,95]:undefined});head(v?'Eine Bank für 1 Pfund':'Der Schaden',v?C.verkauft-.05:e,t,['schaden','1','pfund'],v?GL:'#ff7a70',84)},
+regel(t,u,e){x.drawImage(BK.lampe,0,0);lampe(W/2,1330,t);boden(t,'#1a140b','#241b0e');korn(t);merkbild('BEI JEDEM VERLUST',[['Verstecke ich etwas?',C.r1],['Verdopple ich gerade?',C.r2],['Wer schaut mit drauf?',C.r3]],t,e,{ts:54});
+ pip(W/2,1424,1,t>C.r1?'happy':'think',t,{pop:e,look:[.2,-1],arms:[-30,150],hut:'detektiv'});head(t>C.r1-.05?'Frag dich 3 Dinge':'Verstecken macht es groß',t>C.r1-.05?C.r1-.05:e,t,['3','verstecken'],GL,t>C.r1-.05?84:74)},
+cta(t,u,e){endKrimi(t,e,4,['In 45 Minuten','fast pleite'],'Schuld war ein Programm.','SONNTAG')}}};
