@@ -40,10 +40,17 @@
   "nr": 4,
   "titel": "45 Minuten bis zur Pleite",
   "ort_datum": "New York, 1.8.2012",
-  "kern": "Falsche Software verliert in rund 45 Minuten über 440 Mio. Dollar",
+  "kern": "Alter Code auf 1 von 8 Rechnern: rund 4 Mio. Aufträge in 45 Minuten, über 460 Mio. Dollar Verlust",
   "hook_idee": "Ein vergessenes Stück Code kostet 10 Millionen Dollar. Pro Minute.",
   "lehre": "Automatik nie ungetestet laufen lassen",
-  "geprueft": false
+  "geprueft": true,
+  "fakten": "1.8.2012, erste 45 Minuten nach Börsenstart; 212 Kundenaufträge wurden zu über 4 Mio. Aufträgen, 397 Mio. Aktien; neuer Code auf 7 von 8 Servern, alter Code seit 2003 unbenutzt; 97 automatische Mails vor Börsenstart; Löschen des neuen Codes auf den 7 Servern machte es schlimmer; Firma meldete zuerst rund 440 Mio., SEC nennt über 460 Mio. Dollar; Rettung rund 400 Mio. Dollar um den 5./6.8.2012; SEC-Strafe 12 Mio. Dollar 16.10.2013",
+  "quellen": [
+   "https://www.sec.gov/news/press-release/2013-222",
+   "https://contracts.justia.com/companies/kcg-holdings-inc-18985/contract/555902",
+   "https://phys.org/news/2012-08-knight-capital-400m.pdf",
+   "https://en.wikipedia.org/wiki/Knight_Capital_Group"
+  ]
  },
  {
   "nr": 5,

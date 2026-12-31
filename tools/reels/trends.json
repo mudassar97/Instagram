@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-30",
+ "stand": "2026-12-31",
  "themen": [
   {
    "id": "altersvorsorgedepot",
@@ -7,8 +7,8 @@
    "heiss": 3,
    "zahl": "540 €",
    "dazu": "höchste Grundzulage pro Jahr",
-   "stand": "30.12.2026, Start am 01.01.2027",
-   "warum": "In zwei Tagen geht es los. Der Staat gibt 50 Cent pro Euro bis 360 Euro im Jahr und 25 Cent pro Euro bis 1.800 Euro. Wer die volle Förderung für 2027 will, hat bis Ende 2027 Zeit.",
+   "stand": "31.12.2026, Start am 01.01.2027",
+   "warum": "Morgen geht es los. Der Staat gibt 50 Cent pro Euro bis 360 Euro im Jahr und 25 Cent pro Euro bis 1.800 Euro. Finanztip listet schon 73 Depots im Vergleich (Stand 22.12.2026).",
    "gesucht": "Betrifft fast jeden in der Zielgruppe. Nur 23 % der 18- bis 30-Jährigen beschäftigen sich bisher mit Altersvorsorge.",
    "idee": "Ab jetzt zahlt der Staat in dein Aktiendepot. Aber lies erst das Kleingedruckte.",
    "stil": "wg",
@@ -24,6 +24,36 @@
     [
      "infranken.de (BaFin)",
      "https://www.infranken.de/ratgeber/karriere-geld/altersvorsorgedepot-bafin-sieht-keinen-zeitdruck-beim-abschluss-art-6421491"
+    ],
+    [
+     "Finanztip",
+     "https://www.finanztip.de/altersvorsorgedepot-vergleich/"
+    ]
+   ]
+  },
+  {
+   "id": "bitcoin",
+   "titel": "Bitcoin springt zu Silvester",
+   "heiss": 3,
+   "zahl": "51.300 $",
+   "dazu": "−41 % im Jahr 2026",
+   "stand": "31.12.2026, 6:15 Uhr",
+   "warum": "Der Kurs stieg auf den höchsten Stand seit rund vier Wochen. Viele Wetten auf fallende Kurse wurden dabei zwangsweise geschlossen, rund 350 Mio. Dollar in 24 Stunden.",
+   "gesucht": "„bitcoin kurs“ wird in Deutschland rund 3,2 Mio. Mal im Monat gesucht (Ahrefs, Schätzung).",
+   "idee": "Bitcoin steigt über Nacht. Schuld sind Leute, die auf das Gegenteil gewettet haben.",
+   "stil": "wg",
+   "quellen": [
+    [
+     "aktiencheck.de",
+     "https://aktiencheck.de/artikel/bitcoin-kurs-51000-dollar-silvester-short-liquidationen-fed-protokoll-31-12-2026"
+    ],
+    [
+     "CoinDesk",
+     "https://www.coindesk.com/de/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
+    ],
+    [
+     "Ahrefs",
+     "https://ahrefs.com/de/blog/meistgesuchte-begriffe-google-2026/"
     ]
    ]
   },
@@ -31,21 +61,17 @@
    "id": "gold",
    "titel": "Gold stürzt vom Rekord",
    "heiss": 3,
-   "zahl": "3.567 $",
-   "dazu": "mehr als 36 % unter dem Rekord vom Januar",
-   "stand": "30.12.2026, 7:40 Uhr",
-   "warum": "Steigende US-Zinsen belasten Gold, denn es zahlt selbst keine. Gold steuert auf den vierten Monat mit Verlust in Folge zu und liegt 2026 über 17 % im Minus.",
+   "zahl": "3.566 $",
+   "dazu": "−17,8 % in Dollar, −8,9 % in Euro im Jahr 2026",
+   "stand": "31.12.2026, 4:20 Uhr",
+   "warum": "Steigende US-Zinsen belasten Gold, denn es zahlt selbst keine. In Euro ist das Minus nur halb so groß, weil der Dollar 2026 stärker wurde.",
    "gesucht": "In Googles Jahresrückblick 2026 führt der Goldpreis weltweit die Nachrichten-Suchtrends an.",
-   "idee": "Alle reden vom sicheren Hafen. Und dann fällt Gold um mehr als ein Drittel.",
+   "idee": "Gold verliert 18 Prozent. Du nur 9. Warum?",
    "stil": "wg",
    "quellen": [
     [
-     "finanzen.net",
-     "https://www.finanzen.net/nachricht/rohstoffe/goldpreis-und-oelpreis-gold-im-aufwind-jetzt-zaehlt-die-fed-16134454"
-    ],
-    [
      "aktiencheck.de",
-     "https://aktiencheck.de/artikel/goldpreis-3556-dollar-jahrestief-fed-protokoll-29-12-2026-18-uhr"
+     "https://aktiencheck.de/artikel/goldpreis-euro-dollar-jahresbilanz-2026-31-12-2026-6-uhr"
     ],
     [
      "contentmanager.de",
@@ -55,54 +81,50 @@
    "gebaut": "wg-1"
   },
   {
-   "id": "bitcoin",
-   "titel": "Bitcoin fast halbiert",
-   "heiss": 3,
-   "zahl": "−45 %",
-   "dazu": "seit Jahresbeginn, Kurs rund 48.300 $",
-   "stand": "30.12.2026, 6:13 Uhr",
-   "warum": "Steigende US-Zinsen und ein starker Dollar drücken den Kurs. Allein im Dezember ging es rund 19 % nach unten.",
-   "gesucht": "„bitcoin kurs“ wird in Deutschland rund 3,2 Mio. Mal im Monat gesucht (Ahrefs, Schätzung).",
-   "idee": "Bitcoin hat sich fast halbiert. Und trotzdem schauen Millionen jeden Monat nach.",
-   "stil": "wg",
-   "quellen": [
-    [
-     "aktiencheck.de",
-     "https://aktiencheck.de/artikel/bitcoin-kurs-48300-dollar-rendite-ueber-5-prozent-fed-protokoll-30-12-2026-6-uhr"
-    ],
-    [
-     "finanzen.net",
-     "https://www.finanzen.net/nachricht/aktien/dax-zurueck-ueber-26-000-nasdaq-10-was-erwartet-uns-im-boersenjahr-2027-16135645"
-    ],
-    [
-     "Trending Topics",
-     "https://www.trendingtopics.eu/boersenjahr-2026-gewinner-verlierer/"
-    ],
-    [
-     "Ahrefs",
-     "https://ahrefs.com/de/blog/meistgesuchte-begriffe-google-2026/"
-    ]
-   ]
-  },
-  {
    "id": "us-zinsen",
    "titel": "Die US-Notenbank erhöht wieder",
    "heiss": 2,
    "zahl": "4,00 bis 4,25 %",
    "dazu": "US-Leitzins seit 9. Dezember",
-   "stand": "30.12.2026",
-   "warum": "Heute um 20 Uhr erscheint das Protokoll der Dezember-Sitzung. US-Staatsanleihen mit 10 Jahren Laufzeit bringen inzwischen rund 5,07 % Zinsen.",
+   "stand": "31.12.2026",
+   "warum": "Laut dem Protokoll vom 30.12. halten fast alle Mitglieder der US-Notenbank weitere Erhöhungen für angemessen. US-Staatsanleihen mit 10 Jahren Laufzeit bringen rund 5,08 % Zinsen (30.12.).",
    "gesucht": "Bewegt Gold, Dollar, Aktien und Bitcoin gleichzeitig.",
    "idee": "Ein paar Leute in Washington heben die Hand. Und dein Gold fällt.",
    "stil": "wg",
    "quellen": [
     [
      "aktiencheck.de",
-     "https://aktiencheck.de/artikel/bitcoin-kurs-48300-dollar-rendite-ueber-5-prozent-fed-protokoll-30-12-2026-6-uhr"
+     "https://aktiencheck.de/artikel/goldpreis-euro-dollar-jahresbilanz-2026-31-12-2026-6-uhr"
     ],
     [
      "aktiencheck.de",
-     "https://aktiencheck.de/artikel/goldpreis-3556-dollar-jahrestief-fed-protokoll-29-12-2026-18-uhr"
+     "https://aktiencheck.de/artikel/bitcoin-kurs-51000-dollar-silvester-short-liquidationen-fed-protokoll-31-12-2026"
+    ]
+   ]
+  },
+  {
+   "id": "dax",
+   "titel": "DAX beendet 2026 im Plus",
+   "heiss": 1,
+   "zahl": "26.585",
+   "dazu": "Punkte, plus 8,5 % im Jahr",
+   "stand": "30.12.2026, Schlusskurs",
+   "warum": "Gewinner wie Bayer legten rund 45 bis 50 % zu, Rheinmetall und die Autobauer verloren 30 bis 45 %. Der erste Handelstag 2027 ist der 4. Januar.",
+   "gesucht": "„dax“ wird in Deutschland rund 1,2 Mio. Mal im Monat gesucht (Ahrefs, Schätzung).",
+   "idee": "Der DAX steigt. Und trotzdem halbiert sich fast eine seiner Aktien.",
+   "stil": "lektion",
+   "quellen": [
+    [
+     "onvista",
+     "https://www.onvista.de/news/2026/12-30-dax-beendet-2026-mit-jahresplus-von-8-5-prozent-0-20-26598431"
+    ],
+    [
+     "aktiencheck.de",
+     "https://aktiencheck.de/artikel/goldpreis-euro-dollar-jahresbilanz-2026-31-12-2026-6-uhr"
+    ],
+    [
+     "aktiencheck.de",
+     "https://aktiencheck.de/artikel/boersenjahr-2026-in-zehn-zahlen-jahresrueckblick"
     ]
    ]
   },
@@ -110,17 +132,17 @@
    "id": "oel",
    "titel": "Öl schlägt alle",
    "heiss": 2,
-   "zahl": "78 $",
+   "zahl": "76,76 $",
    "dazu": "pro Fass US-Öl (WTI)",
-   "stand": "30.12.2026, 7:40 Uhr",
-   "warum": "Bis zum 28.12. stand Öl rund 41 % höher als zu Jahresbeginn, getrieben durch Krieg und Krisen. Zuletzt drückten steigende US-Lagerbestände den Preis etwas.",
+   "stand": "30.12.2026",
+   "warum": "Am 30.12. fiel der Preis um rund 2,5 %, weil die US-Lagerbestände um 8,5 Mio. Barrel stiegen. Bis zum 28.12. stand Öl trotzdem rund 41 % höher als zu Jahresbeginn.",
    "gesucht": "„Irankrieg“ war Platz 3 der deutschen Google-Trends 2026.",
    "idee": "Warum dein Sprit teurer wird, wenn weit weg ein Schiff umdreht.",
    "stil": "krimi",
    "quellen": [
     [
-     "finanzen.net",
-     "https://www.finanzen.net/nachricht/rohstoffe/goldpreis-und-oelpreis-gold-im-aufwind-jetzt-zaehlt-die-fed-16134454"
+     "onvista",
+     "https://www.onvista.de/news/2026/12-30-dax-beendet-2026-mit-jahresplus-von-8-5-prozent-0-20-26598431"
     ],
     [
      "finanzen.net",
@@ -129,32 +151,6 @@
     [
      "Yahoo Nachrichten",
      "https://de.nachrichten.yahoo.com/google-jahresr%C3%BCckblick-2026-danach-wurde-154300660.html"
-    ]
-   ]
-  },
-  {
-   "id": "dax",
-   "titel": "DAX knapp unter Rekord",
-   "heiss": 1,
-   "zahl": "26.589",
-   "dazu": "Punkte, plus 8,6 % im Jahr",
-   "stand": "30.12.2026, 9:19 Uhr",
-   "warum": "Heute ist der letzte Handelstag des Jahres, um 14 Uhr ist Schluss. Der Rekord vom 12. November liegt bei 27.001,67 Punkten.",
-   "gesucht": "„dax“ wird in Deutschland rund 1,2 Mio. Mal im Monat gesucht (Ahrefs, Schätzung).",
-   "idee": "Der DAX steigt. Warum merkst du davon nichts?",
-   "stil": "lektion",
-   "quellen": [
-    [
-     "aktiencheck.de",
-     "https://aktiencheck.de/artikel/dax-aktuell-30-12-2026-morgen"
-    ],
-    [
-     "finanzen.net",
-     "https://www.finanzen.net/nachricht/aktien/dax-zurueck-ueber-26-000-nasdaq-10-was-erwartet-uns-im-boersenjahr-2027-16135645"
-    ],
-    [
-     "aktiencheck.de",
-     "https://aktiencheck.de/artikel/boersenjahr-2026-in-zehn-zahlen-jahresrueckblick"
     ]
    ]
   },

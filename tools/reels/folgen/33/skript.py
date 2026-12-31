@@ -1,0 +1,18 @@
+E=dict(turn='l1',quiet=[('q1-.1','h2$')],lines=[
+('hook','n','h1','Das Handy kostet null Euro. Und du zahlst trotzdem.','Das Handy kostet 0 Euro. Und du zahlst trotzdem.',.12),
+('hook','p','q1','Geschenkt ist geschenkt!',None,.14),('hook','n','h2','Schön wär’s. An der Börse ist es genauso.',None,.35),
+('broker','n','p1','Dort hilft dir ein Broker. Du tippst auf Kaufen, und er besorgt dir die Aktie.',None,.28),
+('problem','n','p2','Das Problem: Viele nehmen einfach den mit dem größten Geschenk.',None,.28),
+('bonus','n','w1','Pip auch. Er bekommt fünfzig Euro geschenkt.','Pip auch. Er bekommt 50 Euro geschenkt.',.1),
+('bonus','p','q2','Ich liebe Geschenke!',None,.28),
+('kosten','n','w2','Aber jeder Auftrag kostet hier fünf Euro. Nach zwanzig Aufträgen hat er hundert Euro bezahlt.','Aber jeder Auftrag kostet hier 5 Euro. Nach 20 Aufträgen hat er 100 Euro bezahlt.',.15),
+('kosten','p','q3','Das war mein eigenes Geschenk.',None,.42),
+('wege','n','l1','Denn jeder Broker verdient Geld. Oft an der Gebühr. Oder am Spread: Du kaufst etwas teurer, als du verkaufst.',None,.3),
+('vergleich','n','l2','Ein anderer Broker schenkt Pip nichts. Dafür kostet jeder Auftrag nur einen Euro. Das macht zwanzig.','Ein anderer Broker schenkt Pip nichts. Dafür kostet jeder Auftrag nur 1 Euro. Das macht 20.',.3),
+('merk','n','l3','Schau vorher nach: Was kostet ein Auftrag? Wie hoch ist der Spread? Und was kostet das Depot?',None,.32),
+('vorteil','n','v1','Dein Vorteil: Du vergleichst Preise statt Geschenke.',None,.2),
+('vorteil','n','v2','Verlieren kannst du an der Börse trotzdem.',None,.32),
+('cta','n','c1','Folg mir für Lektion vierunddreißig. Und merk dir:','Folg mir für Lektion 34. Und merk dir:',.1)],
+sfx=[('h1:null','ding'),('h1:zahlst','coin'),('h1:trotzdem.','boom',.8),('q1-.08','pop'),('h2-.1','whoosh'),('h2:Börse','pop'),('p1-.25','whoosh'),('p1:tippst','click'),('p1:besorgt','whoosh',.7),('p1:Aktie.','ding'),('p2-.25','whoosh'),('p2:größten','pop'),('p2:Geschenk.','boom',.6),('w1-.25','whoosh'),('w1:fünfzig','chime'),('w2-.2','whoosh'),('w2:fünf','click'),('w2:zwanzig','coin'),('w2:hundert','boom'),
+('l1-.28','whoosh'),('l1:Gebühr.','pop'),('l1:Spread:','ding'),('l1:teurer,','pop'),('l2-.25','whoosh'),('l2:nichts.','pop'),('l2:einen','ding'),('l2:macht','chime'),('l3-.25','whoosh'),('l3:Was','pop'),('l3:Wie','pop'),('l3:Und','pop'),('v1-.25','whoosh'),('v2','boom',.6),('c1-.25','whoosh'),('c1:merk-.1','whoosh')],
+cues=dict(null='h1:null',zahl='h1:Und',boerse='h2:An',tipp='p1:tippst',bes='p1:besorgt',gross='p2:Viele',gesch='p2:größten',fuenfzig='w1:Er',fuenf='w2:kostet',zwanzig='w2:Nach',hund='w2:hundert',geb='l1:Oft',spr='l1:Oder',teurer='l1:teurer,',nichts='l2:schenkt',ein='l2:Dafür',macht='l2:Das',m1='l3:Was',m2='l3:Wie',m3='l3:Und',v2='v2',merk_='c1:merk-.05'))
