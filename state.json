@@ -184,7 +184,7 @@
  "karussell_aktiv": false,
  "reels": {
   "aktiv": true,
-  "naechste_lektion": 33,
+  "naechste_lektion": 34,
   "letzte_lektion": 240,
   "zeitzone": "Europe/Berlin",
   "vorrat": "heute und die naechsten 3 Tage, je Tag beide Plaetze",
@@ -262,7 +262,7 @@
     "datum": "2026-12-30",
     "video": "lektion-29-v3.mp4",
     "buffer_id": "6b3195edff2c8162da9660f5",
-    "status": "geplant",
+    "status": "gepostet",
     "serie": "lektion",
     "nr": 29,
     "zeit": "19:00",
@@ -349,7 +349,7 @@
     "zeit": "12:00",
     "video": "krimi-01.mp4",
     "buffer_id": "6b33b503ee76f8b08ef47cdd",
-    "status": "geplant",
+    "status": "gepostet",
     "titel": "Der teuerste Tippfehler",
     "hook_typ": "zahl",
     "zg": {
@@ -425,6 +425,48 @@
      ],
      "grund": "Einen Fehler versteckt hat jeder schon mal, dafür braucht es kein Depot."
     }
+   },
+   {
+    "serie": "krimi",
+    "nr": 4,
+    "datum": "2027-01-03",
+    "zeit": "12:00",
+    "video": "krimi-04.mp4",
+    "buffer_id": "6b3627102d966fc1e31c56f7",
+    "status": "geplant",
+    "titel": "45 Minuten bis zur Pleite",
+    "hook_typ": "frage",
+    "zg": {
+     "punkte": [
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "grund": "Updates verschiebt jeder, und 10 Millionen pro Minute will man weitererzählen."
+    }
+   },
+   {
+    "serie": "lektion",
+    "nr": 33,
+    "datum": "2027-01-03",
+    "zeit": "19:00",
+    "video": "lektion-33.mp4",
+    "buffer_id": "6b3627106fcef7f14c75e250",
+    "status": "geplant",
+    "titel": "Was ist ein Broker?",
+    "hook_typ": "behauptung",
+    "zg": {
+     "punkte": [
+      2,
+      2,
+      2,
+      1,
+      2
+     ],
+     "grund": "Das Handy für 0 Euro kennt jeder, der Broker wird ohne Vorwissen erklärt."
+    }
    }
   ],
   "plaetze": [
@@ -459,7 +501,7 @@
     "tiktok": "22:00"
    }
   ],
-  "naechster_fall": 4,
+  "naechster_fall": 5,
   "cockpit": {
    "slug": "06082407-1d76-4d1d-955f-41e0df2d33f3",
    "sammlungen": [
