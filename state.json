@@ -184,7 +184,7 @@
  "karussell_aktiv": false,
  "reels": {
   "aktiv": true,
-  "naechste_lektion": 34,
+  "naechste_lektion": 35,
   "letzte_lektion": 240,
   "zeitzone": "Europe/Berlin",
   "vorrat": "heute und die naechsten 3 Tage, je Tag beide Plaetze",
@@ -467,6 +467,48 @@
      ],
      "grund": "Das Handy für 0 Euro kennt jeder, der Broker wird ohne Vorwissen erklärt."
     }
+   },
+   {
+    "serie": "krimi",
+    "nr": 5,
+    "datum": "2027-01-04",
+    "zeit": "12:00",
+    "video": "krimi-05.mp4",
+    "buffer_id": "6b3779f04ded4d9c91df3dea",
+    "status": "geplant",
+    "titel": "Der Tag, an dem VW alle schlug",
+    "hook_typ": "szene",
+    "zg": {
+     "punkte": [
+      1,
+      2,
+      2,
+      2,
+      2
+     ],
+     "grund": "Das geliehene Rad versteht jeder, das Leihen von Aktien ist etwas schwerer."
+    }
+   },
+   {
+    "serie": "lektion",
+    "nr": 34,
+    "datum": "2027-01-04",
+    "zeit": "19:00",
+    "video": "lektion-34.mp4",
+    "buffer_id": "6b3779f17dc5efb273269c6d",
+    "status": "geplant",
+    "titel": "Seriösen Broker erkennen",
+    "hook_typ": "frage",
+    "zg": {
+     "punkte": [
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "grund": "Den Fremden an der Tür kennt jeder, und die Warnung schickt man Freunden weiter."
+    }
    }
   ],
   "plaetze": [
@@ -501,7 +543,7 @@
     "tiktok": "22:00"
    }
   ],
-  "naechster_fall": 5,
+  "naechster_fall": 6,
   "cockpit": {
    "slug": "06082407-1d76-4d1d-955f-41e0df2d33f3",
    "sammlungen": [
