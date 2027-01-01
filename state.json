@@ -283,7 +283,7 @@
     "datum": "2026-12-31",
     "video": "lektion-30.mp4",
     "buffer_id": "6b32c8d3bea326270003b00b",
-    "status": "geplant",
+    "status": "gepostet",
     "serie": "lektion",
     "nr": 30,
     "zeit": "19:00",
@@ -370,7 +370,7 @@
     "zeit": "12:00",
     "video": "krimi-02.mp4",
     "buffer_id": "6b33b7e0f825697b223fb8a5",
-    "status": "geplant",
+    "status": "gepostet",
     "titel": "Öl für minus 37 Dollar",
     "hook_typ": "szene",
     "zg": {

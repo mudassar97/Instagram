@@ -56,10 +56,18 @@
   "nr": 5,
   "titel": "Der Tag, an dem VW alle schlug",
   "ort_datum": "Frankfurt, 28.10.2008",
-  "kern": "VW-Aktie kurz über 1.000 Euro, kurz wertvollste Firma der Welt",
+  "kern": "VW-Aktie am 28.10.2008 kurz bei 1.005 Euro, mit rund 296 Mrd. Euro (370 Mrd. Dollar) kurz wertvollste Firma der Welt vor Exxon (343 Mrd. Dollar)",
   "hook_idee": "Für ein paar Minuten war VW mehr wert als jede andere Firma der Welt.",
   "lehre": "Wer auf fallende Kurse wettet, kann unbegrenzt verlieren",
-  "geprueft": false
+  "geprueft": true,
+  "fakten": "24.10.2008 Schluss 210,85 Euro; Porsche-Mitteilung Sonntag 26.10.2008: 42,6 % Aktien plus 31,5 % Optionen = 74,1 %; Niedersachsen rund 20 %; frei unter 6 %; verliehen rund 12,8 bis 13 %; 27.10. Schluss 471 Euro; 28.10. Hoch 1.005 Euro, Schluss 919,50 (Xetra laut Studie); 29.10. Schluss 517 Euro nach Mitteilung, bis zu 5 % freizugeben; Verluste der Leerverkäufer auf über 20 Mrd. Euro geschaetzt",
+  "quellen": [
+   "https://porsche-se.com/en/media/press-releases/detail/short-sellers-responsible-for-extreme-price-movements-in-volkswagen-ordinary-shares-1",
+   "https://feeds.usi.ch/documents/attachment/2670/market-efficiency-and-limits-to-arbitrage.pdf",
+   "https://money.cnn.com/galleries/2010/fortune/1008/gallery.corner_markets.fortune/5.html",
+   "https://money.cnn.com/2008/10/31/markets/thebuzz/index.htm",
+   "https://www.antena3.ro/economic/biz-news/business/volkswagen-a-devenit-cea-mai-valoroasa-companie-din-lume-detronand-pe-exxon-56413.html"
+  ]
  },
  {
   "nr": 6,

@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-31",
+ "stand": "2027-01-01",
  "themen": [
   {
    "id": "altersvorsorgedepot",
@@ -7,12 +7,16 @@
    "heiss": 3,
    "zahl": "540 €",
    "dazu": "höchste Grundzulage pro Jahr",
-   "stand": "31.12.2026, Start am 01.01.2027",
-   "warum": "Morgen geht es los. Der Staat gibt 50 Cent pro Euro bis 360 Euro im Jahr und 25 Cent pro Euro bis 1.800 Euro. Finanztip listet schon 73 Depots im Vergleich (Stand 22.12.2026).",
+   "stand": "01.01.2027, Start heute",
+   "warum": "Heute geht es los. Der Staat gibt 50 Cent pro Euro bis 360 Euro im Jahr und 25 Cent pro Euro bis 1.800 Euro. Für die volle Zulage 2027 reicht eine Einzahlung bis 31.12.2027, es gibt also keinen Zeitdruck.",
    "gesucht": "Betrifft fast jeden in der Zielgruppe. Nur 23 % der 18- bis 30-Jährigen beschäftigen sich bisher mit Altersvorsorge.",
    "idee": "Ab jetzt zahlt der Staat in dein Aktiendepot. Aber lies erst das Kleingedruckte.",
    "stil": "wg",
    "quellen": [
+    [
+     "aktiencheck.de (24.12.2026)",
+     "https://aktiencheck.de/artikel/neue-regeln-januar-2027-steuern-depot-konto"
+    ],
     [
      "t3n",
      "https://t3n.de/news/von-der-bitcoin-haltefrist-zur-fruehstart-rente-was-sich-2027-bei-den-finanzen-aendert-1779721/"
@@ -32,20 +36,46 @@
    ]
   },
   {
-   "id": "bitcoin",
-   "titel": "Bitcoin springt zu Silvester",
+   "id": "sprit",
+   "titel": "Tanken wird teurer",
    "heiss": 3,
-   "zahl": "51.300 $",
-   "dazu": "−41 % im Jahr 2026",
-   "stand": "31.12.2026, 6:15 Uhr",
-   "warum": "Der Kurs stieg auf den höchsten Stand seit rund vier Wochen. Viele Wetten auf fallende Kurse wurden dabei zwangsweise geschlossen, rund 350 Mio. Dollar in 24 Stunden.",
-   "gesucht": "„bitcoin kurs“ wird in Deutschland rund 3,2 Mio. Mal im Monat gesucht (Ahrefs, Schätzung).",
-   "idee": "Bitcoin steigt über Nacht. Schuld sind Leute, die auf das Gegenteil gewettet haben.",
+   "zahl": "rund 17 Cent",
+   "dazu": "mehr pro Liter nach dem Ende des Tankrabatts",
+   "stand": "01.01.2027, Rabatt endete am 31.12.2026",
+   "warum": "Der Tankrabatt ist seit heute weg. Ein Preisdeckel gilt erst ab dem 6. Januar, zunächst bis Ende April.",
+   "gesucht": "Laut Medienberichten riet der ADAC noch Ende Dezember zum Volltanken.",
+   "idee": "Gestern war dein Sprit noch billiger. Warum eigentlich?",
    "stil": "wg",
    "quellen": [
     [
-     "aktiencheck.de",
-     "https://aktiencheck.de/artikel/bitcoin-kurs-51000-dollar-silvester-short-liquidationen-fed-protokoll-31-12-2026"
+     "aktiencheck.de (27.12.2026)",
+     "https://aktiencheck.de/artikel/was-anleger-wissen-muessen"
+    ],
+    [
+     "it-boltwise.de",
+     "https://www.it-boltwise.de/spritpreisdeckel-ab-6-januar-2027-tankrabatt-endet-preise-steigen-um-rund-17-cent.html"
+    ],
+    [
+     "ADAC",
+     "https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/benzin-und-diesel/spritpreisdeckel/"
+    ]
+   ]
+  },
+  {
+   "id": "bitcoin",
+   "titel": "Bitcoin startet tief ins neue Jahr",
+   "heiss": 3,
+   "zahl": "49.100 $",
+   "dazu": "vor einem Jahr waren es 87.500 $",
+   "stand": "01.01.2027, 7:03 Uhr",
+   "warum": "Zu Silvester stand der Kurs noch über 51.000 Dollar, am Neujahrsmorgen wieder darunter. 2026 war das zweite Minusjahr in Folge, diesmal rund 42 %.",
+   "gesucht": "„bitcoin kurs“ wird in Deutschland rund 3,2 Mio. Mal im Monat gesucht (Ahrefs, Schätzung).",
+   "idee": "Neujahr 2025: 93.500 Dollar. Neujahr 2027: 49.100. Was ist passiert?",
+   "stil": "wg",
+   "quellen": [
+    [
+     "GlobalEye24",
+     "https://globaleye24.com/de/news/bitcoin-starts-2027-at-49-100-down-from-87-500-a-year-earlier-7878"
     ],
     [
      "CoinDesk",
@@ -60,7 +90,7 @@
   {
    "id": "gold",
    "titel": "Gold stürzt vom Rekord",
-   "heiss": 3,
+   "heiss": 2,
    "zahl": "3.566 $",
    "dazu": "−17,8 % in Dollar, −8,9 % in Euro im Jahr 2026",
    "stand": "31.12.2026, 4:20 Uhr",
@@ -103,6 +133,24 @@
    ]
   },
   {
+   "id": "ki-aktien",
+   "titel": "KI-Aktien: Gewinner und Absturz",
+   "heiss": 2,
+   "zahl": "+16 % / −40 %",
+   "dazu": "KI-Fonds gegen Oracle 2026",
+   "stand": "24.12.2026",
+   "warum": "Breite KI-Fonds lagen im Plus, einzelne Namen brachen ein. Vielen ist unklar, ob sich die riesigen Ausgaben lohnen.",
+   "gesucht": "Mit „Claude“ war 2026 auch ein KI-Modell unter den zehn deutschen Google-Trends.",
+   "idee": "KI ist überall. Warum verlieren dann so viele KI-Aktien?",
+   "stil": "wg",
+   "quellen": [
+    [
+     "Trending Topics",
+     "https://www.trendingtopics.eu/boersenjahr-2026-gewinner-verlierer/"
+    ]
+   ]
+  },
+  {
    "id": "dax",
    "titel": "DAX beendet 2026 im Plus",
    "heiss": 1,
@@ -125,50 +173,6 @@
     [
      "aktiencheck.de",
      "https://aktiencheck.de/artikel/boersenjahr-2026-in-zehn-zahlen-jahresrueckblick"
-    ]
-   ]
-  },
-  {
-   "id": "oel",
-   "titel": "Öl schlägt alle",
-   "heiss": 2,
-   "zahl": "76,76 $",
-   "dazu": "pro Fass US-Öl (WTI)",
-   "stand": "30.12.2026",
-   "warum": "Am 30.12. fiel der Preis um rund 2,5 %, weil die US-Lagerbestände um 8,5 Mio. Barrel stiegen. Bis zum 28.12. stand Öl trotzdem rund 41 % höher als zu Jahresbeginn.",
-   "gesucht": "„Irankrieg“ war Platz 3 der deutschen Google-Trends 2026.",
-   "idee": "Warum dein Sprit teurer wird, wenn weit weg ein Schiff umdreht.",
-   "stil": "krimi",
-   "quellen": [
-    [
-     "onvista",
-     "https://www.onvista.de/news/2026/12-30-dax-beendet-2026-mit-jahresplus-von-8-5-prozent-0-20-26598431"
-    ],
-    [
-     "finanzen.net",
-     "https://www.finanzen.net/nachricht/aktien/dax-zurueck-ueber-26-000-nasdaq-10-was-erwartet-uns-im-boersenjahr-2027-16135645"
-    ],
-    [
-     "Yahoo Nachrichten",
-     "https://de.nachrichten.yahoo.com/google-jahresr%C3%BCckblick-2026-danach-wurde-154300660.html"
-    ]
-   ]
-  },
-  {
-   "id": "ki-aktien",
-   "titel": "KI-Aktien: Gewinner und Absturz",
-   "heiss": 2,
-   "zahl": "+16 % / −40 %",
-   "dazu": "KI-Fonds gegen Oracle 2026",
-   "stand": "24.12.2026",
-   "warum": "Breite KI-Fonds lagen im Plus, einzelne Namen brachen ein. Vielen ist unklar, ob sich die riesigen Ausgaben lohnen.",
-   "gesucht": "Mit „Claude“ war 2026 auch ein KI-Modell unter den zehn deutschen Google-Trends.",
-   "idee": "KI ist überall. Warum verlieren dann so viele KI-Aktien?",
-   "stil": "wg",
-   "quellen": [
-    [
-     "Trending Topics",
-     "https://www.trendingtopics.eu/boersenjahr-2026-gewinner-verlierer/"
     ]
    ]
   }
