@@ -304,7 +304,7 @@
     "datum": "2027-01-01",
     "video": "lektion-31.mp4",
     "buffer_id": "6b3384347cf40506c8923451",
-    "status": "geplant",
+    "status": "gepostet",
     "serie": "lektion",
     "nr": 31,
     "zeit": "19:00",
@@ -412,7 +412,7 @@
     "zeit": "12:00",
     "video": "krimi-03.mp4",
     "buffer_id": "6b34d671f4fbbd13cc3e8a9c",
-    "status": "geplant",
+    "status": "gepostet",
     "titel": "Ein Mann, eine Bank",
     "hook_typ": "behauptung",
     "zg": {

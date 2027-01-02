@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-01",
+ "stand": "2027-01-02",
  "themen": [
   {
    "id": "altersvorsorgedepot",
@@ -7,12 +7,16 @@
    "heiss": 3,
    "zahl": "540 €",
    "dazu": "höchste Grundzulage pro Jahr",
-   "stand": "01.01.2027, Start heute",
-   "warum": "Heute geht es los. Der Staat gibt 50 Cent pro Euro bis 360 Euro im Jahr und 25 Cent pro Euro bis 1.800 Euro. Für die volle Zulage 2027 reicht eine Einzahlung bis 31.12.2027, es gibt also keinen Zeitdruck.",
+   "stand": "01.01.2027, seit gestern möglich",
+   "warum": "Seit dem 1. Januar gibt der Staat 50 Cent pro Euro bis 360 Euro im Jahr und 25 Cent pro Euro bis 1.800 Euro. Mindestens 120 Euro im Jahr müssen es sein, ans Geld kommst du frühestens mit 65, und für die volle Zulage 2027 reicht eine Einzahlung bis 31.12.2027.",
    "gesucht": "Betrifft fast jeden in der Zielgruppe. Nur 23 % der 18- bis 30-Jährigen beschäftigen sich bisher mit Altersvorsorge.",
    "idee": "Ab jetzt zahlt der Staat in dein Aktiendepot. Aber lies erst das Kleingedruckte.",
    "stil": "wg",
    "quellen": [
+    [
+     "finanzen.net (01.01.2027)",
+     "https://www.finanzen.net/ratgeber/news/altersvorsorgedepot-in-unter-5-minuten-das-musst-du-wissen-01-01-2027-01/"
+    ],
     [
      "aktiencheck.de (24.12.2026)",
      "https://aktiencheck.de/artikel/neue-regeln-januar-2027-steuern-depot-konto"
@@ -39,51 +43,94 @@
    "id": "sprit",
    "titel": "Tanken wird teurer",
    "heiss": 3,
-   "zahl": "rund 17 Cent",
-   "dazu": "mehr pro Liter nach dem Ende des Tankrabatts",
-   "stand": "01.01.2027, Rabatt endete am 31.12.2026",
-   "warum": "Der Tankrabatt ist seit heute weg. Ein Preisdeckel gilt erst ab dem 6. Januar, zunächst bis Ende April.",
+   "zahl": "2,053 €",
+   "dazu": "pro Liter Super E10, knapp 17 Cent mehr als am Vorabend",
+   "stand": "01.01.2027, 8:15 Uhr",
+   "warum": "Der Tankrabatt ist seit Neujahr weg. Diesel kostete am Neujahrsmorgen 2,256 Euro. Ein Preisdeckel soll ab dem 6. Januar gelten, zunächst für 4 Monate.",
    "gesucht": "Laut Medienberichten riet der ADAC noch Ende Dezember zum Volltanken.",
    "idee": "Gestern war dein Sprit noch billiger. Warum eigentlich?",
    "stil": "wg",
    "quellen": [
     [
-     "aktiencheck.de (27.12.2026)",
-     "https://aktiencheck.de/artikel/was-anleger-wissen-muessen"
+     "ADAC (Preise)",
+     "https://www.adac.de/news/aktueller-spritpreis/"
     ],
     [
-     "it-boltwise.de",
-     "https://www.it-boltwise.de/spritpreisdeckel-ab-6-januar-2027-tankrabatt-endet-preise-steigen-um-rund-17-cent.html"
-    ],
-    [
-     "ADAC",
+     "ADAC (Preisdeckel)",
      "https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/benzin-und-diesel/spritpreisdeckel/"
+    ],
+    [
+     "Handelsblatt",
+     "https://www.handelsblatt.com/politik/deutschland/benzin-und-diesel-tanken-wird-teurer-neues-jahr-beginnt-mit-preissprung/100281300.html"
     ]
    ]
   },
   {
    "id": "bitcoin",
-   "titel": "Bitcoin startet tief ins neue Jahr",
+   "titel": "Bitcoin fällt unter 47.000 Dollar",
    "heiss": 3,
-   "zahl": "49.100 $",
-   "dazu": "vor einem Jahr waren es 87.500 $",
-   "stand": "01.01.2027, 7:03 Uhr",
-   "warum": "Zu Silvester stand der Kurs noch über 51.000 Dollar, am Neujahrsmorgen wieder darunter. 2026 war das zweite Minusjahr in Folge, diesmal rund 42 %.",
+   "zahl": "46.831 $",
+   "dazu": "rund 4,5 % weniger als 24 Stunden zuvor",
+   "stand": "02.01.2027, morgens",
+   "warum": "In der Nacht griffen die USA und Israel Ziele im Iran an, schon vorher gab es Gerüchte. Viele verkauften aus Vorsicht, und Wetten mit geliehenem Geld wurden zwangsweise geschlossen, das verstärkte den Rückgang.",
    "gesucht": "„bitcoin kurs“ wird in Deutschland rund 3,2 Mio. Mal im Monat gesucht (Ahrefs, Schätzung).",
-   "idee": "Neujahr 2025: 93.500 Dollar. Neujahr 2027: 49.100. Was ist passiert?",
+   "idee": "Die Börse hat zu. Warum verliert Bitcoin trotzdem?",
    "stil": "wg",
    "quellen": [
     [
-     "GlobalEye24",
-     "https://globaleye24.com/de/news/bitcoin-starts-2027-at-49-100-down-from-87-500-a-year-earlier-7878"
+     "Crypto Times",
+     "https://www.cryptotimes.io/2027/01/02/bitcoin-price-today-bitcoin-enters-2027-near-46800-after-sharp-weekly-drop/"
     ],
     [
-     "CoinDesk",
-     "https://www.coindesk.com/de/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
+     "CryptoTicker",
+     "https://cryptoticker.io/de/usa-israel-angriff-iran-bitcoin/"
     ],
     [
      "Ahrefs",
      "https://ahrefs.com/de/blog/meistgesuchte-begriffe-google-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "oel",
+   "titel": "Öl wird teurer",
+   "heiss": 2,
+   "zahl": "rund 90 $",
+   "dazu": "pro Fass Brent, über 6 % mehr an einem Tag",
+   "stand": "31.12.2026",
+   "warum": "Schon vor den Angriffen auf den Iran in der Nacht zum 2. Januar stieg der Ölpreis deutlich. Im Frühjahr 2026 lag er zeitweise zwischen 126 und 138 Dollar.",
+   "idee": "Warum bewegt eine Nachricht aus dem Ausland deine Tankrechnung?",
+   "stil": "wg",
+   "quellen": [
+    [
+     "CryptoTicker",
+     "https://cryptoticker.io/de/usa-israel-angriff-iran-bitcoin/"
+    ],
+    [
+     "ADAC (rund 88 $ am 29.12.)",
+     "https://www.adac.de/news/aktueller-spritpreis/"
+    ]
+   ]
+  },
+  {
+   "id": "us-zinsen",
+   "titel": "Die US-Notenbank erhöht wieder",
+   "heiss": 2,
+   "zahl": "4,00 bis 4,25 %",
+   "dazu": "US-Leitzins seit 9. Dezember",
+   "stand": "31.12.2026",
+   "warum": "Laut dem Protokoll vom 30.12. halten fast alle Mitglieder der US-Notenbank weitere Erhöhungen für angemessen. US-Staatsanleihen mit 10 Jahren Laufzeit bringen rund 5,08 % Zinsen (30.12.).",
+   "gesucht": "Bewegt Gold, Dollar, Aktien und Bitcoin gleichzeitig.",
+   "idee": "Ein paar Leute in Washington heben die Hand. Und dein Gold fällt.",
+   "stil": "wg",
+   "quellen": [
+    [
+     "aktiencheck.de",
+     "https://aktiencheck.de/artikel/goldpreis-euro-dollar-jahresbilanz-2026-31-12-2026-6-uhr"
+    ],
+    [
+     "aktiencheck.de",
+     "https://aktiencheck.de/artikel/bitcoin-kurs-51000-dollar-silvester-short-liquidationen-fed-protokoll-31-12-2026"
     ]
    ]
   },
@@ -109,46 +156,6 @@
     ]
    ],
    "gebaut": "wg-1"
-  },
-  {
-   "id": "us-zinsen",
-   "titel": "Die US-Notenbank erhöht wieder",
-   "heiss": 2,
-   "zahl": "4,00 bis 4,25 %",
-   "dazu": "US-Leitzins seit 9. Dezember",
-   "stand": "31.12.2026",
-   "warum": "Laut dem Protokoll vom 30.12. halten fast alle Mitglieder der US-Notenbank weitere Erhöhungen für angemessen. US-Staatsanleihen mit 10 Jahren Laufzeit bringen rund 5,08 % Zinsen (30.12.).",
-   "gesucht": "Bewegt Gold, Dollar, Aktien und Bitcoin gleichzeitig.",
-   "idee": "Ein paar Leute in Washington heben die Hand. Und dein Gold fällt.",
-   "stil": "wg",
-   "quellen": [
-    [
-     "aktiencheck.de",
-     "https://aktiencheck.de/artikel/goldpreis-euro-dollar-jahresbilanz-2026-31-12-2026-6-uhr"
-    ],
-    [
-     "aktiencheck.de",
-     "https://aktiencheck.de/artikel/bitcoin-kurs-51000-dollar-silvester-short-liquidationen-fed-protokoll-31-12-2026"
-    ]
-   ]
-  },
-  {
-   "id": "ki-aktien",
-   "titel": "KI-Aktien: Gewinner und Absturz",
-   "heiss": 2,
-   "zahl": "+16 % / −40 %",
-   "dazu": "KI-Fonds gegen Oracle 2026",
-   "stand": "24.12.2026",
-   "warum": "Breite KI-Fonds lagen im Plus, einzelne Namen brachen ein. Vielen ist unklar, ob sich die riesigen Ausgaben lohnen.",
-   "gesucht": "Mit „Claude“ war 2026 auch ein KI-Modell unter den zehn deutschen Google-Trends.",
-   "idee": "KI ist überall. Warum verlieren dann so viele KI-Aktien?",
-   "stil": "wg",
-   "quellen": [
-    [
-     "Trending Topics",
-     "https://www.trendingtopics.eu/boersenjahr-2026-gewinner-verlierer/"
-    ]
-   ]
   },
   {
    "id": "dax",
