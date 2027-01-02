@@ -184,7 +184,7 @@
  "karussell_aktiv": false,
  "reels": {
   "aktiv": true,
-  "naechste_lektion": 35,
+  "naechste_lektion": 36,
   "letzte_lektion": 240,
   "zeitzone": "Europe/Berlin",
   "vorrat": "heute und die naechsten 3 Tage, je Tag beide Plaetze",
@@ -509,14 +509,35 @@
      ],
      "grund": "Den Fremden an der Tür kennt jeder, und die Warnung schickt man Freunden weiter."
     }
+   },
+   {
+    "serie": "lektion",
+    "nr": 35,
+    "datum": "2027-01-05",
+    "zeit": "12:00",
+    "video": "lektion-35.mp4",
+    "buffer_id": "6b38ca0d85d68a419cb4b531",
+    "status": "geplant",
+    "titel": "Was ist ein CFD?",
+    "hook_typ": "szene",
+    "zg": {
+     "punkte": [
+      2,
+      2,
+      2,
+      1,
+      2
+     ],
+     "grund": "Das verbeulte Auto vom Nachbarn versteht jeder, und die Warnung ist mit BaFin-Zahl belegt."
+    }
    }
   ],
   "plaetze": [
    {
-    "zeit": "12:00",
+    "zeit": "19:00",
     "serie": "krimi",
     "name": "Pips Börsenkrimi",
-    "tiktok": "13:00",
+    "tiktok": "22:00",
     "tage": [
      "Mo",
      "Mi",
@@ -525,10 +546,10 @@
     ]
    },
    {
-    "zeit": "12:00",
+    "zeit": "19:00",
     "serie": "wg",
     "name": "Pips Börsen-WG",
-    "tiktok": "13:00",
+    "tiktok": "22:00",
     "tage": [
      "Di",
      "Do",
@@ -537,10 +558,10 @@
     "thema": "aktueller Finanztrend aus trends.json"
    },
    {
-    "zeit": "19:00",
+    "zeit": "12:00",
     "serie": "lektion",
     "name": "Chart-Führerschein",
-    "tiktok": "22:00"
+    "tiktok": "13:00"
    }
   ],
   "naechster_fall": 6,
@@ -568,7 +589,8 @@
    },
    {
     "woche": "05.01. bis 11.01.2027",
-    "test": "Uhrzeiten tauschen: 12-Uhr-Reihe (Krimi oder WG) um 19:00, Lektion um 12:00"
+    "test": "Uhrzeiten tauschen: 12-Uhr-Reihe (Krimi oder WG) um 19:00, Lektion um 12:00",
+    "hinweis": "Plaetze sind seit 02.01. umgestellt, gueltig fuer Termine ab 05.01.2027. Bis 04.01. gelten die alten Zeiten (12-Uhr-Reihe 12:00, Lektion 19:00), dort ist alles geplant. Fuer Termine ab 12.01. zurueckstellen, ausser der Test spricht fuer den Tausch."
    },
    {
     "woche": "12.01. bis 18.01.2027",
